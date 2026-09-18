@@ -18423,5 +18423,1501 @@ const quizzesData = {
                 source: "Smithsonian Institution — National Museum of African American History and Culture."
             }
         ]
+    },
+    mode: {
+        title: "La Mode",
+        description: "Vêtements, créateurs, matières et histoire de la mode",
+        facile: [
+            {
+                id: 1,
+                type: "vrai_faux",
+                question: "Le jean est né comme vêtement de travail.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Levi Strauss et Jacob Davis déposent en 1873 un brevet pour un pantalon en toile renforcé de rivets, destiné aux ouvriers et aux chercheurs d'or. Il ne devient un vêtement de mode qu'au milieu du vingtième siècle.",
+                source: "Victoria and Albert Museum, Londres — Fashion and Textiles collection."
+            },
+            {
+                id: 2,
+                type: "vrai_faux",
+                question: "La petite robe noire a été popularisée par Coco Chanel.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Publiée par Vogue en 1926, sa robe noire épurée rompt avec l'idée que le noir était réservé au deuil. Le magazine la compare alors à la Ford T, tant elle paraît universelle.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 3,
+                type: "vrai_faux",
+                question: "Le cachemire provient d'un mouton.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Il vient du sous-poil d'une chèvre élevée surtout en Mongolie, en Chine et en Iran. Une seule chèvre ne fournit que cent à deux cents grammes de duvet par an, d'où son prix.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 4,
+                type: "vrai_faux",
+                question: "Le tissu denim doit son nom à la ville de Nîmes.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! L'expression serge de Nîmes, contractée en denim, désigne une toile de coton tissée en armure sergé. Le mot jean vient quant à lui de Gênes, port d'où partait la toile.",
+                source: "Victoria and Albert Museum, Londres — Fashion and Textiles collection."
+            },
+            {
+                id: 5,
+                type: "vrai_faux",
+                question: "Le smoking se porte traditionnellement le matin.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! C'est une tenue de soirée. Le costume de cérémonie diurne s'appelle la jaquette, à queue arrondie et pantalon rayé.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 6,
+                type: "vrai_faux",
+                question: "Le coton est la fibre textile la plus produite au monde.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! C'est le polyester, qui représente aujourd'hui plus de la moitié de la production mondiale de fibres. Le coton arrive en deuxième position, loin derrière.",
+                source: "Textile Exchange — rapport annuel sur les fibres."
+            },
+            {
+                id: 7,
+                question: "Quelle maison Coco Chanel a-t-elle fondée ?",
+                options: ["La maison Dior, rue Montaigne", "La maison Chanel, rue Cambon", "La maison Lanvin, rue du Faubourg", "La maison Balmain, rue François"],
+                correct: 1,
+                explanation: "Elle ouvre une boutique de chapeaux en 1910 rue Cambon à Paris, puis étend son activité au vêtement. La maison porte toujours cette adresse comme emblème.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 8,
+                question: "Quel créateur a lancé le New Look en 1947 ?",
+                options: ["Cristóbal Balenciaga", "Christian Dior", "Hubert de Givenchy", "Pierre Balmain"],
+                correct: 1,
+                explanation: "Sa première collection réintroduit les tailles marquées et les jupes très amples, en rupture avec les restrictions de tissu de la guerre. La presse américaine la baptise aussitôt New Look.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 9,
+                question: "De quelle matière est fait un vêtement en lin ?",
+                options: ["Du poil de chèvre angora", "De la tige d'une plante", "Du cocon d'un ver", "De la laine d'agneau"],
+                correct: 1,
+                explanation: "Le lin est une fibre libérienne extraite de la tige de la plante du même nom. La France, la Belgique et les Pays-Bas en sont les premiers producteurs mondiaux.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 10,
+                question: "Comment appelle-t-on un défilé de mode en anglais ?",
+                options: ["A dress parade", "A fashion show", "A cloth walk", "A style meeting"],
+                correct: 1,
+                explanation: "Le terme désigne la présentation d'une collection devant public et presse. Le podium sur lequel marchent les mannequins s'appelle le catwalk ou le runway.",
+                source: "Victoria and Albert Museum, Londres — Fashion and Textiles collection."
+            },
+            {
+                id: 11,
+                question: "Quelle chaussure Christian Louboutin a-t-il rendue reconnaissable ?",
+                options: ["La chaussure à semelle rouge", "La basket à semelle transparente", "La botte à talon carré", "La sandale à lacets dorés"],
+                correct: 1,
+                explanation: "Il applique du vernis rouge sous ses semelles depuis 1993. La couleur est déposée comme marque, ce qui lui a valu plusieurs procès retentissants.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 12,
+                question: "Que désigne le prêt-à-porter ?",
+                options: ["Un vêtement cousu sur mesure", "Un vêtement produit en tailles standard", "Un vêtement uniquement de luxe", "Un vêtement vendu sans finitions"],
+                correct: 1,
+                explanation: "Apparu en France dans les années 1950, il s'oppose à la couture sur mesure. Il a rendu la mode accessible à un public bien plus large.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 13,
+                question: "Quelle partie du vêtement désigne le terme ourlet ?",
+                options: ["La couture des épaules", "Le bord replié et cousu", "La doublure intérieure", "La fermeture avant"],
+                correct: 1,
+                explanation: "L'ourlet empêche le tissu de s'effilocher et donne du tombant au vêtement. C'est sa hauteur que l'on modifie pour rallonger ou raccourcir une pièce.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 14,
+                question: "Quel accessoire Hermès a-t-il nommé d'après une actrice britannique ?",
+                options: ["Le sac Constance", "Le sac Kelly", "Le sac Lindy", "Le sac Bolide"],
+                correct: 1,
+                explanation: "Le sac Kelly doit son nom à Grace Kelly, photographiée en 1956 s'en servant pour dissimuler sa grossesse. Le sac Birkin rend hommage à Jane Birkin.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 15,
+                question: "Quelle matière imite le cuir sans venir de l'animal ?",
+                options: ["Le simili ou cuir végétal", "La laine mérinos", "La soie sauvage", "Le lin lavé"],
+                correct: 1,
+                explanation: "Longtemps à base de plastique, il se décline aujourd'hui en versions issues du raisin, du cactus ou du champignon. Leur durabilité varie beaucoup selon le procédé.",
+                source: "Textile Exchange — matériaux alternatifs au cuir."
+            },
+            {
+                id: 16,
+                question: "Quel vêtement Yves Saint Laurent a-t-il imposé aux femmes en 1966 ?",
+                options: ["La robe trapèze du soir", "Le smoking féminin", "Le tailleur en tweed", "La cape de soirée"],
+                correct: 1,
+                explanation: "Son smoking pour femme, appelé Le Smoking, provoque le scandale : plusieurs restaurants refusent alors l'entrée aux femmes en pantalon.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 17,
+                question: "Que mesure la taille d'un vêtement en France ?",
+                options: ["Uniquement le tour de poitrine", "Un ensemble de mesures normalisées", "La longueur totale seulement", "Le poids du tissu"],
+                correct: 1,
+                explanation: "Les tailles françaises reposent sur des mesures de poitrine, taille et bassin. Elles diffèrent des tailles italiennes, britanniques ou américaines, d'où les conversions.",
+                source: "Association française de normalisation — norme sur les tailles de vêtements."
+            },
+            {
+                id: 18,
+                question: "Quel motif écossais est fait de bandes croisées de couleurs ?",
+                options: ["Le pied-de-poule", "Le tartan", "Le chevron", "Le pois"],
+                correct: 1,
+                explanation: "Chaque tartan correspond historiquement à un clan écossais, et les motifs sont aujourd'hui répertoriés officiellement. Le pied-de-poule est un motif noir et blanc en dents brisées.",
+                source: "Victoria and Albert Museum, Londres — Fashion and Textiles collection."
+            },
+            {
+                id: 19,
+                question: "Quelle maison est associée au monogramme de toile beige et brune ?",
+                options: ["Gucci", "Louis Vuitton", "Fendi", "Burberry"],
+                correct: 1,
+                explanation: "Créé en 1896 par Georges Vuitton, le monogramme entrelace les initiales de son père avec des motifs floraux. Il visait déjà à décourager la contrefaçon.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 20,
+                question: "Que porte-t-on par-dessus une chemise dans un costume trois-pièces ?",
+                options: ["Un gilet", "Un pull à col rond", "Une écharpe", "Un tablier"],
+                correct: 1,
+                explanation: "Le gilet complète la veste et le pantalon. La tradition veut que le dernier bouton reste ouvert, usage attribué au roi Édouard VII.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 21,
+                question: "Quel tissu brillant est produit par un insecte ?",
+                options: ["Le velours", "La soie", "Le satin", "La popeline"],
+                correct: 1,
+                explanation: "Le ver à soie, chenille du bombyx du mûrier, file un cocon d'un seul fil pouvant atteindre plus d'un kilomètre. Le satin désigne une armure de tissage, pas une matière.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 22,
+                question: "Comment appelle-t-on la personne qui dessine les vêtements ?",
+                options: ["Le patronnier", "Le styliste", "Le modéliste", "Le tailleur"],
+                correct: 1,
+                explanation: "Le styliste conçoit et dessine. Le modéliste traduit le dessin en patron, et le patronnier en établit les gradations pour les différentes tailles.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 23,
+                question: "Quelle veste courte à boutonnage croisé vient de la marine ?",
+                options: ["Le caban", "Le trench", "Le blazer de sport", "La parka"],
+                correct: 1,
+                explanation: "Taillé dans un drap de laine épais, le caban équipait les marins d'Europe du Nord. Le trench-coat vient quant à lui des tranchées de la Première Guerre mondiale.",
+                source: "Victoria and Albert Museum, Londres — Fashion and Textiles collection."
+            },
+            {
+                id: 24,
+                question: "Quel est le rôle d'un patron en couture ?",
+                options: ["Diriger l'atelier de production", "Servir de gabarit pour couper le tissu", "Choisir les couleurs de la saison", "Vendre la collection aux boutiques"],
+                correct: 1,
+                explanation: "Le patron est le tracé en papier de chaque pièce du vêtement. On le pose sur l'étoffe pour tailler avec précision avant l'assemblage.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 25,
+                question: "Quelle couleur était historiquement réservée aux empereurs romains ?",
+                options: ["Le bleu profond", "Le pourpre", "Le vert sombre", "Le blanc immaculé"],
+                correct: 1,
+                explanation: "La pourpre de Tyr était extraite d'un coquillage, à raison de milliers d'individus par gramme. Son coût la réservait de fait au pouvoir.",
+                source: "Victoria and Albert Museum, Londres — Fashion and Textiles collection."
+            },
+            {
+                id: 26,
+                question: "Que désigne une collection capsule ?",
+                options: ["La collection principale de la saison", "Une petite série limitée et ciblée", "Les invendus de l'année passée", "Les pièces d'archives d'une maison"],
+                correct: 1,
+                explanation: "Elle compte peu de pièces et sort hors du calendrier habituel, souvent en collaboration avec un artiste ou une autre marque. Sa rareté en fait un outil marketing.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 27,
+                question: "Quel vêtement de pluie porte le nom de son inventeur écossais ?",
+                options: ["L'imperméable Mackintosh", "La veste Norfolk", "Le manteau Chesterfield", "Le ciré Breton"],
+                correct: 1,
+                explanation: "Charles Macintosh met au point en 1823 un tissu caoutchouté imperméable. L'orthographe courante du vêtement a gagné un k au fil du temps.",
+                source: "Victoria and Albert Museum, Londres — Fashion and Textiles collection."
+            },
+            {
+                id: 28,
+                question: "Quelle fibre synthétique a remplacé la soie dans les bas dès 1939 ?",
+                options: ["L'acrylique", "Le nylon", "Le polyester", "L'élasthanne"],
+                correct: 1,
+                explanation: "Mis au point par DuPont, il provoque des files d'attente à sa mise en vente. La production sera réquisitionnée pendant la guerre pour les parachutes.",
+                source: "Science History Institute — histoire du nylon."
+            },
+            {
+                id: 29,
+                question: "Quel est le principe de la fast fashion ?",
+                options: ["Des pièces uniques faites main", "Des collections renouvelées très rapidement", "Des vêtements vendus uniquement en ligne", "Des matières exclusivement naturelles"],
+                correct: 1,
+                explanation: "Le modèle repose sur des cycles très courts entre le dessin et la mise en rayon, à bas prix. Il est mis en cause pour son impact environnemental et social.",
+                source: "Agence de la transition écologique — impact du textile."
+            },
+            {
+                id: 30,
+                question: "Quel accessoire se noue autour du cou avec un nœud dit Windsor ?",
+                options: ["Le foulard", "La cravate", "Le nœud papillon", "L'écharpe"],
+                correct: 1,
+                explanation: "Ce nœud large et triangulaire est associé au duc de Windsor, même s'il ne l'aurait jamais porté lui-même. Il existe des dizaines d'autres nœuds de cravate.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            }
+        ],
+        moyen: [
+            {
+                id: 101,
+                type: "vrai_faux",
+                question: "La haute couture est une appellation juridiquement protégée en France.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Depuis 1945, seules les maisons agréées chaque année par une commission ministérielle peuvent employer le terme. Les critères portent notamment sur l'atelier parisien et le nombre de modèles présentés.",
+                source: "Fédération de la haute couture et de la mode — règlement et histoire."
+            },
+            {
+                id: 102,
+                type: "vrai_faux",
+                question: "Cristóbal Balenciaga était surnommé le couturier des couturiers.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Christian Dior lui-même le décrivait comme le maître de tous. Son travail sur le volume et la construction sans pinces a marqué toute la profession.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 103,
+                type: "vrai_faux",
+                question: "Le tailleur Chanel en tweed est apparu dans les années 1980.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Coco Chanel le présente en 1954, lors de son retour après quinze ans de retrait. Sa souplesse et son absence de doublure rigide en font une rupture pour l'époque.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 104,
+                type: "vrai_faux",
+                question: "Le mannequin Twiggy a incarné la mode des années 1960.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Sa silhouette androgyne et ses cheveux courts illustrent le Swinging London. Elle est souvent présentée comme le premier mannequin star de dimension mondiale.",
+                source: "Victoria and Albert Museum, Londres — Fashion and Textiles collection."
+            },
+            {
+                id: 105,
+                type: "vrai_faux",
+                question: "Une étoffe en jacquard tire son nom d'un métier à tisser.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Le métier mis au point par Joseph Marie Jacquard vers 1801 utilise des cartes perforées pour tisser des motifs complexes. Ce principe a inspiré les premières machines à calculer.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 106,
+                type: "vrai_faux",
+                question: "Le mot couture désigne uniquement l'acte de coudre.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Dans le vocabulaire de la mode, la couture désigne aussi la création de vêtements sur mesure de très haut niveau, par opposition au prêt-à-porter.",
+                source: "Fédération de la haute couture et de la mode — règlement et histoire."
+            },
+            {
+                id: 107,
+                question: "Quel couturier a ouvert la première maison de couture moderne à Paris ?",
+                options: ["Paul Poiret en 1903", "Charles Frederick Worth en 1858", "Jeanne Lanvin en 1889", "Madeleine Vionnet en 1912"],
+                correct: 1,
+                explanation: "Ce Britannique installé à Paris impose l'idée du couturier créateur qui signe ses modèles et les présente sur des mannequins vivants. Il fonde ainsi la haute couture.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 108,
+                question: "Quelle innovation Madeleine Vionnet a-t-elle popularisée ?",
+                options: ["Le boutonnage asymétrique", "La coupe en biais", "La fermeture à glissière", "L'épaule rembourrée"],
+                correct: 1,
+                explanation: "En taillant le tissu en diagonale du droit-fil, elle obtient un drapé qui épouse le corps sans corset. La technique exige beaucoup plus d'étoffe et une grande maîtrise.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 109,
+                question: "Quel couturier a libéré les femmes du corset au début du vingtième siècle ?",
+                options: ["Jacques Doucet", "Paul Poiret", "Jean Patou", "Edward Molyneux"],
+                correct: 1,
+                explanation: "Il propose dès 1906 des robes à taille haute inspirées du style Empire, portées sans corset. Il introduira plus tard la jupe entravée, moins confortable.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 110,
+                question: "Que désigne le terme drapé en couture ?",
+                options: ["Un tissu imprimé de motifs répétés", "La mise en forme du tissu par plis souples", "Une couture décorative laissée apparente", "Un traitement rendant l'étoffe imperméable"],
+                correct: 1,
+                explanation: "Le drapé travaille le tombant naturel de l'étoffe plutôt que la découpe. Il est au cœur de la tradition gréco-romaine puis du travail de Grès et de Vionnet.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 111,
+                question: "Quelle maison est à l'origine du carré de soie imprimé devenu iconique ?",
+                options: ["Chanel", "Hermès", "Dior", "Céline"],
+                correct: 1,
+                explanation: "Le premier carré sort en 1937 et mesure quatre-vingt-dix centimètres de côté. Chaque dessin demande des mois de gravure et parfois plus de trente couleurs.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 112,
+                question: "Qu'est-ce que le tweed ?",
+                options: ["Une soie tissée très serrée et brillante", "Une laine tissée rustique d'origine écossaise", "Un coton traité pour devenir déperlant", "Un mélange de lin et de chanvre écru"],
+                correct: 1,
+                explanation: "Tissé à la main à l'origine dans les îles britanniques, il doit sa chaleur à sa texture irrégulière. Le Harris Tweed bénéficie d'une protection légale depuis 1909.",
+                source: "Victoria and Albert Museum, Londres — Fashion and Textiles collection."
+            },
+            {
+                id: 113,
+                question: "Quel créateur japonais s'est fait connaître à Paris avec Comme des Garçons ?",
+                options: ["Issey Miyake", "Rei Kawakubo", "Yohji Yamamoto", "Kenzo Takada"],
+                correct: 1,
+                explanation: "Sa collection de 1981, presque entièrement noire et volontairement déstructurée, déconcerte la critique parisienne. Elle ouvre la voie à une esthétique nouvelle.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 114,
+                question: "Que signifie l'expression couture sur mesure ?",
+                options: ["Un vêtement produit en série très limitée", "Un vêtement réalisé aux mesures d'une personne", "Un vêtement retouché en boutique après achat", "Un vêtement vendu directement en atelier"],
+                correct: 1,
+                explanation: "Chaque pièce est construite à partir d'un patron établi pour un corps précis, avec plusieurs essayages. C'est ce qui distingue la couture du prêt-à-porter.",
+                source: "Fédération de la haute couture et de la mode — règlement et histoire."
+            },
+            {
+                id: 115,
+                question: "Quelle ville accueille la Fashion Week suivant immédiatement celle de Paris ?",
+                options: ["Aucune, Paris clôture le calendrier", "Londres, qui ferme habituellement le mois", "Tokyo, dont la semaine suit immédiatement", "Los Angeles, hors calendrier officiel"],
+                correct: 0,
+                explanation: "Le calendrier officiel enchaîne New York, Londres, Milan puis Paris, qui ferme la marche. Cet ordre est inchangé depuis des décennies.",
+                source: "Fédération de la haute couture et de la mode — règlement et histoire."
+            },
+            {
+                id: 116,
+                question: "Quel vêtement Mary Quant a-t-elle popularisé dans les années 1960 ?",
+                options: ["Le pantalon pattes d'éléphant", "La minijupe", "La robe chemisier", "Le manteau redingote"],
+                correct: 1,
+                explanation: "Sa boutique londonienne en fait un symbole de libération. La paternité exacte est discutée, André Courrèges la revendiquant également.",
+                source: "Victoria and Albert Museum, Londres — Fashion and Textiles collection."
+            },
+            {
+                id: 117,
+                question: "Que désigne une silhouette en sablier ?",
+                options: ["Une taille très basse et une ligne droite", "Une taille marquée entre poitrine et hanches", "Des épaules très larges et structurées", "Une longueur s'arrêtant juste au genou"],
+                correct: 1,
+                explanation: "C'est la ligne du New Look de Dior comme des robes du dix-neuvième siècle. Elle s'oppose à la silhouette droite des années 1920.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 118,
+                question: "Quelle est la particularité d'un vêtement upcyclé ?",
+                options: ["Il est fabriqué en série à bas coût", "Il est créé à partir de matières déjà existantes", "Il est teint avec des pigments naturels", "Il est vendu uniquement d'occasion"],
+                correct: 1,
+                explanation: "L'upcycling transforme des chutes ou des vêtements existants en pièces nouvelles, sans passer par la destruction de la matière. Le recyclage classique, lui, défait la fibre.",
+                source: "Agence de la transition écologique — économie circulaire du textile."
+            },
+            {
+                id: 119,
+                question: "Quel accessoire Elsa Schiaparelli a-t-elle créé avec Salvador Dalí ?",
+                options: ["Le sac en forme de téléphone", "Le chapeau-chaussure", "Les lunettes papillon", "La broche en forme d'œil"],
+                correct: 1,
+                explanation: "Cette collaboration de 1937 illustre les liens entre mode et surréalisme. La créatrice avait aussi imaginé une robe imprimée de homard.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 120,
+                question: "Que désigne le terme ligne dans le vocabulaire d'une collection ?",
+                options: ["Le nombre de pièces présentées", "La silhouette générale donnée aux modèles", "La longueur des jupes uniquement", "L'ordre de passage au défilé"],
+                correct: 1,
+                explanation: "Dior nommait ses lignes par des lettres, comme la ligne H ou la ligne A. Le mot recouvre l'allure d'ensemble d'une saison.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 121,
+                question: "Quelle matière est obtenue à partir de la cellulose de bois ?",
+                options: ["Le nylon", "La viscose", "L'élasthanne", "Le polyamide"],
+                correct: 1,
+                explanation: "La viscose est une fibre artificielle : sa matière première est naturelle mais transformée chimiquement. Le lyocell suit le même principe avec un procédé moins polluant.",
+                source: "Textile Exchange — rapport annuel sur les fibres."
+            },
+            {
+                id: 122,
+                question: "Quel couturier a fondé sa maison après avoir dirigé Dior à vingt et un ans ?",
+                options: ["Marc Bohan", "Yves Saint Laurent", "Gianfranco Ferré", "John Galliano"],
+                correct: 1,
+                explanation: "Nommé à la mort de Christian Dior en 1957, il ouvre sa propre maison en 1961. Il y démocratisera le prêt-à-porter de luxe avec la ligne Rive Gauche.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 123,
+                question: "Que désigne un imprimé pied-de-poule ?",
+                options: ["Des pois réguliers sur fond uni", "Un motif de dents brisées bicolore", "Des rayures obliques très rapprochées", "Un damier parfaitement régulier"],
+                correct: 1,
+                explanation: "Ce motif tissé, souvent noir et blanc, forme de petites dents irrégulières. Sa version agrandie porte le nom de pied-de-coq.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 124,
+                question: "Quelle marque a créé le trench-coat pour l'armée britannique ?",
+                options: ["Aquascutum seule", "Burberry", "Barbour", "Belstaff"],
+                correct: 1,
+                explanation: "Thomas Burberry invente la gabardine en 1879, un coton serré et imperméable. Le manteau équipe les officiers dans les tranchées, d'où son nom.",
+                source: "Victoria and Albert Museum, Londres — Fashion and Textiles collection."
+            },
+            {
+                id: 125,
+                question: "Que signifie l'expression total look ?",
+                options: ["Un vêtement couvrant entièrement le corps", "Une tenue entièrement d'une même marque ou couleur", "Un défilé présenté sans aucun accessoire", "Une collection dépourvue de tout motif"],
+                correct: 1,
+                explanation: "L'expression désigne une silhouette pensée d'un bloc, souvent monochrome ou d'une seule griffe. Elle s'est imposée dans les années 1960.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 126,
+                question: "Quel est le rôle d'un directeur artistique dans une maison de mode ?",
+                options: ["Gérer la production dans les usines", "Définir la direction créative de l'ensemble", "Négocier les contrats de licence à l'étranger", "Superviser uniquement l'organisation des défilés"],
+                correct: 1,
+                explanation: "Il donne la vision esthétique des collections, des campagnes et des boutiques. Le poste s'est imposé à mesure que les maisons sont devenues des groupes.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 127,
+                question: "Quelle technique consiste à teindre le tissu après confection ?",
+                options: ["La teinture en bain de fibre", "La teinture en pièce montée", "La teinture sur fil", "La teinture en bobine"],
+                correct: 1,
+                explanation: "Teindre le vêtement déjà assemblé donne des nuances irrégulières recherchées, mais fragilise parfois les coutures. La teinture sur fil, elle, précède le tissage.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 128,
+                question: "Quel couturier a introduit le concept de la robe trapèze en 1958 ?",
+                options: ["Pierre Cardin", "Yves Saint Laurent", "André Courrèges", "Emanuel Ungaro"],
+                correct: 1,
+                explanation: "Sa première collection pour Dior présente une silhouette qui s'évase depuis les épaules, libérant la taille. Le succès est immédiat auprès des jeunes clientes.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 129,
+                question: "Que désigne le terme griffe dans la mode ?",
+                options: ["La couture décorative d'un revers", "La signature ou l'étiquette d'une maison", "Le crochet de fermeture d'un sac", "Le tracé du patron sur le tissu"],
+                correct: 1,
+                explanation: "La griffe atteste de l'origine du vêtement et fonde la valeur de la marque. Sa contrefaçon est lourdement sanctionnée.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 130,
+                question: "Quelle maison italienne est associée au motif Medusa ?",
+                options: ["Prada", "Versace", "Missoni", "Valentino"],
+                correct: 1,
+                explanation: "Gianni Versace choisit cette figure mythologique en 1978, en référence à un dallage antique de son enfance en Calabre. Elle orne toujours les créations de la maison.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            }
+        ],
+        difficile: [
+            {
+                id: 201,
+                type: "vrai_faux",
+                question: "Une maison de haute couture doit employer un nombre minimum de personnes dans son atelier parisien.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Le règlement impose un atelier à Paris et un effectif minimal, en plus de la présentation de deux collections par an. Ces critères sont vérifiés chaque année.",
+                source: "Fédération de la haute couture et de la mode — règlement et histoire."
+            },
+            {
+                id: 202,
+                type: "vrai_faux",
+                question: "Le mot mannequin vient du néerlandais.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Il dérive de manneken, petit homme, qui désignait la figurine de bois servant aux peintres et aux tailleurs. Le sens de personne présentant des vêtements est bien plus tardif.",
+                source: "Centre national de ressources textuelles et lexicales — étymologie."
+            },
+            {
+                id: 203,
+                type: "vrai_faux",
+                question: "Le denim brut se lave idéalement dès les premiers jours.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Les amateurs le portent longtemps sans lavage pour que les plis marquent la toile et créent des nuances personnelles. Cette pratique est discutée sur le plan de l'hygiène.",
+                source: "Victoria and Albert Museum, Londres — Fashion and Textiles collection."
+            },
+            {
+                id: 204,
+                type: "vrai_faux",
+                question: "La soie sauvage provient d'un ver non domestiqué.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Le tussah est filé par des chenilles vivant en liberté sur des chênes. Le cocon étant percé à l'éclosion, le fil est plus court et la texture plus irrégulière.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 205,
+                type: "vrai_faux",
+                question: "Le poids d'un tissu se mesure en grammes par mètre carré.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Le grammage indique la densité du tissu et donc sa tenue. Un denim léger tourne autour de trois cents grammes, un denim lourd dépasse les quatre cent cinquante.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 206,
+                type: "vrai_faux",
+                question: "Le vêtement le plus produit au monde est le tee-shirt en coton.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Le jean et le tee-shirt sont tous deux produits en très grande quantité, mais les estimations les plus solides ne permettent pas de trancher entre eux. Aucune statistique officielle ne les départage.",
+                source: "Textile Exchange — rapports sur les fibres et matériaux."
+            },
+            {
+                id: 207,
+                question: "Que désigne le terme bias cut en couture anglaise ?",
+                options: ["Une couture rendue invisible à la main", "Une coupe à quarante-cinq degrés du droit-fil", "Un assemblage réalisé sans aucune doublure", "Un ourlet arrondi cousu au point glissé"],
+                correct: 1,
+                explanation: "C'est la coupe en biais, popularisée par Madeleine Vionnet. Elle donne de l'élasticité à un tissu qui n'en a pas et permet des drapés fluides.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 208,
+                question: "Quelle armure de tissage donne au denim ses diagonales ?",
+                options: ["La toile", "Le sergé", "Le satin", "Le velours"],
+                correct: 1,
+                explanation: "Le sergé fait passer le fil de trame sous plusieurs fils de chaîne en décalant à chaque rang, ce qui crée des côtes obliques. C'est aussi l'armure de la gabardine.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 209,
+                question: "Quel est le principe du moulage en atelier de couture ?",
+                options: ["Couper le tissu selon un patron tracé à plat", "Construire le vêtement directement sur un buste", "Reproduire un modèle d'après photographie", "Assembler des pièces déjà préfabriquées"],
+                correct: 1,
+                explanation: "Le tissu est épinglé et travaillé à même le mannequin de bois, puis reporté en patron. C'est la méthode privilégiée pour les drapés complexes.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 210,
+                question: "Que désigne le passementier dans la chaîne de la mode ?",
+                options: ["Le teinturier chargé des étoffes", "L'artisan des galons, franges et cordons", "Le brodeur de perles et de paillettes", "Le fabricant de boutons et de fermoirs"],
+                correct: 1,
+                explanation: "La passementerie regroupe tous les ornements tissés ou tressés qui bordent un vêtement. Le métier fait partie des savoir-faire rattachés à la haute couture.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 211,
+                question: "Quelle maison de broderie est un fournisseur historique de la haute couture parisienne ?",
+                options: ["Maison Michel", "Maison Lesage", "Maison Massaro", "Maison Goossens"],
+                correct: 1,
+                explanation: "Fondée en 1924, elle conserve des centaines de milliers d'échantillons d'archives. Michel est chapelier, Massaro bottier et Goossens orfèvre.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 212,
+                question: "Que signifie l'expression fil à fil pour un tissu ?",
+                options: ["Un tissage alternant deux couleurs de fil", "Un tissu cousu à la main", "Un tissu doublé de deux épaisseurs", "Un fil retordu sur lui-même"],
+                correct: 1,
+                explanation: "L'alternance régulière de deux teintes proches produit un effet chiné discret. On l'utilise beaucoup pour les costumes de ville.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 213,
+                question: "Quel créateur a fait défiler ses modèles sur de la neige artificielle au Grand Palais ?",
+                options: ["Marc Jacobs", "Karl Lagerfeld", "Alexander McQueen", "Hedi Slimane"],
+                correct: 1,
+                explanation: "Ses décors monumentaux pour Chanel ont inclus un iceberg, une fusée et un supermarché. Ils ont fait du défilé un spectacle à part entière.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 214,
+                question: "Que désigne le terme deadstock dans la mode ?",
+                options: ["Les vêtements retournés par les clients", "Un stock de tissus inutilisés d'anciennes productions", "Les pièces d'archives conservées par une maison", "Les prototypes écartés avant le défilé"],
+                correct: 1,
+                explanation: "Réutiliser ces rouleaux dormants limite la production de matière neuve. La quantité disponible étant limitée, les séries sont courtes par nature.",
+                source: "Textile Exchange — rapports sur les fibres et matériaux."
+            },
+            {
+                id: 215,
+                question: "Quelle technique japonaise consiste à teindre en réservant des zones par ligature ?",
+                options: ["Le boro", "Le shibori", "Le sashiko", "Le kasuri"],
+                correct: 1,
+                explanation: "Le tissu est noué, plié ou cousu avant le bain de teinture, ce qui protège certaines parties. Le sashiko désigne une broderie de renfort, le boro un textile rapiécé.",
+                source: "Victoria and Albert Museum, Londres — Fashion and Textiles collection."
+            },
+            {
+                id: 216,
+                question: "Que mesure le titrage d'une fibre en deniers ?",
+                options: ["Sa résistance à la traction en newtons", "Sa finesse, par le poids de neuf mille mètres", "Son taux d'humidité en conditions normales", "Sa capacité d'isolation thermique"],
+                correct: 1,
+                explanation: "Plus le chiffre est bas, plus la fibre est fine. Les collants sont ainsi vendus en quinze ou quarante deniers.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 217,
+                question: "Quel couturier a présenté une collection entièrement blanche en signe de rupture ?",
+                options: ["Martin Margiela", "Ann Demeulemeester", "Dries Van Noten", "Raf Simons"],
+                correct: 0,
+                explanation: "Le blanc est devenu la signature de sa maison, des blouses des couturiers aux étiquettes vierges. Il a aussi refusé pendant des années d'apparaître en public.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 218,
+                question: "Que désigne le terme cabine dans une maison de couture ?",
+                options: ["Le vestiaire réservé aux clientes", "Le groupe de mannequins attachés à la maison", "La réserve où sont stockés les tissus", "Le bureau occupé par le directeur artistique"],
+                correct: 1,
+                explanation: "Les mannequins de cabine servent de référence pour les essayages tout au long de la conception. Leurs mesures servent de base aux patrons.",
+                source: "Fédération de la haute couture et de la mode — règlement et histoire."
+            },
+            {
+                id: 219,
+                question: "Quelle fibre naturelle est la plus résistante à l'eau salée ?",
+                options: ["Le coton", "Le lin", "La laine mérinos", "La soie"],
+                correct: 1,
+                explanation: "Le lin gagne même en résistance lorsqu'il est mouillé, ce qui explique son usage ancien pour les voiles et les cordages. Le coton, lui, s'affaiblit.",
+                source: "Textile Exchange — rapports sur les fibres et matériaux."
+            },
+            {
+                id: 220,
+                question: "Que désigne le prêt-à-porter de créateur ?",
+                options: ["Les vêtements vendus en grande surface", "Des collections de série signées par un créateur", "Les pièces uniques issues de la haute couture", "Les vêtements vendus sans aucune griffe"],
+                correct: 1,
+                explanation: "Apparu dans les années 1960, il applique une signature créative à une production industrialisée. Il constitue aujourd'hui l'essentiel du chiffre d'affaires des maisons.",
+                source: "Fédération de la haute couture et de la mode — règlement et histoire."
+            },
+            {
+                id: 221,
+                question: "Quel procédé donne au cuir son aspect grainé naturel ?",
+                options: ["Le corroyage à chaud", "Le tannage puis le foulonnage", "Le vernissage en surface", "Le pressage à froid"],
+                correct: 1,
+                explanation: "Le foulonnage brasse les peaux dans un tambour pour assouplir la fibre et révéler le grain. Le tannage, lui, stabilise la peau pour éviter sa putréfaction.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 222,
+                question: "Quelle maison a lancé la mode du logo apparent dans les années 1980 ?",
+                options: ["Aucune en particulier, le phénomène fut collectif", "Moschino, dès ses premières collections", "Fiorucci, avec ses imprimés milanais", "Benetton, par ses campagnes des années 1980"],
+                correct: 0,
+                explanation: "Le logomania s'installe simultanément chez plusieurs maisons italiennes et américaines, portée par le streetwear naissant. Aucune antériorité nette ne se dégage.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 223,
+                question: "Que désigne un vêtement zéro déchet en conception ?",
+                options: ["Un vêtement fabriqué sans teinture", "Un patron qui utilise la totalité du métrage", "Un vêtement entièrement recyclable", "Un vêtement sans fermeture ni bouton"],
+                correct: 1,
+                explanation: "Le patron est pensé comme un puzzle couvrant tout le rectangle de tissu. La coupe traditionnelle laisse au contraire quinze à vingt pour cent de chutes.",
+                source: "Textile Exchange — rapports sur les fibres et matériaux."
+            },
+            {
+                id: 224,
+                question: "Quel est le rôle d'une toile en haute couture ?",
+                options: ["Protéger le vêtement fini", "Servir de prototype en tissu écru", "Doubler l'intérieur du vêtement", "Transporter les modèles"],
+                correct: 1,
+                explanation: "La toile permet de valider volumes et proportions avant de tailler l'étoffe définitive, souvent très coûteuse. Elle est reprise autant de fois que nécessaire.",
+                source: "Fédération de la haute couture et de la mode — règlement et histoire."
+            },
+            {
+                id: 225,
+                question: "Quelle est la particularité du crêpe de Chine ?",
+                options: ["Il est tissé avec des fils métalliques fins", "Ses fils sont surtordus, ce qui grène la surface", "Il est imprimé avant l'étape du tissage", "Il comporte deux endroits parfaitement distincts"],
+                correct: 1,
+                explanation: "La surtorsion donne un léger grain et un tombant très fluide. Le crêpe georgette applique le même principe avec une main plus sèche.",
+                source: "Musée des Arts décoratifs, Paris — collections mode et textile."
+            },
+            {
+                id: 226,
+                question: "Quel mouvement des années 1990 a imposé une esthétique volontairement négligée ?",
+                options: ["Le new romantic", "Le grunge", "Le power dressing", "Le preppy"],
+                correct: 1,
+                explanation: "Marc Jacobs en propose une version luxueuse pour Perry Ellis en 1992, ce qui lui coûte son poste. La collection est aujourd'hui considérée comme historique.",
+                source: "Palais Galliera, musée de la Mode de Paris — dossiers de collection."
+            },
+            {
+                id: 227,
+                question: "Que désigne l'appellation Made in France sur un vêtement ?",
+                options: ["Que la marque appartient à une société française", "Que la dernière transformation substantielle a eu lieu en France", "Que toutes les matières premières proviennent de France", "Que la conception et le dessin ont été faits en France"],
+                correct: 1,
+                explanation: "Le critère douanier porte sur la transformation, pas sur l'origine des matières ni sur la nationalité de la marque. D'où des usages parfois contestés.",
+                source: "Direction générale des douanes — règles d'origine."
+            },
+            {
+                id: 228,
+                question: "Quel accessoire a été créé pour les aviateurs avant de devenir un objet de mode ?",
+                options: ["Le foulard en soie", "Les lunettes de soleil", "Le blouson en jean", "La ceinture tressée"],
+                correct: 1,
+                explanation: "Les modèles développés pour l'armée américaine dans les années 1930 protégeaient de la luminosité en altitude. La forme aviateur en est directement issue.",
+                source: "Victoria and Albert Museum, Londres — Fashion and Textiles collection."
+            },
+            {
+                id: 229,
+                question: "Que désigne le terme sourcing dans l'industrie textile ?",
+                options: ["La recherche de tendances futures", "La sélection des fournisseurs et matières", "Le classement des invendus", "L'archivage des collections passées"],
+                correct: 1,
+                explanation: "Il conditionne le coût, la qualité et l'empreinte d'une collection. Sa traçabilité est devenue un enjeu réglementaire majeur en Europe.",
+                source: "Textile Exchange — rapports sur les fibres et matériaux."
+            },
+            {
+                id: 230,
+                question: "Quelle exposition a battu des records de fréquentation au Metropolitan Museum en 2011 ?",
+                options: ["Une rétrospective Chanel", "Alexander McQueen : Savage Beauty", "Une exposition sur le denim", "Une rétrospective Dior"],
+                correct: 1,
+                explanation: "Organisée un an après la mort du créateur, elle a attiré plus de six cent mille visiteurs. Elle a durablement installé la mode comme sujet muséal.",
+                source: "Metropolitan Museum of Art — archives des expositions."
+            }
+        ]
+    },
+    marques: {
+        title: "Les Marques",
+        description: "Logos, slogans, fondateurs et histoire des grandes marques",
+        facile: [
+            {
+                id: 1,
+                type: "vrai_faux",
+                question: "Le logo de Nike s'appelle le Swoosh.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Dessiné en 1971 par l'étudiante Carolyn Davidson pour trente-cinq dollars, il évoque l'aile de la déesse grecque Niké. L'entreprise lui offrira plus tard des actions.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 2,
+                type: "vrai_faux",
+                question: "Apple a été fondée dans un garage en Californie.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Steve Jobs, Steve Wozniak et Ronald Wayne lancent l'entreprise en 1976 à Los Altos. Wayne revendra ses parts douze jours plus tard pour huit cents dollars.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 3,
+                type: "vrai_faux",
+                question: "McDonald's a été créé en France.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Les frères Richard et Maurice McDonald ouvrent leur restaurant en 1940 en Californie. Ray Kroc en fera une chaîne mondiale à partir de 1955.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 4,
+                type: "vrai_faux",
+                question: "Le nom Adidas vient des initiales de son fondateur.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Adolf Dassler, surnommé Adi, forme le nom avec le début de son patronyme. Son frère Rudolf fondera de son côté la marque Puma.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 5,
+                type: "vrai_faux",
+                question: "Coca-Cola a toujours été de couleur brune.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! La boisson d'origine était verdâtre, puis le caramel colorant lui a donné sa teinte brune. La recette exacte reste un secret industriel.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 6,
+                type: "vrai_faux",
+                question: "Le logo de Mercedes-Benz représente une étoile à trois branches.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Les trois branches symbolisent l'ambition de motoriser la terre, la mer et les airs. Elle est déposée comme marque depuis 1909.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 7,
+                question: "Quelle marque utilise le slogan Just Do It ?",
+                options: ["Adidas", "Nike", "Puma", "Reebok"],
+                correct: 1,
+                explanation: "Lancé en 1988, il a accompagné le passage de la marque du statut d'équipementier à celui d'icône culturelle. Il reste l'un des slogans les plus connus au monde.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 8,
+                question: "Quel constructeur automobile a pour emblème un cheval cabré ?",
+                options: ["Lamborghini", "Ferrari", "Maserati", "Porsche"],
+                correct: 1,
+                explanation: "Enzo Ferrari reprend l'emblème d'un aviateur italien de la Première Guerre mondiale, à la demande de sa mère. Le fond jaune est la couleur de Modène, sa ville natale.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 9,
+                question: "Quelle marque de téléphone a été fondée en Corée du Sud ?",
+                options: ["Sony", "Samsung", "Huawei", "Xiaomi"],
+                correct: 1,
+                explanation: "Fondée en 1938 comme entreprise de négoce alimentaire, elle se tourne vers l'électronique dans les années 1970. Son nom signifie trois étoiles en coréen.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 10,
+                question: "Quel est le logo de la marque Puma ?",
+                options: ["Un félin bondissant", "Trois bandes parallèles", "Un crocodile vert", "Un aigle stylisé"],
+                correct: 0,
+                explanation: "Le félin en plein saut est déposé depuis 1948. Le crocodile appartient à Lacoste et les trois bandes à Adidas.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 11,
+                question: "Quelle chaîne de café est née à Seattle en 1971 ?",
+                options: ["Costa Coffee", "Starbucks", "Dunkin'", "Tim Hortons"],
+                correct: 1,
+                explanation: "Le nom vient d'un personnage du roman Moby Dick. Le logo représente une sirène à deux queues issue d'une gravure nordique.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 12,
+                question: "Quel est l'animal du logo Lacoste ?",
+                options: ["Un caïman", "Un crocodile", "Un lézard", "Un iguane"],
+                correct: 1,
+                explanation: "René Lacoste, joueur de tennis, était surnommé le Crocodile pour sa ténacité. Le logo brodé sur les polos date de 1933.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 13,
+                question: "Quelle marque suédoise vend des meubles en kit ?",
+                options: ["H&M", "IKEA", "Electrolux", "Volvo"],
+                correct: 1,
+                explanation: "Le nom combine les initiales du fondateur Ingvar Kamprad, celles de sa ferme et de son village. Elle a été créée en 1943, alors qu'il avait dix-sept ans.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 14,
+                question: "Quel constructeur allemand utilise quatre anneaux entrelacés ?",
+                options: ["BMW", "Audi", "Volkswagen", "Opel"],
+                correct: 1,
+                explanation: "Les quatre anneaux représentent les quatre constructeurs fusionnés en 1932. Le nom Audi est la traduction latine du patronyme Horch, qui signifie écoute.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 15,
+                question: "Quelle marque est associée au slogan Think Different ?",
+                options: ["Microsoft", "Apple", "IBM", "Dell"],
+                correct: 1,
+                explanation: "Lancée en 1997 au retour de Steve Jobs, la campagne rendait hommage à des figures ayant changé le monde. Elle a duré cinq ans.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 16,
+                question: "Quel est le pays d'origine de la marque Toyota ?",
+                options: ["La Corée du Sud", "Le Japon", "La Chine", "Taïwan"],
+                correct: 1,
+                explanation: "Fondée en 1937, elle est devenue le premier constructeur mondial en volume. Son nom dérive du patronyme du fondateur, Toyoda, modifié pour des raisons graphiques.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 17,
+                question: "Quelle marque de soda est le principal concurrent de Coca-Cola ?",
+                options: ["Dr Pepper", "Pepsi", "Fanta", "Schweppes"],
+                correct: 1,
+                explanation: "Créée en 1893 par un pharmacien de Caroline du Nord, elle a bâti son image sur l'opposition frontale à son rival. Fanta appartient d'ailleurs à Coca-Cola.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 18,
+                question: "Quel réseau social a été racheté par Facebook en 2012 ?",
+                options: ["Twitter", "Instagram", "Snapchat", "TikTok"],
+                correct: 1,
+                explanation: "Le rachat a coûté environ un milliard de dollars, pour une application alors sans revenus et comptant treize employés. L'opération est restée un cas d'école.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 19,
+                question: "Quelle marque de luxe française est connue pour ses malles de voyage ?",
+                options: ["Chanel", "Louis Vuitton", "Cartier", "Dior"],
+                correct: 1,
+                explanation: "Louis Vuitton ouvre son atelier en 1854 et invente la malle à fond plat, empilable, en rupture avec les malles bombées de l'époque.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 20,
+                question: "Quel est le logo de la marque Shell ?",
+                options: ["Une goutte bleue", "Un coquillage", "Une flamme rouge", "Une étoile dorée"],
+                correct: 1,
+                explanation: "L'entreprise est née du commerce de coquillages décoratifs au dix-neuvième siècle. Le pecten jaune et rouge a été épuré une dizaine de fois.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 21,
+                question: "Quelle marque de sport allemande a été fondée par Rudolf Dassler ?",
+                options: ["Adidas", "Puma", "Uhlsport", "Erima"],
+                correct: 1,
+                explanation: "Après une brouille avec son frère Adolf en 1948, il fonde sa propre entreprise dans la même ville d'Herzogenaurach. Les deux marques y cohabitent encore.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 22,
+                question: "Quel moteur de recherche appartient au groupe Alphabet ?",
+                options: ["Bing", "Google", "Yahoo", "DuckDuckGo"],
+                correct: 1,
+                explanation: "Alphabet est créé en 2015 comme société mère pour séparer le moteur de recherche des autres activités du groupe. Bing appartient à Microsoft.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 23,
+                question: "Quelle marque horlogère suisse est associée à la couronne dorée ?",
+                options: ["Omega", "Rolex", "Tag Heuer", "Longines"],
+                correct: 1,
+                explanation: "Fondée à Londres en 1905 puis installée à Genève, elle a déposé la couronne à cinq pointes en 1925. Le nom aurait été choisi pour être prononçable partout.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 24,
+                question: "Quel est le produit phare de la marque Lego ?",
+                options: ["Des peluches", "Des briques de construction", "Des jeux de société", "Des figurines articulées"],
+                correct: 1,
+                explanation: "Le nom vient du danois leg godt, joue bien. La brique à tubes actuelle est brevetée en 1958 et reste compatible avec celles d'aujourd'hui.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 25,
+                question: "Quelle enseigne suédoise de mode est connue sous les initiales H&M ?",
+                options: ["Hennes & Mauritz", "House & Market", "Holm & Mansson", "Hansen & Møller"],
+                correct: 0,
+                explanation: "Hennes signifie à elle en suédois. Le nom s'est allongé après le rachat du magasin de chasse Mauritz Widforss en 1968.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 26,
+                question: "Quel constructeur produit la voiture Golf ?",
+                options: ["Renault", "Volkswagen", "Ford", "Fiat"],
+                correct: 1,
+                explanation: "Lancée en 1974 pour succéder à la Coccinelle, elle est l'une des voitures les plus vendues de l'histoire. Son nom vient du Gulf Stream, non du sport.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 27,
+                question: "Quelle marque de chaussures est reconnaissable à ses trois bandes ?",
+                options: ["Nike", "Adidas", "New Balance", "Asics"],
+                correct: 1,
+                explanation: "Les trois bandes sont déposées depuis 1949 et servaient à l'origine à renforcer la chaussure. La marque défend ce signe devant les tribunaux avec constance.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 28,
+                question: "Quelle plateforme de vidéo a été rachetée par Google en 2006 ?",
+                options: ["Dailymotion", "YouTube", "Vimeo", "Twitch"],
+                correct: 1,
+                explanation: "Le rachat s'est fait pour environ un milliard sept cents millions de dollars en actions. Le site avait alors moins de deux ans.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 29,
+                question: "Quelle marque française vend des pneus et un guide gastronomique ?",
+                options: ["Total", "Michelin", "Peugeot", "Citroën"],
+                correct: 1,
+                explanation: "Le guide naît en 1900 pour inciter les automobilistes à rouler davantage. Les étoiles apparaissent dans les années 1920 et 1930.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 30,
+                question: "Quel est le nom du personnage blanc en pneus de Michelin ?",
+                options: ["Monsieur Pneu", "Bibendum", "Michou", "Le Rouleur"],
+                correct: 1,
+                explanation: "Créé en 1898, il tire son nom d'une formule latine signifiant il faut boire. C'est l'une des plus anciennes mascottes commerciales encore en activité.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            }
+        ],
+        moyen: [
+            {
+                id: 101,
+                type: "vrai_faux",
+                question: "Le nom Google vient d'une faute d'orthographe.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Les fondateurs visaient googol, le nombre suivi de cent zéros, pour évoquer l'immensité du web. L'erreur de saisie est restée.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 102,
+                type: "vrai_faux",
+                question: "Amazon vendait uniquement des livres à ses débuts.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Lancée en 1994 comme librairie en ligne, l'entreprise ajoute la musique et la vidéo en 1998. Le nom fait référence au plus grand fleuve du monde.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 103,
+                type: "vrai_faux",
+                question: "Le nom Sony vient d'un mot japonais.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Il combine le latin sonus, le son, et l'expression anglaise sonny boy. Les fondateurs cherchaient un nom prononçable dans toutes les langues.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 104,
+                type: "vrai_faux",
+                question: "Le logo d'Amazon contient une flèche allant du A au Z.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Elle signifie que l'on y trouve tout, de A à Z, et dessine en même temps un sourire. Elle a été introduite en 2000.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 105,
+                type: "vrai_faux",
+                question: "La marque Volkswagen a été créée sous le régime nazi.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Fondée en 1937, elle devait produire une voiture du peuple accessible. L'entreprise a depuis reconnu et documenté son recours au travail forcé.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 106,
+                type: "vrai_faux",
+                question: "Nintendo a d'abord fabriqué des cartes à jouer.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Fondée en 1889 à Kyoto, elle produisait des cartes hanafuda. Elle ne se tourne vers le jeu vidéo qu'à partir des années 1970.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 107,
+                question: "Quelle entreprise possède les marques Zara, Bershka et Massimo Dutti ?",
+                options: ["H&M Group", "Inditex", "Fast Retailing", "Kering"],
+                correct: 1,
+                explanation: "Le groupe espagnol fondé par Amancio Ortega en 1985 est l'un des premiers distributeurs textiles mondiaux. Fast Retailing détient Uniqlo.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 108,
+                question: "Quel groupe français détient Louis Vuitton, Dior et Sephora ?",
+                options: ["Kering", "LVMH", "Richemont", "L'Oréal"],
+                correct: 1,
+                explanation: "Né en 1987 de la fusion de Louis Vuitton et Moët Hennessy, il réunit aujourd'hui plus de soixante-quinze maisons. Kering détient Gucci et Balenciaga.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 109,
+                question: "Quel est le nom d'origine de la marque Nike ?",
+                options: ["Oregon Athletics", "Blue Ribbon Sports", "Pacific Track", "Beaverton Shoes"],
+                correct: 1,
+                explanation: "L'entreprise importait d'abord des chaussures japonaises sous ce nom, de 1964 à 1971. Elle prend ensuite le nom de la déesse grecque de la victoire.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 110,
+                question: "Quelle marque a lancé le premier lecteur de musique numérique iPod ?",
+                options: ["Sony", "Apple", "Creative", "Microsoft"],
+                correct: 1,
+                explanation: "Sorti en 2001, il stockait mille chansons dans une poche. Il a précédé et préparé le succès de l'iPhone six ans plus tard.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 111,
+                question: "Quel groupe possède les marques Nestlé, Nespresso et KitKat ?",
+                options: ["Unilever", "Nestlé", "Mondelez", "Danone"],
+                correct: 1,
+                explanation: "Fondée en Suisse en 1866, l'entreprise est le premier groupe agroalimentaire mondial. Elle détient plus de deux mille marques.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 112,
+                question: "Quelle marque de luxe a pour emblème un double C entrelacé ?",
+                options: ["Cartier", "Chanel", "Céline", "Chloé"],
+                correct: 1,
+                explanation: "Le monogramme apparaît en 1925, d'abord sur les flacons de parfum. Son origine exacte, entre initiales et motif architectural, reste débattue.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 113,
+                question: "Quelle entreprise a inventé le Post-it ?",
+                options: ["Bic", "3M", "Stabilo", "Rhodia"],
+                correct: 1,
+                explanation: "Un chercheur avait mis au point une colle jugée trop faible en 1968. Un collègue y voit six ans plus tard le moyen de marquer ses partitions sans les abîmer.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 114,
+                question: "Quel est le pays d'origine de la marque Ferrero ?",
+                options: ["La France", "L'Italie", "La Belgique", "La Suisse"],
+                correct: 1,
+                explanation: "Fondée en 1946 dans le Piémont, elle produit le Nutella, les Kinder et les Ferrero Rocher. La pâte à tartiner naît d'une pénurie de cacao d'après-guerre.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 115,
+                question: "Quelle marque automobile appartient au groupe Volkswagen ?",
+                options: ["Alfa Romeo", "Porsche", "Maserati", "Jaguar"],
+                correct: 1,
+                explanation: "Le groupe détient aussi Audi, Seat, Skoda, Bentley et Lamborghini. Alfa Romeo et Maserati relèvent de Stellantis.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 116,
+                question: "Quelle marque de soda a été créée par un pharmacien en 1886 ?",
+                options: ["Pepsi", "Coca-Cola", "Orangina", "7 Up"],
+                correct: 1,
+                explanation: "John Pemberton la conçoit à Atlanta comme un tonique. Le nom et la calligraphie sont l'œuvre de son comptable, Frank Robinson.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 117,
+                question: "Que signifie le sigle IBM ?",
+                options: ["Integrated Business Machines", "International Business Machines", "Information Binary Model", "Industrial Board Manufacturing"],
+                correct: 1,
+                explanation: "L'entreprise prend ce nom en 1924. Son surnom Big Blue vient de la couleur de ses ordinateurs centraux.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 118,
+                question: "Quelle marque possède le slogan Parce que je le vaux bien ?",
+                options: ["Nivea", "L'Oréal", "Garnier", "Dove"],
+                correct: 1,
+                explanation: "Écrit en 1971 par une rédactrice de vingt-trois ans, il rompait avec les publicités s'adressant aux femmes à la troisième personne. Il a été traduit dans des dizaines de langues.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 119,
+                question: "Quelle entreprise a créé la console PlayStation ?",
+                options: ["Nintendo", "Sony", "Sega", "Atari"],
+                correct: 1,
+                explanation: "Le projet naît d'une collaboration avortée avec Nintendo sur un lecteur de disques. Sony poursuit seul et sort la console en 1994.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 120,
+                question: "Quelle marque de bière irlandaise est connue pour sa mousse épaisse ?",
+                options: ["Heineken", "Guinness", "Carlsberg", "Stella Artois"],
+                correct: 1,
+                explanation: "Brassée à Dublin depuis 1759, elle doit sa couleur à l'orge torréfié. Son bail sur la brasserie de Saint James's Gate courait sur neuf mille ans.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 121,
+                question: "Quel groupe détient Gucci, Saint Laurent et Balenciaga ?",
+                options: ["LVMH", "Kering", "Richemont", "Prada Group"],
+                correct: 1,
+                explanation: "Anciennement Pinault-Printemps-Redoute, le groupe se recentre sur le luxe dans les années 2000. Il prend le nom de Kering en 2013.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 122,
+                question: "Quelle marque a popularisé le rasoir jetable ?",
+                options: ["Wilkinson", "Bic", "Gillette", "Schick"],
+                correct: 1,
+                explanation: "L'entreprise française lance le rasoir jetable en 1975, après le stylo à bille et le briquet. Sa stratégie repose sur des objets simples et bon marché.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 123,
+                question: "Quel est le nom de la police de caractères longtemps associée à IKEA ?",
+                options: ["Helvetica puis Verdana", "Futura puis Noto", "Arial puis Roboto", "Garamond puis Georgia"],
+                correct: 0,
+                explanation: "Le passage à Verdana en 2009 a provoqué une polémique inattendue chez les typographes. La marque a justifié le choix par la cohérence entre imprimé et écran.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 124,
+                question: "Quelle entreprise a lancé le premier téléphone mobile commercialisé ?",
+                options: ["Nokia", "Motorola", "Ericsson", "Siemens"],
+                correct: 1,
+                explanation: "Le DynaTAC 8000X sort en 1983, pèse près de huit cents grammes et coûte l'équivalent d'une voiture. Son autonomie était d'environ trente minutes.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 125,
+                question: "Quelle marque de vêtements de sport est née au Japon en 1949 ?",
+                options: ["Mizuno", "Asics", "Onitsuka Tiger seule", "Descente"],
+                correct: 1,
+                explanation: "Fondée par Kihachiro Onitsuka, elle prend le nom d'Asics en 1977, acronyme d'une devise latine sur l'esprit sain dans un corps sain.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 126,
+                question: "Quelle enseigne française de distribution a été fondée en 1958 ?",
+                options: ["Auchan", "Carrefour", "Leclerc", "Intermarché"],
+                correct: 1,
+                explanation: "Le premier magasin ouvre à Annecy, puis le premier hypermarché à Sainte-Geneviève-des-Bois en 1963. Le nom vient de son emplacement à un carrefour.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 127,
+                question: "Quel est le logo de la marque Audi comparé à celui d'Auto Union ?",
+                options: ["Il en est totalement distinct", "Il en est directement hérité", "Il a été créé en 1990", "Il vient de DKW seule"],
+                correct: 1,
+                explanation: "Auto Union réunissait Audi, DKW, Horch et Wanderer en 1932, d'où les quatre anneaux. Audi a conservé le symbole après la disparition du consortium.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 128,
+                question: "Quelle marque de luxe italienne est connue pour son nylon noir ?",
+                options: ["Bottega Veneta", "Prada", "Tod's", "Etro"],
+                correct: 1,
+                explanation: "Miuccia Prada lance en 1984 un sac à dos en nylon technique, matière alors jugée indigne du luxe. Le succès redéfinit la maison.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 129,
+                question: "Quelle entreprise détient les marques Nutella et Kinder ?",
+                options: ["Mondelez", "Ferrero", "Mars", "Lindt"],
+                correct: 1,
+                explanation: "Le groupe familial italien reste non coté en Bourse. Il a racheté depuis des marques comme Thorntons et une partie de Nestlé aux États-Unis.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 130,
+                question: "Quel est le principe d'une marque blanche ?",
+                options: ["Une marque dont le logo n'a jamais fait l'objet d'un dépôt", "Un produit fabriqué par un tiers et vendu sous une autre marque", "Une marque réservée aux produits haut de gamme et au luxe", "Une marque exploitée dans un seul pays du marché européen"],
+                correct: 1,
+                explanation: "Les distributeurs y recourent pour leurs gammes propres. Le fabricant reste souvent le même que pour les marques nationales concurrentes.",
+                source: "Institut national de la propriété industrielle — registre des marques."
+            }
+        ],
+        difficile: [
+            {
+                id: 201,
+                type: "vrai_faux",
+                question: "Une marque déposée doit être renouvelée périodiquement.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! En France comme dans l'Union européenne, l'enregistrement vaut dix ans et se renouvelle indéfiniment. Faute de renouvellement, la marque tombe dans le domaine public.",
+                source: "Institut national de la propriété industrielle — registre et guides des marques."
+            },
+            {
+                id: 202,
+                type: "vrai_faux",
+                question: "Un nom de marque peut devenir un nom commun et perdre sa protection.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! On parle de dégénérescence. Thermos, Escalator ou Aspirine ont perdu leur protection dans certains pays faute d'avoir été défendus assez vigoureusement.",
+                source: "Organisation mondiale de la propriété intellectuelle — droit des marques."
+            },
+            {
+                id: 203,
+                type: "vrai_faux",
+                question: "Une couleur seule ne peut jamais constituer une marque.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Une couleur peut être enregistrée si elle a acquis un caractère distinctif par l'usage. Le rouge des semelles Louboutin et le violet Milka en sont des exemples.",
+                source: "Organisation mondiale de la propriété intellectuelle — droit des marques."
+            },
+            {
+                id: 204,
+                type: "vrai_faux",
+                question: "Le nom Kodak a été inventé sans signification particulière.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! George Eastman voulait un mot court, imprononçable de travers et sans équivalent existant. Il aimait la lettre K, jugée forte et incisive.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 205,
+                type: "vrai_faux",
+                question: "Le logo de FedEx contient une flèche cachée.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Elle se forme dans l'espace entre le E et le x, et symbolise la précision et la rapidité. La plupart des gens ne la voient qu'une fois qu'on la leur montre.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 206,
+                type: "vrai_faux",
+                question: "Une marque notoire bénéficie d'une protection élargie au-delà de ses produits.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Sa renommée lui permet de s'opposer à des usages dans des secteurs où elle n'est pas enregistrée. Encore faut-il démontrer cette notoriété.",
+                source: "Organisation mondiale de la propriété intellectuelle — droit des marques."
+            },
+            {
+                id: 207,
+                question: "Que désigne la déchéance d'une marque pour défaut d'exploitation ?",
+                options: ["Sa cession forcée à un concurrent", "Sa perte après cinq ans sans usage sérieux", "Son changement de classe de produits", "Sa limitation à un seul territoire"],
+                correct: 1,
+                explanation: "Le droit des marques n'admet pas les dépôts purement défensifs. Un tiers peut demander la déchéance si la marque n'est pas exploitée.",
+                source: "Institut national de la propriété industrielle — registre et guides des marques."
+            },
+            {
+                id: 208,
+                question: "Que sont les classes de Nice dans le dépôt d'une marque ?",
+                options: ["Les niveaux de protection juridique", "Une classification des produits et services", "Les catégories de contrefaçon", "Les échelons de redevance annuelle"],
+                correct: 1,
+                explanation: "La classification internationale compte quarante-cinq classes. Le déposant doit désigner celles qui le concernent, ce qui délimite la portée de sa protection.",
+                source: "Organisation mondiale de la propriété intellectuelle — droit des marques."
+            },
+            {
+                id: 209,
+                question: "Quelle marque a fait du rouge Pantone 485 un élément de son identité ?",
+                options: ["Ferrari", "Coca-Cola", "Netflix", "YouTube"],
+                correct: 1,
+                explanation: "L'usage constant d'une même teinte depuis plus d'un siècle a rendu ce rouge indissociable de la marque. Les codes couleurs figurent dans ses chartes internes.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 210,
+                question: "Que désigne le co-branding ?",
+                options: ["Le rachat d'une marque par une concurrente", "L'association de deux marques sur un même produit", "La copie autorisée d'un logo sous licence", "Le dépôt d'une même marque dans deux pays"],
+                correct: 1,
+                explanation: "Chaque marque apporte sa notoriété et touche l'audience de l'autre. Les collaborations entre maisons de luxe et marques de sport en sont l'exemple le plus visible.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 211,
+                question: "Quel est le principe du brand stretching ?",
+                options: ["Allonger la durée de vie d'un produit", "Étendre une marque à des catégories nouvelles", "Traduire un nom dans plusieurs langues", "Réduire la gamme à un seul produit"],
+                correct: 1,
+                explanation: "Une marque de stylos qui lance des briquets puis des rasoirs en est un cas classique. L'extension échoue si elle s'éloigne trop de la promesse d'origine.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 212,
+                question: "Que signifie le symbole ® apposé à côté d'un nom ?",
+                options: ["Que la marque est en cours de dépôt", "Que la marque est enregistrée", "Que le produit est recyclable", "Que le nom est une raison sociale"],
+                correct: 1,
+                explanation: "Le symbole TM signale au contraire un usage revendiqué sans enregistrement effectif. En France, l'usage du ® sur une marque non enregistrée est trompeur.",
+                source: "Institut national de la propriété industrielle — registre et guides des marques."
+            },
+            {
+                id: 213,
+                question: "Quelle entreprise a été fondée sous le nom de Tokyo Tsushin Kogyo ?",
+                options: ["Panasonic", "Sony", "Toshiba", "Sharp"],
+                correct: 1,
+                explanation: "Le nom est changé en 1958 pour faciliter l'expansion internationale. Les fondateurs cherchaient un mot court, latinisable et prononçable partout.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 214,
+                question: "Que désigne l'identité de marque par opposition à l'image de marque ?",
+                options: ["Ce que la marque veut projeter", "Ce que le public perçoit réellement", "Le logo uniquement", "Le chiffre d'affaires réalisé"],
+                correct: 0,
+                explanation: "L'identité est émise par l'entreprise, l'image est reçue par le public. L'écart entre les deux est justement l'objet du travail de communication.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 215,
+                question: "Quelle marque de luxe a été relancée grâce au succès d'un sac en 1997 ?",
+                options: ["Balenciaga", "Fendi", "Celine", "Loewe"],
+                correct: 1,
+                explanation: "Le sac Baguette, porté sous le bras comme un pain, devient un phénomène mondial. Il inaugure l'ère du sac vedette porteur du chiffre d'affaires.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 216,
+                question: "Que désigne une marque ombrelle ?",
+                options: ["Une marque protégeant plusieurs logos", "Une marque unique couvrant des gammes variées", "Une marque saisonnière", "Une marque limitée à la distribution"],
+                correct: 1,
+                explanation: "Une seule signature porte l'ensemble des produits, ce qui mutualise les investissements publicitaires. L'inconvénient est qu'une crise sur un produit rejaillit sur tous.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 217,
+                question: "Quelle entreprise a inventé le lecteur MP3 avant Apple ?",
+                options: ["Aucune, Apple fut la première", "Plusieurs, dont Saehan et Diamond", "Sony seule", "Philips seule"],
+                correct: 1,
+                explanation: "Le MPMan de Saehan sort en 1998 et le Rio de Diamond la même année. Apple n'a pas inventé le format mais l'usage grand public qui l'a imposé.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 218,
+                question: "Que désigne le goodwill dans la valorisation d'une entreprise ?",
+                options: ["Ses stocks de marchandises invendues", "La survaleur liée notamment à sa marque", "Ses dettes financières à long terme", "Son parc immobilier et ses entrepôts"],
+                correct: 1,
+                explanation: "C'est l'écart entre le prix payé lors d'un rachat et la valeur comptable des actifs. La notoriété de la marque en constitue souvent la part principale.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 219,
+                question: "Quelle marque automobile a repris le nom d'un cheval de course ?",
+                options: ["Jaguar, du constructeur britannique", "Mustang, modèle de Ford", "Bronco, autre modèle américain", "Impala, produite par Chevrolet"],
+                correct: 1,
+                explanation: "L'origine du nom est disputée : cheval sauvage américain ou avion de chasse P-51 Mustang. Ford a laissé les deux récits coexister.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 220,
+                question: "Que désigne le brand purpose dans la communication récente ?",
+                options: ["Le positionnement tarifaire", "La raison d'être sociétale revendiquée", "Le nombre de points de vente", "La cible démographique principale"],
+                correct: 1,
+                explanation: "Les marques y affirment un engagement dépassant le produit. La démarche est critiquée quand l'engagement affiché ne correspond pas aux pratiques réelles.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 221,
+                question: "Quelle enseigne a popularisé le concept de magasin d'usine en France ?",
+                options: ["Décathlon, avec ses magasins d'écoulement", "Les centres de marques type McArthurGlen", "Leroy Merlin et ses dépôts régionaux", "Kiabi, par ses opérations de déstockage"],
+                correct: 1,
+                explanation: "Ces centres regroupent des boutiques de marques écoulant fins de série et invendus. Le modèle vient des outlets américains.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 222,
+                question: "Que désigne la contrefaçon par imitation, distincte de la copie servile ?",
+                options: ["Une reproduction strictement à l'identique", "Une ressemblance créant un risque de confusion", "Une importation parallèle hors du réseau", "Une licence arrivée à expiration"],
+                correct: 1,
+                explanation: "Le juge apprécie l'impression d'ensemble produite sur un consommateur moyennement attentif. Une différence de détail ne suffit donc pas à écarter la contrefaçon.",
+                source: "Institut national de la propriété industrielle — registre et guides des marques."
+            },
+            {
+                id: 223,
+                question: "Quelle marque japonaise de vêtements appartient au groupe Fast Retailing ?",
+                options: ["Muji", "Uniqlo", "Comme des Garçons", "Beams"],
+                correct: 1,
+                explanation: "Fondée en 1984 à Hiroshima, elle mise sur des basiques techniques plutôt que sur les tendances. Le groupe détient aussi Theory et GU.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 224,
+                question: "Que désigne une licence de marque ?",
+                options: ["La cession définitive de la marque à un tiers", "L'autorisation d'exploiter la marque contre redevance", "Le dépôt de la marque dans un pays étranger", "La protection du nom de domaine associé"],
+                correct: 1,
+                explanation: "Le propriétaire garde la marque mais en concède l'usage, souvent par catégorie et par territoire. Le luxe y a massivement recouru pour les parfums et les lunettes.",
+                source: "Institut national de la propriété industrielle — registre et guides des marques."
+            },
+            {
+                id: 225,
+                question: "Quelle entreprise a échoué avec le lancement du New Coke en 1985 ?",
+                options: ["PepsiCo", "The Coca-Cola Company", "Dr Pepper Snapple", "Cadbury Schweppes"],
+                correct: 1,
+                explanation: "La nouvelle formule provoque un rejet massif malgré des tests favorables. L'ancienne recette revient en moins de trois mois sous le nom Coca-Cola Classic.",
+                source: "Encyclopædia Britannica — notices d'entreprises."
+            },
+            {
+                id: 226,
+                question: "Que désigne le terme flagship pour une marque ?",
+                options: ["Le produit le moins cher", "La boutique vitrine emblématique", "Le fournisseur principal", "Le premier employé recruté"],
+                correct: 1,
+                explanation: "Ce magasin phare, souvent déficitaire, sert de manifeste architectural et médiatique. Il concentre l'expérience complète de la marque.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 227,
+                question: "Quelle marque a pour signature sonore quatre notes associées à Intel ?",
+                options: ["Le Nokia Tune", "Le Intel Inside bong", "Le jingle de Microsoft", "Le thème de Samsung"],
+                correct: 1,
+                explanation: "Composé en 1994, ce motif de trois secondes accompagne la campagne Intel Inside. Il illustre la stratégie d'un composant devenu marque visible du grand public.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 228,
+                question: "Que permet le dépôt d'une marque au niveau de l'Union européenne ?",
+                options: ["Une protection limitée au seul pays de dépôt", "Une protection uniforme dans tous les États membres", "Une exonération totale de redevance annuelle", "Une durée illimitée sans aucun renouvellement"],
+                correct: 1,
+                explanation: "Un seul dépôt auprès de l'office européen couvre l'ensemble des États membres. Son revers est qu'un motif de refus dans un seul pays bloque tout l'enregistrement.",
+                source: "Organisation mondiale de la propriété intellectuelle — droit des marques."
+            },
+            {
+                id: 229,
+                question: "Quelle entreprise a longtemps refusé la publicité télévisée pour se concentrer sur la qualité ?",
+                options: ["Zara, qui limite sa publicité aux emplacements", "Aucune de ces marques n'a durablement tenu cette ligne", "Décathlon, concentrée sur ses propres marques", "Primark, longtemps absente des écrans publicitaires"],
+                correct: 1,
+                explanation: "Zara a longtemps limité sa publicité au choix de ses emplacements, mais aucune de ces enseignes n'a maintenu une absence totale de communication. Le raccourci est fréquent mais inexact.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            },
+            {
+                id: 230,
+                question: "Que désigne le rebranding d'une entreprise ?",
+                options: ["L'ouverture de nouveaux points de vente à l'étranger", "Le changement d'identité visuelle et parfois de nom", "Le rachat pur et simple d'une entreprise concurrente", "La création d'une filiale dédiée à un marché"],
+                correct: 1,
+                explanation: "L'opération vise à corriger une image, accompagner un repositionnement ou tourner une page. Elle échoue souvent quand le changement reste purement cosmétique.",
+                source: "Archives d'entreprise et rapports annuels publiés."
+            }
+        ]
     }
 };

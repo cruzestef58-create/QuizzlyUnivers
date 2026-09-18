@@ -56,6 +56,8 @@ const ICONES = {
 
   note: `<img src="img/note.png" alt="" class="img-icone" width="256" height="256">`,
   micro: `<img src="img/micro.png" alt="" class="img-icone" width="256" height="256">`,
+  mannequin: `<img src="img/mannequin.png" alt="" class="img-icone" width="256" height="256">`,
+  etiquette: `<img src="img/etiquette.png" alt="" class="img-icone" width="256" height="256">`,
   chrono: `<img src="img/chrono.png" alt="" class="img-icone" width="256" height="256">`,
 };
 

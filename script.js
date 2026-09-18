@@ -919,8 +919,15 @@ const categories = {
     musique: {
         label: '🎧 Musique',
         quizzes: [
-            { icon: 'note', title: 'La Musique', desc: 'Instruments, solfège, grands compositeurs et histoire des musiques du monde.', url: 'quiz-musique.html' , nouveau: true },
-            { icon: 'micro', title: 'Le Rap', desc: 'Origines du hip-hop, artistes cultes, albums majeurs et rap français.', url: 'quiz-rap.html' , nouveau: true },
+            { icon: 'note', title: 'La Musique', desc: 'Instruments, solfège, grands compositeurs et histoire des musiques du monde.', url: 'quiz-musique.html' },
+            { icon: 'micro', title: 'Le Rap', desc: 'Origines du hip-hop, artistes cultes, albums majeurs et rap français.', url: 'quiz-rap.html' },
+        ]
+    },
+    modemarques: {
+        label: '👗 Mode & Marques',
+        quizzes: [
+            { icon: 'mannequin', title: 'La Mode', desc: 'Vêtements, créateurs, matières et grandes heures de la mode.', url: 'quiz-mode.html', nouveau: true },
+            { icon: 'etiquette', title: 'Les Marques', desc: 'Logos, slogans, fondateurs et histoire des grandes marques.', url: 'quiz-marques.html', nouveau: true },
         ]
     },
     filmsseries: {
@@ -1407,6 +1414,30 @@ function startQuizRap(difficulty) {
     document.getElementById('quiz-container').style.display = 'block';
 
     const quizData = quizzesData.rap;
+    quizManager = new QuizManager(quizData, difficulty);
+    quizManager.init();
+
+    const nextBtn = document.getElementById('next-button');
+    nextBtn.onclick = () => quizManager.nextQuestion();
+}
+
+function startQuizMode(difficulty) {
+    document.getElementById('difficulty-selection').style.display = 'none';
+    document.getElementById('quiz-container').style.display = 'block';
+
+    const quizData = quizzesData.mode;
+    quizManager = new QuizManager(quizData, difficulty);
+    quizManager.init();
+
+    const nextBtn = document.getElementById('next-button');
+    nextBtn.onclick = () => quizManager.nextQuestion();
+}
+
+function startQuizMarques(difficulty) {
+    document.getElementById('difficulty-selection').style.display = 'none';
+    document.getElementById('quiz-container').style.display = 'block';
+
+    const quizData = quizzesData.marques;
     quizManager = new QuizManager(quizData, difficulty);
     quizManager.init();
 
