@@ -366,7 +366,7 @@
         }
         .speed-rules {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            grid-template-columns: repeat(4, minmax(0, 1fr));
             gap: 1rem;
             margin: 1.5rem 0 2rem;
         }
@@ -385,6 +385,68 @@
             .speed-options { grid-template-columns: 1fr; }
             .speed-stats { gap: 1.2rem; }
         }
+    
+        /* ── Refonte : même sobriété que le reste du site ──
+           On garde la barre du chrono en couleur, elle signale l'urgence. */
+        .speed-hero {
+            background: transparent;
+            border: none;
+            box-shadow: none;
+        }
+        .speed-hero::before { display: none; }
+        .speed-hero h1 {
+            background: none;
+            -webkit-background-clip: border-box;
+            background-clip: border-box;
+            -webkit-text-fill-color: currentColor;
+            color: var(--texte);
+            font-weight: 800;
+            letter-spacing: -0.03em;
+        }
+        .speed-hero p { color: var(--texte-doux); }
+        .speed-card {
+            background: var(--surface);
+            border: 1px solid var(--bord);
+            box-shadow: none;
+            border-radius: var(--rayon);
+        }
+        .speed-opt {
+            background: var(--surface-2);
+            border: 1px solid var(--bord);
+            border-radius: var(--rayon-petit);
+            box-shadow: none;
+        }
+        .speed-opt:hover:not(:disabled) {
+            border-color: var(--texte-faible);
+            transform: none;
+            box-shadow: none;
+        }
+        .speed-rule {
+            background: var(--surface);
+            border: 1px solid var(--bord);
+            box-shadow: none;
+        }
+        .final-score-circle {
+            background: conic-gradient(var(--accent) var(--pct), var(--surface-2) 0%);
+        }
+        .final-score-circle::before { background: var(--surface); }
+        .final-score-pts { color: var(--texte); }
+        .btn-speed {
+            background: var(--accent);
+            color: var(--sur-accent);
+            border: none;
+            border-radius: var(--rayon-petit);
+            padding: 0.9rem 2.2rem;
+            box-shadow: none;
+        }
+        .btn-speed::before { display: none; }
+        .btn-speed:hover {
+            background: var(--accent-fort);
+            transform: none;
+            box-shadow: none;
+        }
+        .btn-speed-sub { opacity: 0.75; }
+        @media (max-width: 700px) { .speed-rules { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     </style>
 
     <script type="application/ld+json">
@@ -419,8 +481,8 @@
             <ul class="nav-menu">
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="javascript:void(0)" class="suggestion-button" onclick="suggestNewTheme()">Proposer<span class="nav-long">&nbsp;un thème</span></a></li>
-                <li><a href="javascript:void(0)" class="report-button" onclick="openReportModal()">🐛 Signaler<span class="nav-long">&nbsp;/ Suggérer</span></a></li>
-                <li><a href="javascript:void(0)" class="nav-support" onclick="openSupportModal()">♥ Soutenir</a></li>
+                <li><a href="javascript:void(0)" class="report-button" onclick="openReportModal()">Signaler<span class="nav-long">&nbsp;une erreur</span></a></li>
+                <li><a href="javascript:void(0)" class="nav-support" onclick="openSupportModal()">Soutenir</a></li>
             </ul>
         </div>
     </nav>
@@ -440,28 +502,24 @@
             <div id="start-screen" class="speed-start">
                 <div class="speed-rules">
                     <div class="speed-rule">
-                        <div class="speed-rule-icon">⏱️</div>
                         <div class="speed-rule-title">10 secondes</div>
                         <div class="speed-rule-desc">Par question</div>
                     </div>
                     <div class="speed-rule">
-                        <div class="speed-rule-icon">⚡</div>
                         <div class="speed-rule-title">Jusqu'à 100 pts</div>
                         <div class="speed-rule-desc">Plus vite = plus de points</div>
                     </div>
                     <div class="speed-rule">
-                        <div class="speed-rule-icon">🎯</div>
                         <div class="speed-rule-title">10 questions</div>
                         <div class="speed-rule-desc">Culture générale aléatoire</div>
                     </div>
                     <div class="speed-rule">
-                        <div class="speed-rule-icon">🏆</div>
                         <div class="speed-rule-title">Max 1000 pts</div>
                         <div class="speed-rule-desc">Score parfait = répondre vite et bien</div>
                     </div>
                 </div>
                 <button class="btn-speed" onclick="SpeedQuiz.start()" style="font-size: 1.3rem; padding: 1.2rem 3rem;">
-                    ⚡ Lancer le Chrono !
+                    Lancer le chrono
                     <span class="btn-speed-sub">Prêt(e) ? C'est parti !</span>
                 </button>
             </div>

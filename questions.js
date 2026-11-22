@@ -19919,5 +19919,2249 @@ const quizzesData = {
                 source: "Archives d'entreprise et rapports annuels publiés."
             }
         ]
+    },
+    savane: {
+        title: "La Savane",
+        description: "Animaux, plantes et grands équilibres des savanes africaines",
+        facile: [
+            {
+                id: 1,
+                type: "vrai_faux",
+                question: "La savane est un paysage d'herbes hautes parsemé d'arbres.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Elle se distingue de la forêt par un couvert d'arbres discontinu et un tapis de graminées qui domine le paysage.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 2,
+                type: "vrai_faux",
+                question: "La girafe est l'animal terrestre le plus grand du monde.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Un mâle peut dépasser cinq mètres. Son cou ne compte pourtant que sept vertèbres, comme le nôtre, mais chacune mesure près de vingt-cinq centimètres.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 3,
+                type: "vrai_faux",
+                question: "Le zèbre a la peau blanche sous ses rayures.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Sa peau est noire. Les rayures blanches correspondent à des zones où les poils ne produisent pas de pigment.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 4,
+                type: "vrai_faux",
+                question: "L'autruche est capable de voler sur de courtes distances.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Trop lourde pour décoller, elle compense par la course : elle atteint environ soixante-dix kilomètres par heure.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 5,
+                type: "vrai_faux",
+                question: "L'éléphant d'Afrique a de plus grandes oreilles que l'éléphant d'Asie.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Ces grandes oreilles très vascularisées lui servent de radiateurs : en les agitant, il refroidit son sang.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 6,
+                type: "vrai_faux",
+                question: "La saison des pluies et la saison sèche rythment la vie de la savane.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! L'alternance des deux saisons commande la pousse de l'herbe et donc les déplacements de nombreux herbivores.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 7,
+                question: "Quel est l'animal terrestre le plus rapide de la savane ?",
+                options: ["Le guépard", "Le lion", "L'antilope", "Le zèbre"],
+                correct: 0,
+                explanation: "Il peut dépasser cent kilomètres par heure, mais seulement sur quelques centaines de mètres avant de s'épuiser.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 8,
+                question: "Sur quel continent se trouve la plus grande étendue de savane ?",
+                options: ["L'Asie", "L'Afrique", "L'Amérique du Sud", "L'Océanie"],
+                correct: 1,
+                explanation: "Les savanes couvrent près de la moitié du continent africain, de part et d'autre de la forêt équatoriale.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 9,
+                question: "Quel arbre au tronc énorme est emblématique de la savane africaine ?",
+                options: ["Le chêne", "Le baobab", "Le sapin", "Le bouleau"],
+                correct: 1,
+                explanation: "Son tronc stocke des milliers de litres d'eau pour traverser la saison sèche. Certains individus ont plus de mille ans.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 10,
+                question: "Quel herbivore migre par centaines de milliers dans le Serengeti ?",
+                options: ["Le gnou", "La girafe", "Le rhinocéros", "Le phacochère"],
+                correct: 0,
+                explanation: "Plus d'un million de gnous suivent chaque année les pluies entre la Tanzanie et le Kenya.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 11,
+                question: "Quel animal de la savane rit selon la croyance populaire ?",
+                options: ["Le chacal", "La hyène tachetée", "Le babouin", "Le lycaon"],
+                correct: 1,
+                explanation: "Ses vocalisations aiguës ressemblent à des rires, mais elles traduisent souvent l'excitation ou la soumission au sein du clan.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 12,
+                question: "Quel grand animal passe ses journées dans l'eau des rivières ?",
+                options: ["L'hippopotame", "Le buffle", "L'éland", "Le koudou"],
+                correct: 0,
+                explanation: "Il se protège ainsi du soleil, sa peau fine supportant mal la chaleur. Il sort brouter la nuit.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 13,
+                question: "Quel est le nom du célèbre parc du Kenya voisin du Serengeti ?",
+                options: ["Le Kruger", "Le Masai Mara", "L'Etosha", "Le Chobe"],
+                correct: 1,
+                explanation: "Il prolonge le Serengeti au nord et accueille la grande migration de juillet à octobre.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 14,
+                question: "Que mange principalement une girafe ?",
+                options: ["De l'herbe rase", "Les feuilles des acacias", "Des petits rongeurs", "Des fruits tombés"],
+                correct: 1,
+                explanation: "Sa langue préhensile d'environ quarante-cinq centimètres attrape les feuilles entre les épines.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 15,
+                question: "Quel félin vit en groupe dans la savane ?",
+                options: ["Le guépard", "Le lion", "Le léopard", "Le caracal"],
+                correct: 1,
+                explanation: "C'est le seul félin réellement social. Les autres chassent et vivent seuls.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 16,
+                question: "Quel animal possède une corne sur le nez ?",
+                options: ["L'hippopotame", "Le rhinocéros", "Le buffle", "L'éléphant"],
+                correct: 1,
+                explanation: "Sa corne est faite de kératine, comme nos ongles. Elle est pourtant au cœur d'un braconnage intense.",
+                source: "Union internationale pour la conservation de la nature — Liste rouge."
+            },
+            {
+                id: 17,
+                question: "Quel oiseau charognard plane au-dessus de la savane ?",
+                options: ["Le flamant", "Le vautour", "Le pélican", "Le héron"],
+                correct: 1,
+                explanation: "Il repère les carcasses à des kilomètres et nettoie la savane des cadavres, limitant les maladies.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 18,
+                question: "Comment appelle-t-on un groupe d'éléphants ?",
+                options: ["Une meute", "Un troupeau", "Un banc", "Une colonie"],
+                correct: 1,
+                explanation: "Il est mené par une vieille femelle, la matriarche, qui mémorise les points d'eau.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 19,
+                question: "Quel animal construit d'immenses monticules de terre ?",
+                options: ["La fourmi", "Le termite", "L'abeille", "La guêpe"],
+                correct: 1,
+                explanation: "Leurs termitières dépassent parfois cinq mètres et sont ventilées pour réguler la température.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 20,
+                question: "Quel petit cochon sauvage se met à genoux pour brouter ?",
+                options: ["Le phacochère", "Le potamochère", "Le pécari", "Le babiroussa"],
+                correct: 0,
+                explanation: "Ses callosités aux genoux lui permettent de brouter l'herbe rase. Il fuit la queue dressée comme une antenne.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 21,
+                question: "Quel est le principal danger pour le rhinocéros ?",
+                options: ["Les longues sécheresses", "Le braconnage pour sa corne", "Les attaques de lions", "Les maladies du bétail"],
+                correct: 1,
+                explanation: "Sa corne se vend très cher sur les marchés illégaux, malgré l'absence de propriété médicinale prouvée.",
+                source: "Union internationale pour la conservation de la nature — Liste rouge."
+            },
+            {
+                id: 22,
+                question: "Quel primate vit en grandes troupes dans la savane ?",
+                options: ["Le gorille", "Le babouin", "L'orang-outan", "Le gibbon"],
+                correct: 1,
+                explanation: "Ses troupes peuvent compter plus de cent individus, organisées selon une hiérarchie stricte.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 23,
+                question: "Quel reptile guette les gnous lors de la traversée des rivières ?",
+                options: ["Le varan du Nil", "Le crocodile du Nil", "L'iguane vert géant", "Le python de Seba"],
+                correct: 1,
+                explanation: "Il peut dépasser cinq mètres et attend les migrateurs dans la rivière Mara.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 24,
+                question: "Quelle couleur a le pelage du lion ?",
+                options: ["Rayé noir et blanc", "Fauve, couleur sable", "Tacheté noir", "Gris foncé"],
+                correct: 1,
+                explanation: "Cette teinte se fond dans l'herbe sèche, ce qui l'aide à approcher ses proies.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 25,
+                question: "Quel animal de la savane est le plus lourd ?",
+                options: ["L'hippopotame", "L'éléphant d'Afrique", "Le rhinocéros blanc", "Le buffle"],
+                correct: 1,
+                explanation: "Un mâle peut dépasser six tonnes. C'est le plus grand animal terrestre actuel.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 26,
+                question: "Que fait un guépard après une course ?",
+                options: ["Il dévore sa proie immédiatement", "Il reprend son souffle plusieurs minutes", "Il relance aussitôt une autre course", "Il grimpe se reposer dans un arbre"],
+                correct: 1,
+                explanation: "Sa température corporelle grimpe fortement. Ce temps de récupération l'expose au vol de sa proie par les lions ou hyènes.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 27,
+                question: "Quel animal a un long cou et des taches brunes ?",
+                options: ["Le zèbre", "La girafe", "L'okapi", "L'antilope"],
+                correct: 1,
+                explanation: "Comme les rayures du zèbre, son motif est unique à chaque individu.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 28,
+                question: "Quel est le rôle des grands herbivores dans la savane ?",
+                options: ["Ils plantent de nouveaux arbres", "Ils empêchent la forêt de gagner du terrain", "Ils creusent le lit des rivières", "Ils n'y jouent aucun rôle particulier"],
+                correct: 1,
+                explanation: "En broutant et en piétinant les jeunes arbres, éléphants et herbivores maintiennent le paysage ouvert.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 29,
+                question: "Quel pays abrite le parc national Kruger ?",
+                options: ["Le Kenya", "L'Afrique du Sud", "La Namibie", "Le Botswana"],
+                correct: 1,
+                explanation: "Créé en 1926, il couvre près de deux millions d'hectares.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 30,
+                question: "Quel animal saute très haut et vit en troupeau ?",
+                options: ["L'impala", "Le buffle", "Le gnou", "L'éland"],
+                correct: 0,
+                explanation: "Il peut bondir à trois mètres de haut et neuf de long, souvent pour semer un prédateur.",
+                source: "WWF — fiches espèces et écosystèmes."
+            }
+        ],
+        moyen: [
+            {
+                id: 101,
+                type: "vrai_faux",
+                question: "Le baobab peut perdre ses feuilles pendant la saison sèche.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Il se dépouille pour limiter la perte d'eau. Il peut rester sans feuilles plus de la moitié de l'année.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 102,
+                type: "vrai_faux",
+                question: "Les rayures du zèbre aideraient à éloigner les mouches piqueuses.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Des expériences montrent que les taons atterrissent mal sur des surfaces rayées.",
+                source: "Caro et al. — PLOS ONE, 2019."
+            },
+            {
+                id: 103,
+                type: "vrai_faux",
+                question: "Le rhinocéros blanc doit son nom à sa couleur blanche.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Il est gris. Le nom viendrait d'une déformation du mot afrikaans wyd, large, en référence à sa bouche.",
+                source: "Union internationale pour la conservation de la nature — Liste rouge."
+            },
+            {
+                id: 104,
+                type: "vrai_faux",
+                question: "Les lycaons chassent en meute avec un taux de réussite élevé.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Leur endurance et leur coordination leur donnent l'un des meilleurs taux de réussite parmi les grands prédateurs.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 105,
+                type: "vrai_faux",
+                question: "Les feux de brousse sont toujours néfastes pour la savane.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Les feux naturels renouvellent l'herbe et limitent la progression des arbres. Beaucoup de plantes y sont adaptées.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 106,
+                type: "vrai_faux",
+                question: "L'éléphant peut communiquer par des sons inaudibles pour l'humain.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Il émet des infrasons qui portent à plusieurs kilomètres et se propagent aussi par le sol.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 107,
+                question: "Pourquoi la girafe a-t-elle une langue bleu-noir ?",
+                options: ["Pour attirer un partenaire", "Pour limiter les coups de soleil", "Pour mieux goûter", "Pour effrayer ses ennemis"],
+                correct: 1,
+                explanation: "La forte pigmentation protégerait sa langue, souvent exposée quand elle broute en plein soleil.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 108,
+                question: "Qu'est-ce que la grande migration ?",
+                options: ["Le départ des oiseaux en hiver", "Le déplacement annuel des gnous et zèbres", "La fuite des animaux devant le feu", "Le voyage des éléphants vers la mer"],
+                correct: 1,
+                explanation: "Près de deux millions d'herbivores parcourent un circuit circulaire en suivant les pluies.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 109,
+                question: "Comment naît un girafon ?",
+                options: ["Couché dans un terrier", "En tombant d'environ deux mètres", "Dans l'eau d'une rivière", "Déjà capable de courir vite"],
+                correct: 1,
+                explanation: "La mère met bas debout : le petit chute d'environ deux mètres, ce qui stimule sa première respiration.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 110,
+                question: "Quel rôle joue la matriarche chez les éléphants ?",
+                options: ["Elle chasse pour nourrir tout le groupe", "Elle guide le troupeau grâce à sa mémoire", "Elle défend seule le territoire du clan", "Elle élève tous les petits du troupeau"],
+                correct: 1,
+                explanation: "Elle se souvient des points d'eau et des dangers sur des décennies, ce qui sauve le groupe en période de sécheresse.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 111,
+                question: "Pourquoi l'acacia possède-t-il de longues épines ?",
+                options: ["Pour retenir l'eau de pluie", "Pour se défendre contre les herbivores", "Pour attirer les oiseaux nicheurs", "Pour mieux capter la lumière"],
+                correct: 1,
+                explanation: "Certaines espèces abritent aussi des fourmis qui attaquent les brouteurs, en échange d'un abri.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 112,
+                question: "Quelle est la vitesse maximale d'un guépard ?",
+                options: ["Environ cinquante km/h", "Environ cent dix km/h", "Environ cent cinquante km/h", "Environ quatre-vingts km/h"],
+                correct: 1,
+                explanation: "Il atteint cette vitesse en trois secondes environ, grâce à une colonne très souple et des griffes non rétractiles.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 113,
+                question: "Quel oiseau perché sur les herbivores mange leurs parasites ?",
+                options: ["Le pique-bœuf", "Le calao", "Le guêpier", "Le serpentaire"],
+                correct: 0,
+                explanation: "Il débarrasse buffles et rhinocéros des tiques, mais entretient aussi parfois leurs plaies pour se nourrir de sang.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 114,
+                question: "Pourquoi le serpentaire est-il célèbre ?",
+                options: ["Il chasse les serpents à coups de pattes", "Il imite le cri du lion", "Il construit des nids géants", "Il vit en colonies"],
+                correct: 1,
+                explanation: "Ce rapace terrestre tue ses proies par des coups de pattes d'une force et d'une vitesse impressionnantes.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 115,
+                question: "Quel animal de la savane est le plus dangereux pour l'humain ?",
+                options: ["Le lion", "L'hippopotame", "Le guépard", "La girafe"],
+                correct: 1,
+                explanation: "Très territorial et agressif, il est responsable de nombreux accidents mortels chaque année en Afrique.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 116,
+                question: "Comment les gnous savent-ils où partir ?",
+                options: ["Ils se repèrent grâce aux étoiles", "Ils sentent la pluie et l'herbe nouvelle", "Ils suivent le cours des rivières", "Ils imitent le vol des oiseaux"],
+                correct: 1,
+                explanation: "Ils perçoivent les orages lointains et l'odeur de l'herbe fraîche, ce qui oriente leur déplacement.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 117,
+                question: "Quel félin de la savane chasse surtout de jour ?",
+                options: ["Le lion", "Le guépard", "Le léopard", "Le serval"],
+                correct: 1,
+                explanation: "Il évite ainsi la concurrence des lions et hyènes, plus actifs la nuit.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 118,
+                question: "Quel est le rôle des termites dans la savane ?",
+                options: ["Ils détruisent peu à peu tous les arbres alentour", "Ils recyclent la matière organique et enrichissent le sol", "Ils pollinisent les fleurs des acacias en saison", "Ils n'y jouent aucun rôle écologique particulier"],
+                correct: 1,
+                explanation: "Leurs termitières concentrent les nutriments et favorisent la végétation alentour.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 119,
+                question: "Pourquoi le léopard monte-t-il ses proies dans les arbres ?",
+                options: ["Pour les faire sécher", "Pour les mettre à l'abri des voleurs", "Pour attirer d'autres proies", "Pour mieux les dépecer"],
+                correct: 1,
+                explanation: "Il les protège des lions et des hyènes. Il peut hisser une proie plus lourde que lui.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 120,
+                question: "Quel est le nom de la grande plaine herbeuse d'Afrique de l'Est en swahili ?",
+                options: ["Le veld, plateau d'Afrique australe", "Le Serengeti, plaine sans fin", "La pampa, prairie argentine", "La toundra, plaine glacée"],
+                correct: 1,
+                explanation: "Le nom viendrait du maasai siringet, la plaine qui s'étend à l'infini.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 121,
+                question: "Comment l'éléphant se rafraîchit-il ?",
+                options: ["En transpirant abondamment par la peau", "En agitant ses oreilles et en se couvrant de boue", "En restant parfaitement immobile à l'ombre", "En dormant pendant les heures chaudes"],
+                correct: 1,
+                explanation: "Il ne transpire presque pas. La boue le protège aussi du soleil et des insectes.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 122,
+                question: "Pourquoi les zèbres et les gnous se déplacent-ils ensemble ?",
+                options: ["Ils appartiennent à la même famille", "Ils mangent des parties différentes de l'herbe", "Ils fuient les mêmes oiseaux de proie", "Ils se retrouvent ensemble par hasard"],
+                correct: 1,
+                explanation: "Les zèbres consomment les tiges hautes, laissant aux gnous l'herbe plus tendre.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 123,
+                question: "Sur quel autre continent trouve-t-on aussi des savanes ?",
+                options: ["L'Antarctique", "L'Australie", "L'Europe du Nord", "Aucun autre"],
+                correct: 1,
+                explanation: "On trouve des savanes en Australie, en Amérique du Sud et en Asie du Sud, pas seulement en Afrique.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 124,
+                question: "Comment s'appelle la savane d'Amérique du Sud ?",
+                options: ["La toundra arctique", "Le cerrado ou les llanos", "La steppe d'Asie centrale", "Le maquis méditerranéen"],
+                correct: 1,
+                explanation: "Le cerrado brésilien est l'une des savanes les plus riches en espèces du monde.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 125,
+                question: "Quel est le principal prédateur des petits éléphants ?",
+                options: ["Le guépard", "Le lion", "Le vautour", "Le chacal"],
+                correct: 1,
+                explanation: "Les troupes de lions s'attaquent parfois aux éléphanteaux isolés, rarement aux adultes.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 126,
+                question: "Combien de temps dure la gestation de l'éléphante ?",
+                options: ["Environ neuf mois", "Environ vingt-deux mois", "Environ cinq mois", "Environ trois ans"],
+                correct: 1,
+                explanation: "C'est la plus longue gestation du règne animal terrestre.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 127,
+                question: "Pourquoi la hyène est-elle utile à la savane ?",
+                options: ["Elle pollinise les fleurs", "Elle mange les carcasses, os compris", "Elle creuse des points d'eau", "Elle chasse les insectes"],
+                correct: 1,
+                explanation: "Sa mâchoire broie les os. Elle chasse aussi beaucoup plus que sa réputation de charognard ne le laisse croire.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 128,
+                question: "Que signifie safari en swahili ?",
+                options: ["Chasse", "Voyage", "Animal", "Liberté"],
+                correct: 1,
+                explanation: "Le mot a d'abord désigné les expéditions de chasse avant de prendre son sens actuel d'observation.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 129,
+                question: "Combien d'heures dort un éléphant sauvage par jour ?",
+                options: ["Environ deux heures", "Environ dix heures", "Environ seize heures", "Environ six heures"],
+                correct: 0,
+                explanation: "Des éléphants suivis au Botswana ne dormaient qu'environ deux heures par jour, souvent debout.",
+                source: "Gravett et al. — PLOS ONE, 2017."
+            },
+            {
+                id: 130,
+                question: "Pourquoi le buffle d'Afrique est-il redouté ?",
+                options: ["Il est venimeux", "Il charge et se défend en groupe", "Il grimpe aux arbres", "Il attaque la nuit uniquement"],
+                correct: 1,
+                explanation: "Ses troupeaux peuvent faire front contre les lions et blessent régulièrement leurs assaillants.",
+                source: "WWF — fiches espèces et écosystèmes."
+            }
+        ],
+        difficile: [
+            {
+                id: 201,
+                type: "vrai_faux",
+                question: "Les savanes couvrent environ un cinquième des terres émergées.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Elles occupent près de vingt pour cent de la surface terrestre et abritent une part importante de l'élevage mondial.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 202,
+                type: "vrai_faux",
+                question: "Le baobab est un arbre au bois très dense et lourd.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Son bois est spongieux et gorgé d'eau, ce qui le rend peu utile comme bois d'œuvre mais lui permet de stocker des réserves.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 203,
+                type: "vrai_faux",
+                question: "Les rayures d'un zèbre sont identiques chez tous les individus d'une même harde.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Chaque motif est unique, comme une empreinte digitale. Les chercheurs s'en servent pour identifier les individus.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 204,
+                type: "vrai_faux",
+                question: "La population de girafes a fortement diminué depuis les années 1980.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Elle a chuté d'environ trente pour cent en trois décennies, ce qui lui vaut le statut d'espèce vulnérable.",
+                source: "Union internationale pour la conservation de la nature — Liste rouge."
+            },
+            {
+                id: 205,
+                type: "vrai_faux",
+                question: "Les éléphants de savane et de forêt sont deux espèces distinctes.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! La génétique a conduit à reconnaître séparément Loxodonta africana et Loxodonta cyclotis.",
+                source: "Union internationale pour la conservation de la nature — Liste rouge."
+            },
+            {
+                id: 206,
+                type: "vrai_faux",
+                question: "Le rhinocéros noir se nourrit principalement d'herbe rase.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Il broute les buissons et les feuilles grâce à sa lèvre supérieure pointue. C'est le rhinocéros blanc qui broute l'herbe.",
+                source: "Union internationale pour la conservation de la nature — Liste rouge."
+            },
+            {
+                id: 207,
+                question: "Qu'est-ce que la mosaïque arbres-herbes caractéristique de la savane ?",
+                options: ["Un sol exclusivement sableux et très pauvre", "Un équilibre dynamique entre feu, pluie et herbivores", "Une zone totalement dépourvue d'arbres", "Une forêt dense qui ne s'ouvre qu'en saison sèche"],
+                correct: 1,
+                explanation: "Pluie, incendies et broutage maintiennent cet équilibre fragile. Une seule de ces forces modifiée suffit à faire basculer le paysage.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 208,
+                question: "Quel phénomène climatique gouverne la saison des pluies en Afrique de l'Est ?",
+                options: ["Le Gulf Stream remontant vers l'Atlantique Nord", "Le déplacement de la zone de convergence intertropicale", "Le courant froid de Humboldt le long du Pérou", "La mousson d'hiver venue du continent européen"],
+                correct: 1,
+                explanation: "Cette ceinture de basses pressions oscille avec les saisons et apporte deux saisons des pluies à certaines régions.",
+                source: "Organisation météorologique mondiale."
+            },
+            {
+                id: 209,
+                question: "Pourquoi le guépard a-t-il une faible diversité génétique ?",
+                options: ["À cause de la seule chasse intensive au cours du siècle dernier", "À cause d'un goulot d'étranglement il y a environ dix mille ans", "Parce qu'il vit depuis toujours en grands groupes très fermés", "À cause de croisements répétés avec le léopard d'Afrique"],
+                correct: 1,
+                explanation: "Sa population aurait frôlé l'extinction à la fin de la dernière glaciation. Ses individus sont aujourd'hui très proches génétiquement.",
+                source: "Union internationale pour la conservation de la nature — Liste rouge."
+            },
+            {
+                id: 210,
+                question: "Combien de gnous participent environ à la grande migration ?",
+                options: ["Environ dix mille individus", "Environ un million trois cent mille", "Environ cent mille individus", "Environ dix millions d'animaux"],
+                correct: 1,
+                explanation: "Ils sont accompagnés de centaines de milliers de zèbres et de gazelles.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 211,
+                question: "Quel est le nom scientifique du lion ?",
+                options: ["Panthera leo", "Felis leonis", "Acinonyx leo", "Leo africanus"],
+                correct: 0,
+                explanation: "Il appartient au genre Panthera avec le tigre, le léopard et le jaguar.",
+                source: "Union internationale pour la conservation de la nature — Liste rouge."
+            },
+            {
+                id: 212,
+                question: "Comment les termitières restent-elles fraîches ?",
+                options: ["Grâce à une circulation d'air par des cheminées", "Grâce à de l'eau souterraine stockée dessous", "Grâce à leur couleur claire qui renvoie le soleil", "Elles ne restent pas fraîches du tout"],
+                correct: 0,
+                explanation: "Leur architecture crée une ventilation naturelle qui a inspiré des bâtiments climatisés passivement.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 213,
+                question: "Quelle relation unit l'acacia et certaines fourmis ?",
+                options: ["Le parasitisme", "Le mutualisme", "La prédation", "La compétition"],
+                correct: 1,
+                explanation: "L'arbre offre abri et nectar, les fourmis le défendent contre les herbivores.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 214,
+                question: "Pourquoi le zèbre de Grévy est-il menacé ?",
+                options: ["Il a déjà totalement disparu de l'état sauvage en Afrique", "Son habitat se réduit et il entre en concurrence avec le bétail", "Il est chassé uniquement pour sa viande par les éleveurs", "Il souffre d'une maladie génétique très répandue dans l'espèce"],
+                correct: 1,
+                explanation: "Il ne reste que quelques milliers d'individus, surtout au Kenya et en Éthiopie.",
+                source: "Union internationale pour la conservation de la nature — Liste rouge."
+            },
+            {
+                id: 215,
+                question: "Quelle maladie les gnous transmettent-ils au bétail sans en souffrir ?",
+                options: ["La fièvre catarrhale maligne", "La rage transmise par morsure", "La peste aviaire des volailles", "La maladie de Lyme des tiques"],
+                correct: 0,
+                explanation: "Les gnous portent le virus sans en souffrir, mais le transmettent au bétail, d'où des tensions avec les éleveurs.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 216,
+                question: "Que se passe-t-il quand on coupe la corne d'un rhinocéros ?",
+                options: ["Elle repousse lentement", "L'animal en meurt aussitôt", "Elle ne repousse jamais", "Elle se transforme en os"],
+                correct: 0,
+                explanation: "Faite de kératine, elle repousse lentement. Certaines réserves la coupent préventivement pour décourager les braconniers.",
+                source: "Union internationale pour la conservation de la nature — Liste rouge."
+            },
+            {
+                id: 217,
+                question: "Pourquoi les éléphants sont-ils appelés ingénieurs de l'écosystème ?",
+                options: ["Ils construisent des terriers", "Ils modifient profondément le paysage", "Ils pollinisent les fleurs", "Ils filtrent l'eau des rivières"],
+                correct: 1,
+                explanation: "Ils abattent des arbres, creusent des points d'eau et dispersent les graines sur de longues distances.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 218,
+                question: "Quel est le statut de conservation du lion selon l'UICN ?",
+                options: ["Préoccupation mineure", "Vulnérable", "Éteint à l'état sauvage", "Non évalué"],
+                correct: 1,
+                explanation: "Ses effectifs ont fortement baissé, notamment en Afrique de l'Ouest où il est en danger critique.",
+                source: "Union internationale pour la conservation de la nature — Liste rouge."
+            },
+            {
+                id: 219,
+                question: "Qu'est-ce que le phénomène de prédation densité-dépendante ?",
+                options: ["Les prédateurs chassent plus quand les proies abondent", "Les proies finissent par attaquer leurs prédateurs", "Les herbivores fuient systématiquement la pluie", "Les arbres freinent la progression des prédateurs"],
+                correct: 0,
+                explanation: "La pression de prédation s'ajuste à l'abondance des proies, ce qui stabilise les populations.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 220,
+                question: "Pourquoi la savane australienne compte-t-elle peu de grands herbivores placentaires ?",
+                options: ["Elle est bien trop froide pour les grands herbivores", "Les marsupiaux comme les kangourous y occupent cette niche", "Elle ne produit pratiquement pas d'herbe", "Les feux de brousse y sont totalement absents"],
+                correct: 1,
+                explanation: "L'isolement de l'Australie a laissé les marsupiaux occuper les rôles tenus ailleurs par les antilopes.",
+                source: "Muséum national d'Histoire naturelle — dossiers sur les savanes africaines."
+            },
+            {
+                id: 221,
+                question: "Quelle est la durée de vie maximale d'un baobab ?",
+                options: ["Environ cent ans", "Plus de deux mille ans", "Environ trois cents ans", "Environ cinquante ans"],
+                correct: 1,
+                explanation: "Certains baobabs datés au carbone ont dépassé deux mille ans, mais beaucoup des plus vieux meurent depuis les années 2000.",
+                source: "Patrut et al. — Nature Plants, 2018."
+            },
+            {
+                id: 222,
+                question: "Comment les gazelles de Thomson échappent-elles aux guépards ?",
+                options: ["En grimpant dans les acacias", "En changeant brusquement de direction", "En se cachant dans les rivières", "En restant parfaitement immobiles"],
+                correct: 1,
+                explanation: "Leurs zigzags font perdre au guépard son élan, alors qu'il est bien plus rapide en ligne droite.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 223,
+                question: "Qu'appelle-t-on le stotting chez les antilopes ?",
+                options: ["Un cri d'alarme poussé vers le troupeau", "Des bonds raides sur place pour signaler sa vigueur", "Une parade nuptiale de la saison des pluies", "Un comportement de toilettage entre individus"],
+                correct: 1,
+                explanation: "En sautant ainsi devant un prédateur, l'animal montre qu'il serait difficile à attraper.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 224,
+                question: "Pourquoi les lions de Tsavo sont-ils souvent sans crinière ?",
+                options: ["Une maladie de peau qui touche toute la population locale", "Une adaptation probable à la chaleur et à la végétation épineuse", "Le fait qu'il ne s'agisse en réalité que de lionnes adultes", "Une sélection pratiquée depuis des siècles par les chasseurs"],
+                correct: 1,
+                explanation: "La chaleur et les buissons épineux rendraient la crinière coûteuse dans cette région.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 225,
+                question: "Quel insecte transmet la maladie du sommeil dans la savane ?",
+                options: ["Le moustique", "La mouche tsé-tsé", "La tique", "La puce"],
+                correct: 1,
+                explanation: "Elle a longtemps limité l'élevage dans certaines zones, préservant indirectement la faune sauvage.",
+                source: "Organisation mondiale de la santé."
+            },
+            {
+                id: 226,
+                question: "Quelle part des savanes africaines est protégée en aire protégée ?",
+                options: ["Moins d'un pour cent", "Environ dix à vingt pour cent", "Plus de la moitié", "La totalité"],
+                correct: 1,
+                explanation: "Le reste est partagé avec l'agriculture et l'élevage, d'où des conflits croissants entre humains et faune.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 227,
+                question: "Comment le babouin organise-t-il sa troupe ?",
+                options: ["Sans hiérarchie", "Selon une hiérarchie de dominance stricte", "Par ordre d'âge uniquement", "Les femelles quittent toujours le groupe"],
+                correct: 1,
+                explanation: "Le rang influence l'accès à la nourriture et aux partenaires ; les femelles restent souvent dans leur troupe natale.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 228,
+                question: "Quel est le rôle écologique des vautours ?",
+                options: ["Ils pollinisent les fleurs des grands arbres de la savane", "Ils éliminent rapidement les carcasses et limitent les maladies", "Ils régulent les populations de petits rongeurs des plaines", "Ils dispersent les graines des fruits sur de longues distances"],
+                correct: 1,
+                explanation: "Leur effondrement en Inde a entraîné une explosion des chiens errants et de la rage.",
+                source: "Union internationale pour la conservation de la nature — Liste rouge."
+            },
+            {
+                id: 229,
+                question: "Quelle est la vitesse du sprint d'un gnou ?",
+                options: ["Environ quatre-vingts km/h", "Environ vingt km/h", "Environ cent vingt km/h", "Environ quarante km/h"],
+                correct: 0,
+                explanation: "Il soutient aussi des allures rapides sur de longues distances, utiles pendant la migration.",
+                source: "WWF — fiches espèces et écosystèmes."
+            },
+            {
+                id: 230,
+                question: "Quelle est la plus grande antilope d'Afrique ?",
+                options: ["L'impala", "L'éland du Cap", "Le springbok", "Le dik-dik"],
+                correct: 1,
+                explanation: "Un mâle peut dépasser neuf cents kilos. Le dik-dik, à l'inverse, pèse à peine cinq kilos.",
+                source: "WWF — fiches espèces et écosystèmes."
+            }
+        ]
+    },
+    camping: {
+        title: "Le Camping",
+        description: "Matériel, bivouac, sécurité et bonnes pratiques en plein air",
+        facile: [
+            {
+                id: 1,
+                type: "vrai_faux",
+                question: "Allumer un feu de camp est autorisé partout en forêt.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! En France, faire du feu en forêt et à moins de deux cents mètres est généralement interdit, et totalement proscrit en période de risque d'incendie.",
+                source: "Office national des forêts — règles de bivouac et prévention."
+            },
+            {
+                id: 2,
+                type: "vrai_faux",
+                question: "Une tente doit être plantée dos au vent.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! On oriente l'entrée à l'abri du vent et la partie la plus basse face à lui, pour limiter la prise au vent et l'entrée de pluie.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 3,
+                type: "vrai_faux",
+                question: "Les sacs de couchage indiquent une température de confort.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! La norme distingue température de confort, limite et extrême. C'est la température de confort qu'il faut regarder.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 4,
+                type: "vrai_faux",
+                question: "On peut laisser ses déchets en pleine nature s'ils sont biodégradables.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Une peau de banane met des mois à disparaître et attire les animaux. On remporte tous ses déchets.",
+                source: "Office national des forêts — règles de bivouac et prévention."
+            },
+            {
+                id: 5,
+                type: "vrai_faux",
+                question: "Un réchaud à gaz ne doit pas être utilisé à l'intérieur de la tente fermée.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Il produit du monoxyde de carbone, inodore et mortel, et présente un risque d'incendie.",
+                source: "Sécurité civile — prévention des incendies et premiers secours."
+            },
+            {
+                id: 6,
+                type: "vrai_faux",
+                question: "Les piquets de tente se plantent toujours à la verticale.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! On les incline à environ quarante-cinq degrés, la tête vers l'extérieur, pour mieux résister à la traction.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 7,
+                question: "Quel objet sert à dormir au chaud en camping ?",
+                options: ["Un sac de couchage", "Un hamac de plage", "Une serviette", "Un coussin gonflable"],
+                correct: 0,
+                explanation: "Associé à un matelas isolant, il conserve la chaleur du corps.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 8,
+                question: "Pourquoi utilise-t-on un matelas sous le sac de couchage ?",
+                options: ["Pour décorer", "Pour isoler du froid du sol", "Pour éviter la pluie", "Pour attirer les insectes"],
+                correct: 1,
+                explanation: "Le sol pompe la chaleur du corps bien plus que l'air. L'isolation compte autant que le sac.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 9,
+                question: "Comment appelle-t-on dormir dehors sans tente, une seule nuit ?",
+                options: ["Le glamping", "Le bivouac", "Le caravaning", "La randonnée"],
+                correct: 1,
+                explanation: "Le bivouac désigne une installation légère pour une nuit, souvent réglementée dans les parcs naturels.",
+                source: "Office national des forêts — règles de bivouac et prévention."
+            },
+            {
+                id: 10,
+                question: "Quel objet sert à éclairer le visage et garder les mains libres ?",
+                options: ["La lanterne", "La lampe frontale", "La bougie", "La torche"],
+                correct: 1,
+                explanation: "Indispensable la nuit pour monter la tente ou cuisiner.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 11,
+                question: "Quelle toile protège une tente de la pluie ?",
+                options: ["Le tapis de sol", "Le double toit", "La moustiquaire", "L'auvent"],
+                correct: 1,
+                explanation: "Il forme une couche extérieure imperméable séparée de la chambre, ce qui limite aussi la condensation.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 12,
+                question: "Que met-on sous une tente pour protéger son plancher ?",
+                options: ["Un tapis de sol", "Une couverture", "Du papier journal", "Du sable"],
+                correct: 0,
+                explanation: "Il protège des pierres et de l'humidité. Il ne doit pas dépasser de la tente, sinon il collecte l'eau de pluie.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 13,
+                question: "Quel insecte peut transmettre une maladie après une promenade dans les herbes ?",
+                options: ["La mouche", "La tique", "La fourmi", "La coccinelle"],
+                correct: 1,
+                explanation: "Elle peut transmettre la maladie de Lyme. On s'inspecte après chaque sortie.",
+                source: "Santé publique France."
+            },
+            {
+                id: 14,
+                question: "Comment s'appelle un camping avec des hébergements luxueux ?",
+                options: ["Le bivouac", "Le glamping", "Le scoutisme", "Le trekking"],
+                correct: 1,
+                explanation: "Mot-valise de glamour et camping : tentes équipées, lits, parfois salle de bains.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 15,
+                question: "Quel est le meilleur endroit pour planter sa tente ?",
+                options: ["Au creux d'une cuvette abritée du vent", "Sur un sol plat et légèrement surélevé", "À l'abri sous un grand arbre mort", "Au bord d'un torrent pour l'eau"],
+                correct: 1,
+                explanation: "Une cuvette se transforme en mare en cas de pluie, et un arbre mort peut perdre une branche.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 16,
+                question: "Quel ustensile sert à faire cuire en camping ?",
+                options: ["Le réchaud", "Le grille-pain", "Le four à micro-ondes", "La friteuse"],
+                correct: 0,
+                explanation: "Léger et portable, il fonctionne au gaz, à l'alcool ou à l'essence.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 17,
+                question: "Pourquoi ranger la nourriture hors de la tente la nuit ?",
+                options: ["Pour qu'elle reste fraîche", "Pour ne pas attirer les animaux", "Pour gagner de la place", "Pour la faire sécher"],
+                correct: 1,
+                explanation: "Renards, sangliers et rongeurs sont attirés par les odeurs et peuvent déchirer la toile.",
+                source: "Office national des forêts — règles de bivouac et prévention."
+            },
+            {
+                id: 18,
+                question: "Que signifie l'expression laisser une trace zéro ?",
+                options: ["Ne faire aucun bruit pendant toute la nuit", "Repartir sans laisser aucune trace de son passage", "Marcher uniquement sur les cailloux du chemin", "Ne prendre aucune photo de la nature"],
+                correct: 1,
+                explanation: "Ce principe guide les campeurs responsables : déchets, feux, végétation et faune respectés.",
+                source: "Office national des forêts — règles de bivouac et prévention."
+            },
+            {
+                id: 19,
+                question: "Quel objet sert à purifier l'eau d'un ruisseau ?",
+                options: ["Une gourde filtrante", "Un sac plastique", "Une boussole", "Un couteau"],
+                correct: 0,
+                explanation: "L'eau claire peut contenir des bactéries ou des parasites. Filtre, ébullition ou pastilles la rendent buvable.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 20,
+                question: "Comment appelle-t-on un véhicule aménagé pour dormir ?",
+                options: ["Un camping-car", "Une berline", "Un tracteur", "Une moto"],
+                correct: 0,
+                explanation: "Il intègre couchage, cuisine et parfois sanitaires.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 21,
+                question: "Quel nœud simple sert à tendre une corde de tente ?",
+                options: ["Le nœud de cabestan ou tendeur", "Le nœud de cravate simple", "Le nœud papillon double", "Le nœud de lacet croisé"],
+                correct: 0,
+                explanation: "Les nœuds coulissants permettent d'ajuster la tension sans tout défaire.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 22,
+                question: "Que faut-il faire avant de quitter un feu de camp ?",
+                options: ["Le laisser s'éteindre tout seul", "L'éteindre complètement avec de l'eau", "Le recouvrir de feuilles mortes", "Le recharger avec du bois sec"],
+                correct: 1,
+                explanation: "On noie les braises, on remue, puis on vérifie qu'elles sont froides au toucher.",
+                source: "Sécurité civile — prévention des incendies et premiers secours."
+            },
+            {
+                id: 23,
+                question: "Quel vêtement garder pour une nuit fraîche en montagne ?",
+                options: ["Un tee-shirt en coton", "Une polaire ou une doudoune", "Un maillot de bain", "Une chemise en lin"],
+                correct: 1,
+                explanation: "Le coton garde l'humidité et refroidit. Les matières synthétiques ou la laine isolent mieux.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 24,
+                question: "Quel est le nom du toit qui prolonge l'entrée d'une tente ?",
+                options: ["Le double toit", "L'abside ou auvent", "Le plancher", "La chambre"],
+                correct: 1,
+                explanation: "Il permet de ranger les chaussures et le sac à l'abri de la pluie.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 25,
+                question: "Quel est le risque de planter sa tente au bord d'une rivière ?",
+                options: ["La lumière", "Une crue soudaine", "Le bruit uniquement", "Les poissons"],
+                correct: 1,
+                explanation: "Un orage en amont peut faire monter l'eau très vite, même sans pluie sur place.",
+                source: "Sécurité civile — prévention des incendies et premiers secours."
+            },
+            {
+                id: 26,
+                question: "Que met-on dans une trousse de premiers secours de camping ?",
+                options: ["Des pansements et un désinfectant", "Des bonbons", "Des allumettes uniquement", "Des piles"],
+                correct: 0,
+                explanation: "On ajoute une couverture de survie, un tire-tiques et ses médicaments personnels.",
+                source: "Sécurité civile — prévention des incendies et premiers secours."
+            },
+            {
+                id: 27,
+                question: "Quel mouvement de jeunesse est célèbre pour ses camps ?",
+                options: ["Le scoutisme", "Le football", "Le théâtre", "Les échecs"],
+                correct: 0,
+                explanation: "Fondé par Robert Baden-Powell en 1907, il a popularisé la vie en plein air.",
+                source: "Organisation mondiale du mouvement scout."
+            },
+            {
+                id: 28,
+                question: "Quand il pleut, pourquoi ne pas toucher l'intérieur de la tente ?",
+                options: ["Cela fait beaucoup de bruit sous la pluie", "Cela peut faire passer l'eau par capillarité", "Cela abîme rapidement la couleur de la toile", "Cela attire la foudre sur toute la tente"],
+                correct: 1,
+                explanation: "Sur certaines toiles, le contact crée un pont qui laisse l'eau traverser.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 29,
+                question: "Quel est le principal intérêt d'une tente autoportante ?",
+                options: ["Elle tient debout sans piquets", "Elle est en bois", "Elle flotte sur l'eau", "Elle est chauffée"],
+                correct: 0,
+                explanation: "Elle peut se déplacer une fois montée, même si l'on doit toujours la fixer contre le vent.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 30,
+                question: "Quel moment est idéal pour monter sa tente ?",
+                options: ["En pleine nuit, au calme", "Avant la tombée de la nuit", "Pendant un orage, à l'abri", "Au réveil, le lendemain"],
+                correct: 1,
+                explanation: "On choisit et prépare l'emplacement plus facilement avec la lumière du jour.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            }
+        ],
+        moyen: [
+            {
+                id: 101,
+                type: "vrai_faux",
+                question: "La condensation à l'intérieur d'une tente vient de notre respiration.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Un dormeur rejette environ un demi-litre d'eau par nuit. L'aération limite la buée sur les parois.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 102,
+                type: "vrai_faux",
+                question: "Le duvet d'oie isole mieux que le synthétique, même mouillé.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Le duvet isole très bien à sec mais perd presque tout son pouvoir quand il est humide, contrairement au synthétique.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 103,
+                type: "vrai_faux",
+                question: "En France, le camping sauvage est interdit sur les plages.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Le code de l'urbanisme interdit le camping sur les rivages de la mer, sauf autorisation.",
+                source: "Code de l'urbanisme, article R111-33."
+            },
+            {
+                id: 104,
+                type: "vrai_faux",
+                question: "L'eau bout à une température plus basse en altitude.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! À trois mille mètres, elle bout vers quatre-vingt-dix degrés, ce qui rallonge la cuisson des pâtes.",
+                source: "Météo-France — physique de l'atmosphère."
+            },
+            {
+                id: 105,
+                type: "vrai_faux",
+                question: "On peut se fier à la mousse sur les arbres pour trouver le nord.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Elle pousse là où il fait humide et ombragé, ce qui dépend de nombreux facteurs locaux. C'est très peu fiable.",
+                source: "Office national des forêts — règles de bivouac et prévention."
+            },
+            {
+                id: 106,
+                type: "vrai_faux",
+                question: "La couverture de survie a une face dorée et une face argentée.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! La face argentée vers le corps retient la chaleur ; la face dorée vers l'extérieur rend la personne plus visible.",
+                source: "Sécurité civile — prévention des incendies et premiers secours."
+            },
+            {
+                id: 107,
+                question: "Que désigne l'indice de colonne d'eau d'une tente ?",
+                options: ["Sa résistance au vent en km/h", "Son imperméabilité en millimètres", "Son poids total en grammes", "Sa hauteur intérieure en mètres"],
+                correct: 1,
+                explanation: "Au-delà de deux mille millimètres, une toile résiste bien aux fortes pluies.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 108,
+                question: "Pourquoi aérer sa tente même par temps froid ?",
+                options: ["Pour la refroidir", "Pour limiter la condensation", "Pour faire entrer les insectes", "Pour sécher les chaussures"],
+                correct: 1,
+                explanation: "Sans aération, l'humidité de la respiration se dépose sur les parois et mouille le matériel.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 109,
+                question: "Quel combustible fonctionne mal par grand froid ?",
+                options: ["L'essence", "Le butane", "Le bois", "L'alcool solidifié"],
+                correct: 1,
+                explanation: "Sous zéro degré, le butane se vaporise mal. On lui préfère un mélange avec du propane.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 110,
+                question: "Que signifie la règle des trois couches pour s'habiller ?",
+                options: ["Trois tee-shirts identiques portés l'un sur l'autre", "Une couche respirante, une isolante, une protectrice", "Trois pulls en coton de plus en plus épais", "Une seule veste à triple épaisseur intégrée"],
+                correct: 1,
+                explanation: "Ce système permet d'ajuster sa tenue à l'effort et à la météo.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 111,
+                question: "Comment éviter l'hypothermie la nuit ?",
+                options: ["Dormir avec des vêtements mouillés", "Manger et rester au sec avant de se coucher", "Boire de l'alcool pour se réchauffer", "Dormir sans matelas"],
+                correct: 1,
+                explanation: "L'alcool dilate les vaisseaux et accélère la perte de chaleur, contrairement à l'idée reçue.",
+                source: "Sécurité civile — prévention des incendies et premiers secours."
+            },
+            {
+                id: 112,
+                question: "Quelle est la meilleure façon de rendre l'eau sûre à boire ?",
+                options: ["La laisser au soleil une heure", "La faire bouillir au moins une minute", "Ajouter du sucre", "La filtrer avec un tissu"],
+                correct: 1,
+                explanation: "L'ébullition tue bactéries, virus et parasites. En altitude, on prolonge la durée.",
+                source: "Organisation mondiale de la santé."
+            },
+            {
+                id: 113,
+                question: "Pourquoi éviter les fonds de vallée pour camper la nuit ?",
+                options: ["Il y fait bien plus chaud la nuit", "L'air froid et humide s'y accumule", "Il y a trop de lumière au réveil", "Le sol y est bien trop dur"],
+                correct: 1,
+                explanation: "L'air froid, plus dense, descend et stagne dans les creux.",
+                source: "Météo-France — physique de l'atmosphère."
+            },
+            {
+                id: 114,
+                question: "Que faire en cas d'orage en camping ?",
+                options: ["S'abriter sous le plus grand arbre isolé", "S'éloigner des points hauts et des arbres isolés", "Tenir fermement un piquet métallique", "Monter sur un rocher pour être visible"],
+                correct: 1,
+                explanation: "La foudre frappe les points hauts. Une voiture fermée reste un abri sûr.",
+                source: "Sécurité civile — prévention des incendies et premiers secours."
+            },
+            {
+                id: 115,
+                question: "Quel matériau rend une tente légère et solide ?",
+                options: ["L'acier", "Le nylon ripstop", "Le coton épais", "Le cuir"],
+                correct: 1,
+                explanation: "Son tissage renforcé empêche une déchirure de s'étendre.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 116,
+                question: "Que désigne le terme de tente tunnel ?",
+                options: ["Une tente en forme d'igloo", "Une tente aux arceaux parallèles", "Une tente sans arceaux", "Une tente pour une personne"],
+                correct: 1,
+                explanation: "Spacieuse pour son poids, elle doit être bien haubanée car elle n'est pas autoportante.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 117,
+                question: "Comment retirer correctement une tique ?",
+                options: ["En l'écrasant", "Avec un tire-tiques en tournant", "En la brûlant", "En mettant de l'alcool dessus"],
+                correct: 1,
+                explanation: "On évite de l'écraser ou de l'endormir, ce qui la ferait régurgiter.",
+                source: "Santé publique France."
+            },
+            {
+                id: 118,
+                question: "Que signifie bivouac en montagne en France ?",
+                options: ["Camper plusieurs semaines au même endroit", "S'installer du coucher au lever du soleil", "Dormir dans un refuge gardé", "Construire un igloo en altitude"],
+                correct: 1,
+                explanation: "Dans de nombreux parcs nationaux, il est toléré uniquement entre dix-neuf heures et neuf heures.",
+                source: "Parcs nationaux de France."
+            },
+            {
+                id: 119,
+                question: "Quel est l'intérêt d'une couverture de survie ?",
+                options: ["Elle est imperméable aux odeurs", "Elle réfléchit la chaleur du corps", "Elle sert de tapis", "Elle attire la chaleur du soleil la nuit"],
+                correct: 1,
+                explanation: "Très légère, elle peut éviter une hypothermie en cas d'accident.",
+                source: "Sécurité civile — prévention des incendies et premiers secours."
+            },
+            {
+                id: 120,
+                question: "Pourquoi garder les bouteilles de gaz à l'ombre ?",
+                options: ["Pour économiser le gaz plus longtemps", "Pour éviter une montée de pression dangereuse", "Pour qu'elles se conservent plusieurs années", "Pour les cacher aux autres campeurs"],
+                correct: 1,
+                explanation: "La chaleur fait monter la pression à l'intérieur, avec un risque d'explosion.",
+                source: "Sécurité civile — prévention des incendies et premiers secours."
+            },
+            {
+                id: 121,
+                question: "Comment s'orienter sans boussole par beau temps ?",
+                options: ["Avec la mousse des arbres", "Avec la position du soleil", "Avec le vent", "Avec le chant des oiseaux"],
+                correct: 1,
+                explanation: "À midi solaire, le soleil indique le sud dans l'hémisphère nord.",
+                source: "Office national des forêts — règles de bivouac et prévention."
+            },
+            {
+                id: 122,
+                question: "Quel est le rôle des haubans d'une tente ?",
+                options: ["Décorer l'entrée de la tente", "Stabiliser la tente contre le vent", "Évacuer l'eau de pluie du toit", "Accrocher les vêtements à sécher"],
+                correct: 1,
+                explanation: "Bien tendus, ils empêchent la toile de battre et la tente de se déformer.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 123,
+                question: "Qu'est-ce que la classe d'un camping en France ?",
+                options: ["Sa superficie totale en hectares", "Son nombre d'étoiles selon ses équipements", "Son ancienneté depuis l'ouverture", "La région où il se trouve"],
+                correct: 1,
+                explanation: "Les campings sont classés de une à cinq étoiles selon des critères officiels.",
+                source: "Atout France — classement des campings."
+            },
+            {
+                id: 124,
+                question: "Que faut-il faire si on croise un sanglier ?",
+                options: ["Courir droit vers lui pour l'effrayer", "S'éloigner calmement sans lui couper la route", "Lui lancer de la nourriture", "Crier fort en avançant vers lui"],
+                correct: 1,
+                explanation: "Il n'attaque généralement que s'il se sent acculé ou protège ses petits.",
+                source: "Office national des forêts — règles de bivouac et prévention."
+            },
+            {
+                id: 125,
+                question: "Quelle lampe est préférée pour ne pas éblouir ses voisins ?",
+                options: ["Une lampe à lumière rouge", "Une lampe à halogène", "Un projecteur", "Une lampe torche puissante"],
+                correct: 0,
+                explanation: "La lumière rouge préserve la vision nocturne et dérange moins.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 126,
+                question: "Pourquoi le coton est-il déconseillé en randonnée ?",
+                options: ["Il est beaucoup trop lourd à porter", "Il retient l'humidité et refroidit", "Il tient bien trop chaud", "Il coûte bien plus cher"],
+                correct: 1,
+                explanation: "Mouillé, il colle à la peau et accélère la perte de chaleur.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 127,
+                question: "Quelle est la vitesse moyenne de marche en randonnée ?",
+                options: ["Environ quatre kilomètres par heure", "Environ dix kilomètres par heure", "Environ un kilomètre par heure", "Environ quinze kilomètres par heure"],
+                correct: 0,
+                explanation: "On ajoute environ une heure par trois cents mètres de dénivelé positif.",
+                source: "Fédération française de randonnée pédestre."
+            },
+            {
+                id: 128,
+                question: "Comment s'appelle la pièce de la tente où l'on dort ?",
+                options: ["L'abside", "La chambre", "L'auvent", "Le tapis"],
+                correct: 1,
+                explanation: "Séparée du double toit, elle est souvent dotée d'une moustiquaire.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 129,
+                question: "Quelle règle suit-on pour les déchets en bivouac ?",
+                options: ["Les enterrer", "Tout remporter avec soi", "Les brûler sur place", "Les laisser près du sentier"],
+                correct: 1,
+                explanation: "Même enterrés, les déchets sont déterrés par les animaux.",
+                source: "Office national des forêts — règles de bivouac et prévention."
+            },
+            {
+                id: 130,
+                question: "Pourquoi plier sa tente sèche plutôt que mouillée ?",
+                options: ["Elle prend moins de place", "Pour éviter moisissures et mauvaises odeurs", "Pour qu'elle soit plus légère au montage", "Pour garder sa couleur"],
+                correct: 1,
+                explanation: "Rangée humide, la toile moisit en quelques jours. On la fait sécher dès le retour.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            }
+        ],
+        difficile: [
+            {
+                id: 201,
+                type: "vrai_faux",
+                question: "La norme EN 13537 définit les températures des sacs de couchage.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Remplacée depuis par l'ISO 23537, elle a standardisé les mesures de confort et de limite.",
+                source: "Organisation internationale de normalisation."
+            },
+            {
+                id: 202,
+                type: "vrai_faux",
+                question: "Un pouvoir gonflant élevé indique un duvet de meilleure qualité.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Mesuré en cuin, il traduit la capacité du duvet à emprisonner de l'air. Au-delà de sept cents, c'est un duvet haut de gamme.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 203,
+                type: "vrai_faux",
+                question: "Le monoxyde de carbone se reconnaît à son odeur.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Il est inodore et incolore, d'où sa dangerosité. Maux de tête et somnolence sont les premiers signes.",
+                source: "Sécurité civile — prévention des incendies et premiers secours."
+            },
+            {
+                id: 204,
+                type: "vrai_faux",
+                question: "La valeur R d'un matelas mesure sa résistance thermique.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Plus elle est élevée, mieux le matelas isole du sol. On vise au moins quatre en hiver.",
+                source: "ASTM F3340 — mesure de la résistance thermique des matelas."
+            },
+            {
+                id: 205,
+                type: "vrai_faux",
+                question: "Le camping sauvage est interdit dans toute la France.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Il est autorisé avec l'accord du propriétaire, sauf dans certains lieux : rivages, sites classés, abords de monuments, zones de captage.",
+                source: "Code de l'urbanisme, article R111-33."
+            },
+            {
+                id: 206,
+                type: "vrai_faux",
+                question: "Un tissu siliconé est plus résistant aux déchirures qu'un tissu enduit polyuréthane.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Le silicone pénètre la fibre et la renforce, alors que le polyuréthane la fragilise en vieillissant.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 207,
+                question: "Que mesure le denier pour une toile de tente ?",
+                options: ["Son imperméabilité", "La finesse et le poids du fil", "Sa couleur", "Sa résistance aux UV"],
+                correct: 1,
+                explanation: "Un tissu à faible denier est plus léger mais moins résistant à l'abrasion.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 208,
+                question: "Pourquoi le butane-propane est-il préféré en montagne ?",
+                options: ["Il coûte nettement moins cher", "Le propane se vaporise même par grand froid", "Il chauffe moins fort et dure plus", "Sa cartouche est beaucoup plus légère"],
+                correct: 1,
+                explanation: "Le propane reste efficace jusqu'à environ moins quarante degrés, contrairement au butane.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 209,
+                question: "Qu'appelle-t-on l'effet de paroi froide dans une tente ?",
+                options: ["Le vent qui traverse directement la toile", "Le rayonnement de chaleur vers les parois froides", "L'humidité qui remonte du sol gelé", "Le bruit de la pluie qui empêche de dormir"],
+                correct: 1,
+                explanation: "On perd de la chaleur par rayonnement vers les surfaces froides, même sans courant d'air.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 210,
+                question: "Quel est le principe de l'ultralight en randonnée ?",
+                options: ["Emporter le plus de matériel possible pour être prêt", "Réduire le poids de base sous environ cinq kilos", "Ne jamais dormir à la belle étoile en montagne", "Marcher sans aucun sac sur le dos, mains libres"],
+                correct: 1,
+                explanation: "Le poids de base exclut l'eau et la nourriture.",
+                source: "Fédération française de randonnée pédestre."
+            },
+            {
+                id: 211,
+                question: "Que signifie la notion de point de rosée ?",
+                options: ["La température où l'air sature et l'eau se condense", "L'heure précise du lever du soleil", "La température de surface de l'eau d'un lac", "Le moment le plus froid de toute la nuit"],
+                correct: 0,
+                explanation: "Quand la toile descend sous ce point, la vapeur se condense en gouttes.",
+                source: "Météo-France — physique de l'atmosphère."
+            },
+            {
+                id: 212,
+                question: "Pourquoi une pastille de chlore n'élimine-t-elle pas tous les parasites ?",
+                options: ["Elle est trop faible contre les simples bactéries", "Certains kystes, comme le cryptosporidium, y résistent", "Elle colore l'eau sans la purifier", "Elle ne fonctionne que dans de l'eau chaude"],
+                correct: 1,
+                explanation: "Le dioxyde de chlore ou le filtrage sont plus efficaces contre ces kystes.",
+                source: "Centers for Disease Control and Prevention."
+            },
+            {
+                id: 213,
+                question: "Quel est le principal risque d'un feu sous un surplomb rocheux ?",
+                options: ["La fumée qui stagne sous la roche", "L'éclatement de la roche sous la chaleur", "L'humidité qui éteint le feu", "L'odeur qui attire les animaux"],
+                correct: 1,
+                explanation: "Certaines roches gorgées d'eau peuvent éclater violemment en chauffant.",
+                source: "Sécurité civile — prévention des incendies et premiers secours."
+            },
+            {
+                id: 214,
+                question: "Que mesure l'indice d'évacuation de la vapeur RET d'un vêtement ?",
+                options: ["Son imperméabilité", "Sa respirabilité", "Sa chaleur", "Son poids"],
+                correct: 1,
+                explanation: "Plus le RET est bas, plus le vêtement est respirant.",
+                source: "ISO 11092 — résistance évaporative des textiles."
+            },
+            {
+                id: 215,
+                question: "Pourquoi le cuin mesure-t-il la qualité d'un duvet ?",
+                options: ["Il compte le nombre de plumes du sac", "Il mesure le volume occupé par une once de duvet", "Il mesure la couleur et la pureté du duvet", "Il mesure le poids total du sac de couchage"],
+                correct: 1,
+                explanation: "Un cuin élevé signifie plus d'air emprisonné, donc plus de chaleur pour le même poids.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 216,
+                question: "Quelle loi protège les zones de captage d'eau potable contre le camping ?",
+                options: ["Le code de la route", "Le code de l'urbanisme", "Le code civil", "Le code du travail"],
+                correct: 1,
+                explanation: "L'article R111-33 liste les lieux où le camping est interdit, dont les abords des captages.",
+                source: "Code de l'urbanisme, article R111-33."
+            },
+            {
+                id: 217,
+                question: "Qu'est-ce qu'un tarp en bivouac ?",
+                options: ["Un tapis de sol épais et isolant", "Une bâche tendue servant d'abri léger", "Une tente gonflable sans arceaux", "Un sac étanche pour les affaires"],
+                correct: 1,
+                explanation: "Plus léger qu'une tente, il offre un abri ouvert, souvent combiné à un hamac.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 218,
+                question: "Pourquoi le vent augmente-t-il la sensation de froid ?",
+                options: ["Il fait réellement baisser la température de l'air", "Il évacue la couche d'air chaud près de la peau", "Il apporte beaucoup d'humidité avec lui", "Il bloque la circulation du sang"],
+                correct: 1,
+                explanation: "C'est le refroidissement éolien, exprimé par la température ressentie.",
+                source: "Météo-France — physique de l'atmosphère."
+            },
+            {
+                id: 219,
+                question: "Quel est le délai pour retirer une tique afin de limiter la transmission de Lyme ?",
+                options: ["Dans les deux semaines qui suivent la morsure, sans urgence", "Le plus vite possible, idéalement sous vingt-quatre heures", "Au bout de trois jours, une fois qu'elle est bien gorgée", "Le délai n'a aucune importance pour la transmission"],
+                correct: 1,
+                explanation: "La transmission augmente avec la durée de fixation.",
+                source: "Santé publique France."
+            },
+            {
+                id: 220,
+                question: "Qu'appelle-t-on le hamac de type bridge ?",
+                options: ["Un hamac à barres d'écartement", "Un hamac en filet de corde", "Un hamac de plage en toile", "Un hamac gonflable flottant"],
+                correct: 0,
+                explanation: "Ses barres aplatissent la toile pour une position plus horizontale.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 221,
+                question: "Que signifie l'indice UPF d'un vêtement ?",
+                options: ["Sa résistance à l'eau", "Sa protection contre les UV", "Sa chaleur", "Sa légèreté"],
+                correct: 1,
+                explanation: "Un UPF de cinquante bloque environ quatre-vingt-dix-huit pour cent des UV.",
+                source: "Australian Radiation Protection Agency."
+            },
+            {
+                id: 222,
+                question: "Pourquoi éviter d'enterrer ses excréments près d'un cours d'eau ?",
+                options: ["Pour la discrétion", "Pour éviter de contaminer l'eau", "Parce que le sol est trop dur", "Pour ne pas attirer les oiseaux"],
+                correct: 1,
+                explanation: "On creuse à quinze centimètres et à au moins soixante mètres de l'eau.",
+                source: "Leave No Trace Center for Outdoor Ethics."
+            },
+            {
+                id: 223,
+                question: "Quelle est l'origine du mot camping ?",
+                options: ["Le latin campus, champ", "Le grec kampos", "L'allemand Kampf", "L'arabe kamp"],
+                correct: 0,
+                explanation: "Il passe par l'anglais camp, lui-même issu du latin campus, le champ.",
+                source: "Centre national de ressources textuelles et lexicales."
+            },
+            {
+                id: 224,
+                question: "Quel est l'intérêt d'une tente quatre saisons ?",
+                options: ["Elle est beaucoup plus légère à porter", "Elle résiste à la neige et au vent fort", "Elle est mieux aérée pour l'été", "Elle coûte nettement moins cher"],
+                correct: 1,
+                explanation: "Arceaux renforcés et toile descendant au sol la rendent apte à l'hiver.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 225,
+                question: "Qu'est-ce que l'hypothermie légère ?",
+                options: ["Une température corporelle entre trente-deux et trente-cinq degrés", "Une température corporelle entre trente-huit et quarante degrés", "Une forte déshydratation après l'effort", "Une insolation due à l'exposition au soleil"],
+                correct: 0,
+                explanation: "Elle se manifeste par des frissons et une maladresse. Il faut réchauffer progressivement.",
+                source: "Sécurité civile — prévention des incendies et premiers secours."
+            },
+            {
+                id: 226,
+                question: "Que mesure un altimètre barométrique ?",
+                options: ["La pression atmosphérique pour estimer l'altitude", "La vitesse et la direction du vent en montagne", "La température de l'air ambiant à l'ombre", "Le taux d'humidité de l'air avant un orage"],
+                correct: 0,
+                explanation: "Il doit être recalé régulièrement car la pression varie aussi avec la météo.",
+                source: "Météo-France — physique de l'atmosphère."
+            },
+            {
+                id: 227,
+                question: "Pourquoi les campings sont-ils souvent fermés l'hiver en France ?",
+                options: ["Uniquement pour des raisons légales", "Faible fréquentation et contraintes d'entretien", "À cause des animaux sauvages l'hiver", "Parce que les tentes y sont interdites"],
+                correct: 1,
+                explanation: "Beaucoup de campings saisonniers ouvrent d'avril à octobre selon la demande.",
+                source: "Atout France — classement des campings."
+            },
+            {
+                id: 228,
+                question: "Quelle distance minimale garder entre un réchaud et la toile de tente ?",
+                options: ["Aucune, la toile est forcément ignifugée", "Environ un mètre, à l'extérieur de préférence", "Dix centimètres suffisent largement", "Seulement si la tente est encore neuve"],
+                correct: 1,
+                explanation: "Même ignifugée, une toile peut fondre ou s'enflammer au contact d'une flamme.",
+                source: "Sécurité civile — prévention des incendies et premiers secours."
+            },
+            {
+                id: 229,
+                question: "Qu'appelle-t-on le pouvoir couvrant d'un double toit qui descend jusqu'au sol ?",
+                options: ["Une meilleure protection contre le vent et la neige", "Une bien meilleure aération pendant les nuits d'été", "Un gain de poids appréciable sur le sac à dos", "Un montage nettement plus rapide en arrivant"],
+                correct: 0,
+                explanation: "Une jupe au ras du sol empêche le vent et la neige de s'engouffrer sous la toile.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            },
+            {
+                id: 230,
+                question: "Pourquoi les sardines en V tiennent-elles mieux que les sardines rondes ?",
+                options: ["Elles sont beaucoup plus légères à transporter", "Leur profil offre plus de surface d'accroche dans le sol", "Elles sont fabriquées en plastique souple", "Elles sont nettement plus longues que les autres"],
+                correct: 1,
+                explanation: "Leur section en V ou en Y résiste mieux à l'arrachement dans les sols meubles.",
+                source: "Fédération française de camping et de caravaning — guides pratiques."
+            }
+        ]
+    },
+    informatique: {
+        title: "L'Informatique",
+        description: "Ordinateurs, internet, programmation et cybersécurité",
+        facile: [
+            {
+                id: 1,
+                type: "vrai_faux",
+                question: "Un octet est composé de huit bits.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Un bit vaut zéro ou un ; huit bits permettent de coder deux cent cinquante-six valeurs différentes.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 2,
+                type: "vrai_faux",
+                question: "La mémoire vive conserve les données quand on éteint l'ordinateur.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! La RAM est volatile : elle se vide à l'extinction. Les fichiers sont conservés sur le disque.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 3,
+                type: "vrai_faux",
+                question: "Un mot de passe long est plus sûr qu'un mot de passe court et complexe.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! La longueur multiplie le nombre de combinaisons possibles. Une phrase de passe est souvent plus sûre et plus facile à retenir.",
+                source: "ANSSI — guide d'hygiène informatique."
+            },
+            {
+                id: 4,
+                type: "vrai_faux",
+                question: "Internet et le Web désignent exactement la même chose.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Internet est le réseau mondial ; le Web n'est qu'un de ses services, avec les mails ou la vidéo en ligne.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 5,
+                type: "vrai_faux",
+                question: "Le premier ordinateur personnel tenait dans une poche.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Les premiers micro-ordinateurs des années 1970 occupaient un bureau entier, avec écran et clavier séparés.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 6,
+                type: "vrai_faux",
+                question: "Une mise à jour peut corriger des failles de sécurité.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! C'est souvent leur rôle principal. Les reporter laisse l'appareil exposé à des attaques connues.",
+                source: "ANSSI — guide d'hygiène informatique."
+            },
+            {
+                id: 7,
+                question: "Que signifie l'abréviation PC ?",
+                options: ["Programme complet", "Personal Computer", "Processeur central", "Poste connecté"],
+                correct: 1,
+                explanation: "L'expression est popularisée par IBM en 1981 avec son IBM PC.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 8,
+                question: "Quel composant est souvent appelé le cerveau de l'ordinateur ?",
+                options: ["L'écran", "Le processeur", "La souris", "Le clavier"],
+                correct: 1,
+                explanation: "Il exécute les instructions des programmes, des milliards de fois par seconde.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 9,
+                question: "Quelle unité est la plus grande ?",
+                options: ["Le mégaoctet", "Le téraoctet", "Le kilooctet", "Le gigaoctet"],
+                correct: 1,
+                explanation: "Un téraoctet vaut environ mille gigaoctets.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 10,
+                question: "Quel logiciel permet de naviguer sur le Web ?",
+                options: ["Un tableur", "Un navigateur", "Un antivirus", "Un traitement de texte"],
+                correct: 1,
+                explanation: "Chrome, Firefox, Safari ou Edge en sont des exemples.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 11,
+                question: "Que fait un antivirus ?",
+                options: ["Accélère nettement la connexion à internet", "Détecte et bloque les logiciels malveillants", "Augmente la mémoire vive disponible", "Nettoie l'écran et le clavier de la poussière"],
+                correct: 1,
+                explanation: "Il complète, sans les remplacer, les mises à jour et la prudence de l'utilisateur.",
+                source: "ANSSI — guide d'hygiène informatique."
+            },
+            {
+                id: 12,
+                question: "Quel système d'exploitation est développé par Microsoft ?",
+                options: ["macOS", "Windows", "Linux", "Android"],
+                correct: 1,
+                explanation: "Sa première version sort en 1985.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 13,
+                question: "Que signifie Wi-Fi au quotidien ?",
+                options: ["Une connexion sans fil à un réseau", "Un câble très rapide derrière la box", "Un type d'écran pour ordinateur", "Un logiciel de jeu en ligne"],
+                correct: 0,
+                explanation: "Le nom est une marque commerciale, pas une abréviation officielle.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 14,
+                question: "Comment appelle-t-on un message frauduleux imitant une banque ?",
+                options: ["Un spam publicitaire", "Du hameçonnage", "Une mise à jour", "Une newsletter"],
+                correct: 1,
+                explanation: "Il cherche à vous faire saisir vos identifiants sur un faux site.",
+                source: "CNIL — guides et fiches pratiques."
+            },
+            {
+                id: 15,
+                question: "Que permet la touche Ctrl+C ?",
+                options: ["Couper", "Copier", "Coller", "Annuler"],
+                correct: 1,
+                explanation: "Ctrl+V colle, Ctrl+X coupe et Ctrl+Z annule.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 16,
+                question: "Qui a cofondé Microsoft ?",
+                options: ["Steve Jobs", "Bill Gates", "Mark Zuckerberg", "Jeff Bezos"],
+                correct: 1,
+                explanation: "Il fonde l'entreprise en 1975 avec Paul Allen.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 17,
+                question: "Qui a cofondé Apple avec Steve Wozniak ?",
+                options: ["Bill Gates", "Steve Jobs", "Larry Page", "Elon Musk"],
+                correct: 1,
+                explanation: "Ils fondent l'entreprise en 1976.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 18,
+                question: "Comment s'appelle le système d'exploitation libre au pingouin ?",
+                options: ["Windows", "Linux", "macOS", "iOS"],
+                correct: 1,
+                explanation: "Son noyau est créé par Linus Torvalds en 1991. Sa mascotte s'appelle Tux.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 19,
+                question: "Que stocke un disque dur ?",
+                options: ["Uniquement les jeux vidéo installés", "Les fichiers et programmes de façon durable", "L'électricité nécessaire au démarrage", "La connexion internet du foyer"],
+                correct: 1,
+                explanation: "Contrairement à la RAM, il conserve les données hors tension.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 20,
+                question: "Que signifie l'icône en forme de nuage ?",
+                options: ["La météo", "Le stockage en ligne", "Une erreur", "Le mode avion"],
+                correct: 1,
+                explanation: "Le cloud désigne des serveurs distants qui stockent vos données.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 21,
+                question: "Quel langage sert à structurer une page web ?",
+                options: ["Le HTML", "Le Python", "Le C", "Le SQL"],
+                correct: 0,
+                explanation: "Le CSS gère l'apparence et le JavaScript l'interactivité.",
+                source: "W3C — spécifications du Web."
+            },
+            {
+                id: 22,
+                question: "Qu'est-ce qu'un bug informatique ?",
+                options: ["Un virus", "Une erreur dans un programme", "Un câble cassé", "Un écran noir uniquement"],
+                correct: 1,
+                explanation: "Le mot est popularisé en 1947 après la découverte d'un insecte coincé dans un relais du Mark II.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 23,
+                question: "Que veut dire télécharger ?",
+                options: ["Envoyer un fichier vers internet", "Récupérer un fichier depuis internet", "Effacer un fichier de l'ordinateur", "Imprimer un fichier sur papier"],
+                correct: 1,
+                explanation: "L'inverse, envoyer un fichier, se dit téléverser.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 24,
+                question: "Quel périphérique sert à pointer à l'écran ?",
+                options: ["La souris", "L'imprimante", "Le haut-parleur", "La webcam"],
+                correct: 0,
+                explanation: "Elle est inventée par Douglas Engelbart dans les années 1960.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 25,
+                question: "Pourquoi faire des sauvegardes ?",
+                options: ["Pour accélérer le démarrage de l'ordinateur", "Pour ne pas perdre ses données en cas de panne", "Pour libérer de la place sur le disque", "Pour éviter d'installer les mises à jour"],
+                correct: 1,
+                explanation: "La règle trois-deux-un conseille trois copies sur deux supports dont une hors site.",
+                source: "ANSSI — guide d'hygiène informatique."
+            },
+            {
+                id: 26,
+                question: "Quel moteur de recherche est le plus utilisé au monde ?",
+                options: ["Bing", "Google", "Qwant", "Yahoo"],
+                correct: 1,
+                explanation: "Il détient environ quatre-vingt-dix pour cent du marché mondial.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 27,
+                question: "Que signifie USB sur une prise ?",
+                options: ["Une norme de connexion universelle", "Un type d'écran haute définition", "Un logiciel de gestion de fichiers", "Un réseau sans fil domestique"],
+                correct: 0,
+                explanation: "Universal Serial Bus : elle remplace depuis 1996 de nombreuses prises différentes.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 28,
+                question: "Qu'est-ce qu'une application ?",
+                options: ["Un câble reliant deux appareils", "Un programme destiné à l'utilisateur", "Un composant interne de l'ordinateur", "Un fournisseur d'accès à internet"],
+                correct: 1,
+                explanation: "Navigateur, jeu ou messagerie sont des applications.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 29,
+                question: "Quel est le rôle d'un pare-feu ?",
+                options: ["Refroidir l'ordinateur", "Filtrer les connexions réseau", "Accélérer le Wi-Fi", "Stocker les mots de passe"],
+                correct: 1,
+                explanation: "Il bloque les connexions non autorisées entrantes et sortantes.",
+                source: "ANSSI — guide d'hygiène informatique."
+            },
+            {
+                id: 30,
+                question: "Que signifie l'abréviation IA ?",
+                options: ["Internet avancé", "Intelligence artificielle", "Interface automatique", "Information analogique"],
+                correct: 1,
+                explanation: "Le terme est forgé en 1956 lors de la conférence de Dartmouth.",
+                source: "Computer History Museum — archives."
+            }
+        ],
+        moyen: [
+            {
+                id: 101,
+                type: "vrai_faux",
+                question: "Le binaire n'utilise que deux chiffres.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Zéro et un correspondent à deux états électriques, simples et fiables à distinguer.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 102,
+                type: "vrai_faux",
+                question: "Le langage Python doit son nom à un serpent.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Guido van Rossum l'a nommé d'après les Monty Python, dont il était fan.",
+                source: "Python Software Foundation."
+            },
+            {
+                id: 103,
+                type: "vrai_faux",
+                question: "Le premier site web est encore consultable en ligne.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Le CERN a remis en ligne la première page de Tim Berners-Lee, publiée en 1991.",
+                source: "CERN — histoire du Web."
+            },
+            {
+                id: 104,
+                type: "vrai_faux",
+                question: "Un SSD contient des pièces mécaniques en rotation.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Il utilise de la mémoire flash, sans plateau ni tête de lecture, d'où sa vitesse et sa résistance aux chocs.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 105,
+                type: "vrai_faux",
+                question: "Le RGPD s'applique à toutes les entreprises qui traitent des données de résidents européens.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Même établies hors de l'Union, elles y sont soumises dès qu'elles ciblent des personnes en Europe.",
+                source: "CNIL — guides et fiches pratiques."
+            },
+            {
+                id: 106,
+                type: "vrai_faux",
+                question: "Une adresse IP identifie un appareil sur un réseau.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Comme une adresse postale, elle permet d'acheminer les données jusqu'à la bonne machine.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 107,
+                question: "Qui est considéré comme l'inventeur du World Wide Web ?",
+                options: ["Bill Gates", "Tim Berners-Lee", "Vinton Cerf", "Steve Jobs"],
+                correct: 1,
+                explanation: "Il le conçoit au CERN en 1989 pour partager des documents entre chercheurs.",
+                source: "CERN — histoire du Web."
+            },
+            {
+                id: 108,
+                question: "Qui est souvent présentée comme la première programmeuse ?",
+                options: ["Grace Hopper", "Ada Lovelace", "Marie Curie", "Hedy Lamarr"],
+                correct: 1,
+                explanation: "Elle écrit en 1843 un algorithme destiné à la machine analytique de Babbage.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 109,
+                question: "Que signifie HTTPS dans une adresse ?",
+                options: ["Une connexion chiffrée", "Un site gratuit", "Un site officiel", "Une page rapide"],
+                correct: 0,
+                explanation: "Le S signifie secure : les échanges sont chiffrés, ce qui ne garantit pas pour autant que le site soit honnête.",
+                source: "ANSSI — guide d'hygiène informatique."
+            },
+            {
+                id: 110,
+                question: "Qu'est-ce qu'un algorithme ?",
+                options: ["Un ordinateur très puissant dédié au calcul", "Une suite d'instructions pour résoudre un problème", "Un virus capable de se propager tout seul", "Un langage de programmation apparu récemment"],
+                correct: 1,
+                explanation: "Une recette de cuisine en est un exemple non informatique.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 111,
+                question: "Quelle entreprise a créé le système Android ?",
+                options: ["Apple, pour ses premiers iPhone", "Android Inc., rachetée par Google", "Microsoft, pour ses tablettes", "Samsung, pour ses téléphones"],
+                correct: 1,
+                explanation: "Google rachète la société en 2005 et lance Android en 2008.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 112,
+                question: "Que désigne la double authentification ?",
+                options: ["Deux mots de passe identiques à saisir l'un après l'autre", "Une seconde preuve d'identité en plus du mot de passe", "Deux comptes séparés pour accéder au même service", "Deux navigateurs différents ouverts en même temps"],
+                correct: 1,
+                explanation: "Un code reçu sur téléphone bloque l'accès même si le mot de passe a fuité.",
+                source: "ANSSI — guide d'hygiène informatique."
+            },
+            {
+                id: 113,
+                question: "Qu'est-ce qu'un rançongiciel ?",
+                options: ["Un logiciel gratuit financé par la publicité", "Un programme qui chiffre vos fichiers contre rançon", "Un jeu en ligne à abonnement payant", "Un antivirus vendu par abonnement"],
+                correct: 1,
+                explanation: "Les sauvegardes hors ligne sont la meilleure parade.",
+                source: "ANSSI — guide d'hygiène informatique."
+            },
+            {
+                id: 114,
+                question: "Que signifie open source ?",
+                options: ["Logiciel payant à licence fermée", "Code source accessible et modifiable", "Logiciel garanti sans aucun bug", "Logiciel utilisable seulement en ligne"],
+                correct: 1,
+                explanation: "Linux, Firefox ou VLC en sont des exemples.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 115,
+                question: "Quelle loi prédit le doublement du nombre de transistors tous les deux ans ?",
+                options: ["La loi de Murphy", "La loi de Moore", "La loi de Newton", "La loi d'Ohm"],
+                correct: 1,
+                explanation: "Formulée par Gordon Moore en 1965, elle s'est vérifiée plusieurs décennies.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 116,
+                question: "Quel langage est principalement utilisé dans les navigateurs ?",
+                options: ["Java", "JavaScript", "C++", "Swift"],
+                correct: 1,
+                explanation: "Malgré leur nom, Java et JavaScript sont deux langages sans rapport.",
+                source: "W3C — spécifications du Web."
+            },
+            {
+                id: 117,
+                question: "Que fait un serveur web ?",
+                options: ["Il imprime les pages des sites visités", "Il envoie les pages demandées par les navigateurs", "Il protège l'écran de l'utilisateur", "Il stocke l'électricité du centre de données"],
+                correct: 1,
+                explanation: "Il répond aux requêtes envoyées par les navigateurs des visiteurs.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 118,
+                question: "Que désigne un cookie sur un site ?",
+                options: ["Un virus caché dans une page", "Un petit fichier stocké par le navigateur", "Une publicité qui s'ouvre seule", "Une erreur de chargement du site"],
+                correct: 1,
+                explanation: "Il mémorise vos préférences ou sert au suivi publicitaire, d'où les bannières de consentement.",
+                source: "CNIL — guides et fiches pratiques."
+            },
+            {
+                id: 119,
+                question: "Quel était le rôle de la machine Enigma ?",
+                options: ["Calculer des trajectoires", "Chiffrer les messages allemands", "Contrôler des usines", "Envoyer des courriels"],
+                correct: 1,
+                explanation: "Son déchiffrement par Alan Turing et son équipe a pesé sur la Seconde Guerre mondiale.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 120,
+                question: "Que contient la carte mère ?",
+                options: ["Les fichiers personnels de l'utilisateur", "Les circuits reliant tous les composants", "L'écran et ses réglages", "Le système d'exploitation installé"],
+                correct: 1,
+                explanation: "Processeur, mémoire et cartes s'y branchent.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 121,
+                question: "Quel format est adapté à une image avec transparence ?",
+                options: ["JPEG", "PNG", "MP3", "TXT"],
+                correct: 1,
+                explanation: "Le JPEG ne gère pas la transparence.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 122,
+                question: "Que signifie DNS ?",
+                options: ["Un système qui traduit les noms de domaine en adresses IP", "Un virus qui détourne les connexions vers de faux sites", "Un logiciel de dessin vectoriel en ligne", "Un câble réseau à très haut débit"],
+                correct: 0,
+                explanation: "Il permet de taper un nom lisible plutôt qu'une suite de chiffres.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 123,
+                question: "En quelle année est sorti le premier iPhone ?",
+                options: ["2003", "2007", "2010", "2012"],
+                correct: 1,
+                explanation: "Présenté par Steve Jobs en janvier 2007, il a popularisé l'écran tactile multipoint.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 124,
+                question: "Que désigne la latence en réseau ?",
+                options: ["La vitesse maximale", "Le délai de réponse", "La taille d'un fichier", "Le nombre d'utilisateurs"],
+                correct: 1,
+                explanation: "Exprimée en millisecondes, elle compte beaucoup pour les jeux en ligne.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 125,
+                question: "Quel langage sert à interroger une base de données ?",
+                options: ["Le CSS", "Le SQL", "Le HTML", "Le Markdown"],
+                correct: 1,
+                explanation: "Il permet de sélectionner, insérer ou modifier des données.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 126,
+                question: "Que fait un compilateur ?",
+                options: ["Il traduit le code source en code machine", "Il dessine l'interface d'une application", "Il protège l'ordinateur des virus", "Il connecte le programme à internet"],
+                correct: 0,
+                explanation: "Un interpréteur exécute au contraire le code ligne à ligne.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 127,
+                question: "Quel est l'ancêtre d'Internet développé aux États-Unis ?",
+                options: ["Minitel", "ARPANET", "Bitnet", "Usenet"],
+                correct: 1,
+                explanation: "Le premier message y est envoyé en 1969.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 128,
+                question: "Qu'est-ce qu'un VPN ?",
+                options: ["Un réseau privé virtuel qui chiffre la connexion", "Un virus qui se cache dans le navigateur", "Un navigateur spécialisé pour le jeu", "Un type de câble pour réseau local"],
+                correct: 0,
+                explanation: "Il protège sur un Wi-Fi public mais ne rend pas anonyme pour autant.",
+                source: "ANSSI — guide d'hygiène informatique."
+            },
+            {
+                id: 129,
+                question: "Quel service français a précédé Internet dans les foyers ?",
+                options: ["Le Minitel", "Le Télex", "Le Fax", "La TNT"],
+                correct: 0,
+                explanation: "Lancé en 1980, il comptait des millions de terminaux.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 130,
+                question: "Que désigne le terme pixel ?",
+                options: ["Le plus petit point d'une image numérique", "Un logiciel de retouche des photos", "Un câble servant à relier un écran", "Une couleur de base de l'affichage"],
+                correct: 0,
+                explanation: "Le mot contracte picture element.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            }
+        ],
+        difficile: [
+            {
+                id: 201,
+                type: "vrai_faux",
+                question: "Le premier virus informatique ayant circulé hors laboratoire date des années 1980.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Elk Cloner, en 1982 sur Apple II, et Brain, en 1986 sur PC, sont parmi les premiers.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 202,
+                type: "vrai_faux",
+                question: "Un algorithme de complexité O(n²) est plus rapide qu'un O(n log n) sur de grandes données.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! O(n²) croît beaucoup plus vite. Sur un million d'éléments, l'écart devient énorme.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 203,
+                type: "vrai_faux",
+                question: "L'IPv6 a été créé car les adresses IPv4 s'épuisaient.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! L'IPv4 offre environ quatre milliards d'adresses ; l'IPv6 en offre un nombre astronomique.",
+                source: "Internet Engineering Task Force — RFC 8200."
+            },
+            {
+                id: 204,
+                type: "vrai_faux",
+                question: "Un hachage cryptographique est réversible avec la bonne clé.",
+                options: ["Vrai", "Faux"],
+                correct: 1,
+                explanation: "Faux ! Il est à sens unique. C'est le chiffrement qui est réversible avec la clé.",
+                source: "ANSSI — guide d'hygiène informatique."
+            },
+            {
+                id: 205,
+                type: "vrai_faux",
+                question: "Linux fait fonctionner la grande majorité des supercalculateurs.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! Depuis plusieurs années, la totalité du classement TOP500 tourne sous Linux.",
+                source: "TOP500 — classement des supercalculateurs."
+            },
+            {
+                id: 206,
+                type: "vrai_faux",
+                question: "Le protocole TCP garantit la livraison des paquets dans l'ordre.",
+                options: ["Vrai", "Faux"],
+                correct: 0,
+                explanation: "Vrai ! C'est sa différence avec UDP, plus rapide mais sans garantie de livraison.",
+                source: "Internet Engineering Task Force — RFC 793."
+            },
+            {
+                id: 207,
+                question: "Qu'est-ce que la machine de Turing ?",
+                options: ["Un ordinateur réel de 1950", "Un modèle théorique de calcul", "Une machine à chiffrer", "Un robot"],
+                correct: 1,
+                explanation: "Décrite en 1936, elle définit ce qui est calculable.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 208,
+                question: "Quel est le rôle d'un système de gestion de versions comme Git ?",
+                options: ["Accélérer le processeur pendant la compilation", "Suivre l'historique des modifications du code", "Chiffrer les fichiers sensibles du projet", "Compresser les images d'une application"],
+                correct: 1,
+                explanation: "Créé par Linus Torvalds en 2005, Git est devenu la référence.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 209,
+                question: "Que signifie l'attaque par injection SQL ?",
+                options: ["Insérer du code malveillant dans une requête", "Saturer un serveur", "Voler un mot de passe par téléphone", "Infecter une clé USB"],
+                correct: 0,
+                explanation: "Elle exploite des entrées non filtrées. Les requêtes préparées la neutralisent.",
+                source: "ANSSI — guide d'hygiène informatique."
+            },
+            {
+                id: 210,
+                question: "Qu'est-ce qu'une attaque par déni de service distribué ?",
+                options: ["Un vol de données personnelles réalisé en masse", "Une saturation d'un service par de nombreuses machines", "Une fausse mise à jour qui installe un logiciel espion", "Un faux site qui imite celui d'une banque en ligne"],
+                correct: 1,
+                explanation: "Des réseaux d'appareils piratés envoient des requêtes en masse.",
+                source: "ANSSI — guide d'hygiène informatique."
+            },
+            {
+                id: 211,
+                question: "Quel système de numération utilise les chiffres de 0 à F ?",
+                options: ["Le binaire", "L'hexadécimal", "L'octal", "Le décimal"],
+                correct: 1,
+                explanation: "Chaque chiffre code quatre bits, ce qui le rend pratique pour lire la mémoire.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 212,
+                question: "Qu'est-ce que le chiffrement asymétrique ?",
+                options: ["Une seule clé partagée", "Une clé publique et une clé privée", "Un chiffrement sans clé", "Un chiffrement réservé aux images"],
+                correct: 1,
+                explanation: "Ce qu'une clé chiffre, seule l'autre peut le déchiffrer.",
+                source: "ANSSI — guide d'hygiène informatique."
+            },
+            {
+                id: 213,
+                question: "Qui a inventé le langage C ?",
+                options: ["Dennis Ritchie", "Bjarne Stroustrup", "James Gosling", "Guido van Rossum"],
+                correct: 0,
+                explanation: "Il le crée aux laboratoires Bell au début des années 1970 pour écrire Unix.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 214,
+                question: "Que désigne le terme de noyau d'un système d'exploitation ?",
+                options: ["L'interface graphique affichée à l'écran", "La partie qui gère matériel, mémoire et processus", "Le navigateur intégré au système", "Le dossier qui contient les fichiers de démarrage"],
+                correct: 1,
+                explanation: "Il fait l'intermédiaire entre les logiciels et le matériel.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 215,
+                question: "Qu'est-ce qu'une fonction récursive ?",
+                options: ["Une fonction qui s'appelle elle-même", "Une fonction sans paramètre", "Une fonction très rapide", "Une fonction en boucle infinie"],
+                correct: 0,
+                explanation: "Elle nécessite une condition d'arrêt pour éviter une boucle sans fin.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 216,
+                question: "Quel algorithme de tri a une complexité moyenne de n log n ?",
+                options: ["Le tri à bulles", "Le tri rapide", "Le tri par sélection", "Le tri par insertion"],
+                correct: 1,
+                explanation: "Le tri rapide est souvent le plus performant en pratique.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 217,
+                question: "Que signifie la notion de faille zero-day ?",
+                options: ["Une faille corrigée le jour même de sa découverte", "Une faille exploitée avant qu'un correctif existe", "Une faille sans gravité ni conséquence", "Une faille touchant uniquement le matériel"],
+                correct: 1,
+                explanation: "Les éditeurs ont eu zéro jour pour la corriger.",
+                source: "ANSSI — guide d'hygiène informatique."
+            },
+            {
+                id: 218,
+                question: "Quel est le rôle d'une mémoire cache ?",
+                options: ["Stocker durablement les fichiers de l'utilisateur", "Garder les données fréquentes près du processeur", "Sauvegarder le système en cas de panne", "Protéger l'ordinateur des virus"],
+                correct: 1,
+                explanation: "Elle évite d'aller chercher les données dans la RAM, plus lente.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 219,
+                question: "Qu'est-ce qu'un réseau de neurones artificiels ?",
+                options: ["Un réseau de câbles entre ordinateurs", "Un modèle mathématique inspiré du cerveau", "Un réseau social pour les chercheurs", "Un type de processeur graphique"],
+                correct: 1,
+                explanation: "Ses couches de neurones ajustent leurs poids pendant l'apprentissage.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 220,
+                question: "Que mesure l'unité FLOPS ?",
+                options: ["La vitesse maximale de transfert d'un réseau informatique", "Le nombre d'opérations à virgule flottante par seconde", "La capacité de stockage totale d'un disque dur", "La résolution maximale affichable par un écran"],
+                correct: 1,
+                explanation: "Les supercalculateurs dépassent aujourd'hui l'exaflops.",
+                source: "TOP500 — classement des supercalculateurs."
+            },
+            {
+                id: 221,
+                question: "Quel protocole sécurise les échanges en HTTPS ?",
+                options: ["FTP", "TLS", "SMTP", "DHCP"],
+                correct: 1,
+                explanation: "Il a succédé à SSL, aujourd'hui obsolète.",
+                source: "Internet Engineering Task Force — RFC 8446."
+            },
+            {
+                id: 222,
+                question: "Qu'est-ce que l'architecture de von Neumann ?",
+                options: ["Un réseau social réservé aux scientifiques de l'époque", "Un modèle où programme et données partagent la même mémoire", "Un langage de programmation inventé dans les années 1950", "Un système de refroidissement par liquide des processeurs"],
+                correct: 1,
+                explanation: "Décrite en 1945, elle reste la base de la plupart des ordinateurs.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 223,
+                question: "Que désigne le terme de fuite de mémoire ?",
+                options: ["Un vol de données par un pirate", "De la mémoire allouée jamais libérée", "Une panne physique du disque dur", "Un câble réseau défectueux"],
+                correct: 1,
+                explanation: "Le programme consomme de plus en plus de mémoire jusqu'à ralentir ou planter.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 224,
+                question: "Quel est le principe du chiffrement de bout en bout ?",
+                options: ["Le serveur du service peut lire tous les messages qui transitent", "Seuls l'expéditeur et le destinataire peuvent lire les messages", "Les messages circulent sans aucun chiffrement sur le réseau", "Seul le serveur central de l'éditeur conserve la clé de lecture"],
+                correct: 1,
+                explanation: "Même le fournisseur du service ne peut pas les déchiffrer.",
+                source: "CNIL — guides et fiches pratiques."
+            },
+            {
+                id: 225,
+                question: "Qu'est-ce qu'une API ?",
+                options: ["Un antivirus directement intégré au système d'exploitation", "Une interface permettant à des logiciels de communiquer", "Un processeur graphique dédié aux calculs intensifs", "Un format d'image compressé conçu pour le web"],
+                correct: 1,
+                explanation: "Une application météo interroge par exemple l'API d'un service de prévisions.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 226,
+                question: "Qui a énoncé le test pour évaluer l'intelligence d'une machine en 1950 ?",
+                options: ["John McCarthy", "Alan Turing", "Marvin Minsky", "Claude Shannon"],
+                correct: 1,
+                explanation: "Son jeu de l'imitation consiste à ne pas distinguer la machine de l'humain.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 227,
+                question: "Que représente le bit de parité ?",
+                options: ["Un bit de vérification des erreurs", "Un bit servant au chiffrement", "Un bit indiquant une couleur", "Un bit réglant la vitesse"],
+                correct: 0,
+                explanation: "Il indique si le nombre de bits à un est pair ou impair.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 228,
+                question: "Qu'est-ce que la virtualisation ?",
+                options: ["Faire tourner plusieurs systèmes sur une même machine physique", "Afficher des images en trois dimensions sur un écran classique", "Stocker des données informatiques sur un support en papier", "Imprimer des documents à distance depuis un autre pays"],
+                correct: 0,
+                explanation: "Elle est au cœur du cloud et des centres de données.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            },
+            {
+                id: 229,
+                question: "Quel est l'apport de Claude Shannon à l'informatique ?",
+                options: ["Il a inventé la souris d'ordinateur", "Il a fondé la théorie de l'information", "Il a créé le système Unix", "Il a inventé le premier transistor"],
+                correct: 1,
+                explanation: "Son article de 1948 définit le bit comme unité d'information.",
+                source: "Computer History Museum — archives."
+            },
+            {
+                id: 230,
+                question: "Que signifie le terme de compilation juste-à-temps ?",
+                options: ["Compiler pendant l'exécution", "Compiler la nuit", "Compiler sans erreurs", "Compiler en avance"],
+                correct: 0,
+                explanation: "Utilisée par Java ou JavaScript, elle combine souplesse et performance.",
+                source: "Encyclopædia Britannica — histoire de l'informatique."
+            }
+        ]
     }
 };

@@ -58,6 +58,9 @@ const ICONES = {
   micro: `<img src="img/micro.png" alt="" class="img-icone" width="256" height="256">`,
   mannequin: `<img src="img/mannequin.png" alt="" class="img-icone" width="256" height="256">`,
   etiquette: `<img src="img/etiquette.png" alt="" class="img-icone" width="256" height="256">`,
+  tente: `<img src="img/tente.png" alt="" class="img-icone" width="256" height="256">`,
+  portable: `<img src="img/portable.png" alt="" class="img-icone" width="256" height="256">`,
+  girafe: `<img src="img/girafe.png" alt="" class="img-icone" width="256" height="256">`,
   chrono: `<img src="img/chrono.png" alt="" class="img-icone" width="256" height="256">`,
 };
 

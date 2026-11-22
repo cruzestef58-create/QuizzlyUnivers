@@ -67,8 +67,8 @@
             <ul class="nav-menu">
                 <li><a href="index.html" class="active">Accueil</a></li>
                 <li><a href="javascript:void(0)" class="suggestion-button" onclick="suggestNewTheme()">Proposer<span class="nav-long">&nbsp;un thème</span></a></li>
-                <li><a href="javascript:void(0)" class="report-button" onclick="openReportModal()">🐛 Signaler<span class="nav-long">&nbsp;/ Suggérer</span></a></li>
-                <li><a href="javascript:void(0)" class="nav-support" onclick="openSupportModal()">♥ Soutenir</a></li>
+                <li><a href="javascript:void(0)" class="report-button" onclick="openReportModal()">Signaler<span class="nav-long">&nbsp;une erreur</span></a></li>
+                <li><a href="javascript:void(0)" class="nav-support" onclick="openSupportModal()">Soutenir</a></li>
             </ul>
         </div>
     </nav>
@@ -97,7 +97,7 @@
                 </a>
             </div>
             <button type="button" id="bouton-visite" class="btn-visite">
-                <span aria-hidden="true">✨</span> C'est quoi ce site ?
+                Comment ça marche ?
             </button>
         </section>
 
@@ -107,7 +107,7 @@
             <!-- Barre de recherche -->
             <div class="search-wrapper" id="search-wrapper">
                 <div class="search-bar">
-                    <span class="search-icon">🔍</span>
+                    <span class="search-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
                     <input
                         type="text"
                         id="quiz-search"
@@ -159,10 +159,11 @@
                     <div class="btn btn-primary">Explorer →</div>
                 </div>
                 <div class="theme-card category-card" onclick="openCategory('sciences')">
+                    <span class="etiquette-nouveau">Nouveau</span>
                     <div class="theme-icon"><img src="img/cat-sciences.png" alt="" class="img-icone" width="256" height="256"></div>
                     <h3>Sciences</h3>
-                    <p>Anatomie, biologie et physiologie — explorez les mystères du corps humain.</p>
-                    <div class="sub-count">1 quiz disponible</div>
+                    <p>Corps humain et informatique — anatomie, ordinateurs, internet et code.</p>
+                    <div class="sub-count">2 quiz disponibles</div>
                     <div class="btn btn-primary">Explorer →</div>
                 </div>
                 <div class="theme-card category-card" onclick="openCategory('geographie')">
@@ -201,10 +202,17 @@
                     <div class="btn btn-primary">Explorer →</div>
                 </div>
                 <div class="theme-card category-card" onclick="openCategory('modemarques')">
-                    <span class="etiquette-nouveau">Nouveau</span>
                     <div class="theme-icon"><img src="img/cat-modemarques.png" alt="" class="img-icone" width="256" height="256"></div>
                     <h3>Mode &amp; Marques</h3>
                     <p>Vêtements, créateurs, logos et grandes marques.</p>
+                    <div class="sub-count">2 quiz disponibles</div>
+                    <div class="btn btn-primary">Explorer →</div>
+                </div>
+                <div class="theme-card category-card" onclick="openCategory('nature')">
+                    <span class="etiquette-nouveau">Nouveau</span>
+                    <div class="theme-icon"><img src="img/cat-nature.png" alt="" class="img-icone" width="256" height="256"></div>
+                    <h3>Nature &amp; Plein air</h3>
+                    <p>Savane africaine, camping et vie au grand air.</p>
                     <div class="sub-count">2 quiz disponibles</div>
                     <div class="btn btn-primary">Explorer →</div>
                 </div>
@@ -232,11 +240,11 @@
             <div class="info-content">
                 <p>QuizzlyUnivers rassemble des quiz sur une large palette de sujets, des animaux à la géographie, de l'histoire de France au cinéma, en passant par Pokémon et Marvel. Chaque question est écrite à la main, vérifiée, et accompagnée de son explication et de sa source — pour apprendre quelque chose à chaque partie, même quand on se trompe.</p>
                 <ul>
-                    <li>📚 Une source citée pour chaque question</li>
-                    <li>💡 Une explication après chaque réponse</li>
-                    <li>🎲 Un tirage différent à chaque partie</li>
-                    <li>⭐ Trois niveaux, du débutant à l'expert</li>
-                    <li>🚀 Sans inscription, sans publicité, gratuit</li>
+                    <li>Une source citée pour chaque question</li>
+                    <li>Une explication après chaque réponse</li>
+                    <li>Un tirage différent à chaque partie</li>
+                    <li>Trois niveaux, du débutant à l'expert</li>
+                    <li>Sans inscription, sans publicité, gratuit</li>
                 </ul>
             </div>
             <p style="margin-top: 1.5rem; font-size: 0.85rem; opacity: 0.6; text-align: center;">Site créé par <strong>Esteban Cruz</strong></p>

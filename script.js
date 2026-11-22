@@ -117,8 +117,7 @@ class QuizManager {
         if (question.type === 'vrai_faux') {
             html += `<div class="vf-options">`;
             question.options.forEach((option, index) => {
-                const icon = index === 0 ? '✅' : '❌';
-                html += `<button class="vf-btn" data-index="${index}">${icon} ${escapeHtml(option)}</button>`;
+                html += `<button class="vf-btn" data-index="${index}">${escapeHtml(option)}</button>`;
             });
             html += `</div>`;
         } else {
@@ -139,11 +138,11 @@ class QuizManager {
 
         html += `
             <div class="explanation" id="question-explanation">
-                <div class="explanation-title">💡 Explication :</div>
+                <div class="explanation-title">Explication</div>
                 <div class="explanation-text">${escapeHtml(question.explanation || 'Pas d\'explication disponible.')}</div>
             </div>
             <div class="source" id="question-source">
-                <div class="source-title">📚 Source :</div>
+                <div class="source-title">Source</div>
                 <div class="source-text">${escapeHtml(question.source)}</div>
             </div>
         `;
@@ -300,7 +299,7 @@ class QuizManager {
         } else if (percentage >= 60) {
             message = 'Bien ! Vous avez une bonne compréhension du sujet. 😊';
         } else if (percentage >= 40) {
-            message = 'À améliorer. Continuez à apprendre ! 📚';
+            message = 'À améliorer. Continuez à apprendre !';
         } else {
             message = 'Essayez encore ! Vous progresserez. 💪';
         }
@@ -316,7 +315,7 @@ class QuizManager {
         let detailsHtml = '<h3 style="color: white; margin-bottom: 1.2rem; font-size: 1.2rem;">Récapitulatif de vos réponses :</h3>';
         this.quizData.questions.forEach((question, index) => {
             const isCorrect = this.selectedAnswers[index] === question.correct;
-            const icon = isCorrect ? '✅' : '❌';
+            const icon = isCorrect ? '✓' : '✗';
             const bgColor   = isCorrect ? 'rgba(16, 185, 129, 0.08)'  : 'rgba(239, 68, 68, 0.08)';
             const border    = isCorrect ? 'rgba(16, 185, 129, 0.35)'  : 'rgba(239, 68, 68, 0.35)';
             const labelGood = isCorrect ? 'rgba(16, 185, 129, 1)'     : 'rgba(239, 68, 68, 1)';
@@ -539,7 +538,7 @@ function createSuggestionModal() {
     modal.innerHTML = `
         <div class="modal-content suggestion-modal-content">
             <button class="modal-close" aria-label="Fermer">&times;</button>
-            <h2>💡 Proposer un thème</h2>
+            <h2>Proposer un thème</h2>
             <p>Tu as une idée de thème pour un nouveau quiz ? Propose-la, on lit tous les messages !</p>
             <div class="modal-form">
                 <input id="new-theme-input" type="text" placeholder="Ex : Les oiseaux marins, Les requins…" />
@@ -667,13 +666,13 @@ function createReportModal() {
     modal.innerHTML = `
         <div class="modal-content report-modal-content">
             <button class="modal-close" aria-label="Fermer">&times;</button>
-            <h2>🐛 Signaler un bug ou faire une suggestion</h2>
+            <h2>Signaler un problème ou suggérer une idée</h2>
             <p>Tu as trouvé une erreur dans une question, une explication incorrecte, ou tu as une idée d'amélioration ? Dis-le nous !</p>
             <div class="report-form">
                 <label class="report-label">Type</label>
                 <div class="report-type-buttons">
-                    <button class="report-type-btn active" data-type="bug">🐛 Bug / Erreur</button>
-                    <button class="report-type-btn" data-type="suggestion">💡 Suggestion</button>
+                    <button class="report-type-btn active" data-type="bug">Bug ou erreur</button>
+                    <button class="report-type-btn" data-type="suggestion">Suggestion</button>
                 </div>
                 <label class="report-label">Quiz concerné</label>
                 <input type="text" id="report-quiz" class="report-input"
@@ -820,7 +819,7 @@ function renderReportHistory() {
     container.innerHTML = `<h3>Tes signalements (${reports.length})</h3>` +
         reports.slice().reverse().map(r => `
             <div class="report-card">
-                <span class="report-tag report-tag-${r.type === 'bug' ? 'bug' : 'suggestion'}">${r.type === 'bug' ? '🐛 Bug' : '💡 Suggestion'}</span>
+                <span class="report-tag report-tag-${r.type === 'bug' ? 'bug' : 'suggestion'}">${r.type === 'bug' ? 'Bug' : 'Suggestion'}</span>
                 <span class="report-quiz-tag">${escapeHtml(r.quiz)}</span>
                 <p>${escapeHtml(r.text)}</p>
                 <small>${escapeHtml(r.date)}</small>
@@ -853,7 +852,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 const categories = {
     felins: {
-        label: '🐾 Félins',
+        label: 'Félins',
         quizzes: [
             { icon: 'chat', title: 'Les Chats', desc: 'Comportement, biologie et secrets du monde félin domestique.', url: 'quiz-les-chats.html' },
             { icon: 'lion', title: 'Le Lion', desc: 'Le roi de la savane, sa vie sociale et ses stratégies de chasse.', url: 'quiz-le-lion.html' },
@@ -861,77 +860,85 @@ const categories = {
         ]
     },
     oiseaux: {
-        label: '🦅 Oiseaux',
+        label: 'Oiseaux',
         quizzes: [
             { icon: 'oiseau', title: 'L\'Ornithologie', desc: 'Biologie, migration et comportements du monde des oiseaux.', url: 'quiz-ornithologie.html' },
             { icon: 'aigle', title: 'L\'Aigle Royal', desc: 'Le roi des rapaces et ses capacités de vol exceptionnelles.', url: 'quiz-aigle-royal.html' },
         ]
     },
     canides: {
-        label: '🐕 Canidés',
+        label: 'Canidés',
         quizzes: [
             { icon: 'chien', title: 'Les Chiens', desc: 'Races, biologie, sens et histoire du meilleur ami de l\'humain.', url: 'quiz-les-chiens.html' },
             { icon: 'dressage', title: 'L\'Éducation Canine', desc: 'Secrets pour éduquer votre chien et comprendre son comportement.', url: 'quiz-education-canine.html' },
         ]
     },
     reptiles: {
-        label: '🐍 Reptiles',
+        label: 'Reptiles',
         quizzes: [
             { icon: 'serpent', title: 'Les Reptiles', desc: 'Serpents, lézards, tortues, crocodiliens et leurs adaptations.', url: 'quiz-reptiles.html' },
         ]
     },
     marins: {
-        label: '🌊 Mammifères Marins',
+        label: 'Mammifères Marins',
         quizzes: [
             { icon: 'baleine', title: 'Les Mammifères Marins', desc: 'Baleines, dauphins, phoques et merveilles des océans.', url: 'quiz-mammiferes-marins.html' },
         ]
     },
     sciences: {
-        label: '🔬 Sciences',
+        label: 'Sciences',
         quizzes: [
             { icon: 'coeur', title: 'Le Corps Humain', desc: 'Anatomie, physiologie et biologie — des organes aux cellules.', url: 'quiz-corps-humain.html' },
+            { icon: 'portable', title: "L'Informatique", desc: 'Ordinateurs, internet, programmation et cybersécurité.', url: 'quiz-informatique.html', nouveau: true },
         ]
     },
     geographie: {
-        label: '🌍 Géographie',
+        label: 'Géographie',
         quizzes: [
             { icon: 'globe', title: 'Géographie Mondiale', desc: 'Capitales, pays, fleuves, reliefs et géopolitique — partez à la conquête du monde.', url: 'quiz-geographie.html' },
         ]
     },
     histoire: {
-        label: '🇫🇷 Histoire',
+        label: 'Histoire',
         quizzes: [
             { icon: 'lys', title: 'Histoire de France', desc: 'Rois, révolutions, guerres et grands personnages qui ont forgé l\'identité française.', url: 'quiz-histoire-france.html' },
         ]
     },
     cultureg: {
-        label: '🧠 Culture Générale',
+        label: 'Culture Générale',
         quizzes: [
             { icon: 'livre', title: 'Culture Générale', desc: 'Sciences, arts, littérature, sport, histoire — tous les savoirs essentiels.', url: 'quiz-culture-generale.html' },
         ]
     },
     astrologie: {
-        label: '🔮 Astrologie',
+        label: 'Astrologie',
         quizzes: [
             { icon: 'astro', title: 'Astrologie', desc: 'Les 12 signes, les éléments, les planètes et le zodiaque chinois.', url: 'quiz-astrologie.html' },
         ]
     },
     musique: {
-        label: '🎧 Musique',
+        label: 'Musique',
         quizzes: [
             { icon: 'note', title: 'La Musique', desc: 'Instruments, solfège, grands compositeurs et histoire des musiques du monde.', url: 'quiz-musique.html' },
             { icon: 'micro', title: 'Le Rap', desc: 'Origines du hip-hop, artistes cultes, albums majeurs et rap français.', url: 'quiz-rap.html' },
         ]
     },
     modemarques: {
-        label: '👗 Mode & Marques',
+        label: 'Mode & Marques',
         quizzes: [
-            { icon: 'mannequin', title: 'La Mode', desc: 'Vêtements, créateurs, matières et grandes heures de la mode.', url: 'quiz-mode.html', nouveau: true },
-            { icon: 'etiquette', title: 'Les Marques', desc: 'Logos, slogans, fondateurs et histoire des grandes marques.', url: 'quiz-marques.html', nouveau: true },
+            { icon: 'mannequin', title: 'La Mode', desc: 'Vêtements, créateurs, matières et grandes heures de la mode.', url: 'quiz-mode.html' },
+            { icon: 'etiquette', title: 'Les Marques', desc: 'Logos, slogans, fondateurs et histoire des grandes marques.', url: 'quiz-marques.html' },
+        ]
+    },
+    nature: {
+        label: 'Nature & Plein air',
+        quizzes: [
+            { icon: 'girafe', title: 'La Savane', desc: 'Animaux, plantes et grands équilibres des savanes africaines.', url: 'quiz-savane.html', nouveau: true },
+            { icon: 'tente', title: 'Le Camping', desc: 'Matériel, bivouac, sécurité et bonnes pratiques en plein air.', url: 'quiz-camping.html', nouveau: true },
         ]
     },
     filmsseries: {
-        label: '🎬 Pop Culture',
+        label: 'Pop Culture',
         quizzes: [
             { icon: 'eclair', title: 'Harry Potter', desc: 'Sorts, Horcruxes, Poudlard et tous les secrets de l\'univers de J.K. Rowling.', url: 'quiz-harry-potter.html' },
             { icon: 'sabre', title: 'Star Wars', desc: 'La Force, les Jedi, les Sith et toute la saga Skywalker dans une galaxie très très lointaine.', url: 'quiz-star-wars.html' },
@@ -955,7 +962,7 @@ function openCategory(key) {
             <div class="theme-icon">${icone(q.icon)}</div>
             <h3>${q.title}</h3>
             <p>${q.desc}</p>
-            <a href="${q.url}" class="btn btn-primary">▶ Commencer le quiz</a>
+            <a href="${q.url}" class="btn btn-primary">Commencer</a>
         </div>
     `).join('');
 
@@ -1128,7 +1135,7 @@ function initSearch() {
         const matches = searchIndex.filter(q => q.search.includes(query));
 
         if (matches.length === 0) {
-            resultsBox.innerHTML = `<div class="search-no-result">😕 Aucun quiz trouvé pour "<strong>${escapeHtml(raw)}</strong>"</div>`;
+            resultsBox.innerHTML = `<div class="search-no-result">Aucun quiz trouvé pour "<strong>${escapeHtml(raw)}</strong>"</div>`;
         } else {
             resultsBox.innerHTML = matches.map(q => `
                 <a class="search-result-item" href="${q.url}">
@@ -1438,6 +1445,42 @@ function startQuizMarques(difficulty) {
     document.getElementById('quiz-container').style.display = 'block';
 
     const quizData = quizzesData.marques;
+    quizManager = new QuizManager(quizData, difficulty);
+    quizManager.init();
+
+    const nextBtn = document.getElementById('next-button');
+    nextBtn.onclick = () => quizManager.nextQuestion();
+}
+
+function startQuizSavane(difficulty) {
+    document.getElementById('difficulty-selection').style.display = 'none';
+    document.getElementById('quiz-container').style.display = 'block';
+
+    const quizData = quizzesData.savane;
+    quizManager = new QuizManager(quizData, difficulty);
+    quizManager.init();
+
+    const nextBtn = document.getElementById('next-button');
+    nextBtn.onclick = () => quizManager.nextQuestion();
+}
+
+function startQuizCamping(difficulty) {
+    document.getElementById('difficulty-selection').style.display = 'none';
+    document.getElementById('quiz-container').style.display = 'block';
+
+    const quizData = quizzesData.camping;
+    quizManager = new QuizManager(quizData, difficulty);
+    quizManager.init();
+
+    const nextBtn = document.getElementById('next-button');
+    nextBtn.onclick = () => quizManager.nextQuestion();
+}
+
+function startQuizInformatique(difficulty) {
+    document.getElementById('difficulty-selection').style.display = 'none';
+    document.getElementById('quiz-container').style.display = 'block';
+
+    const quizData = quizzesData.informatique;
     quizManager = new QuizManager(quizData, difficulty);
     quizManager.init();
 
