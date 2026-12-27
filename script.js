@@ -36,6 +36,15 @@ const MAX_QUIZ      = 80;
 
 
 // Quiz Controller
+// Place un élément juste sous le menu, sans que le joueur ait à défiler.
+function allerA(el, comportement = 'auto') {
+    if (!el) return;
+    const nav = document.querySelector('.navbar');
+    const marge = (nav ? nav.offsetHeight : 0) + 16;
+    const y = el.getBoundingClientRect().top + window.scrollY - marge;
+    window.scrollTo({ top: Math.max(0, y), behavior: comportement });
+}
+
 class QuizManager {
     constructor(quizData, difficulty = 'moyen') {
         this.allQuizData = quizData;
@@ -246,16 +255,27 @@ class QuizManager {
     nextQuestion() {
         if (this.currentQuestion < this.quizData.questions.length - 1) {
             this.currentQuestion++;
-            window.scrollTo({ top: 0, behavior: 'smooth' });
             this.renderQuestion();
+            this.montrerQuestion();
         } else {
             this.finishQuiz();
         }
     }
 
 
+    // Amène directement la question à l'écran (et le focus clavier avec)
+    montrerQuestion() {
+        allerA(document.querySelector('#quiz-container .progress-bar'));
+        const zone = document.getElementById('question-container');
+        if (zone) {
+            zone.setAttribute('tabindex', '-1');
+            zone.focus({ preventScroll: true });
+        }
+    }
+
     finishQuiz() {
         this.showResults();
+        allerA(document.getElementById('results-container'));
     }
 
     showResults() {
@@ -971,7 +991,7 @@ function openCategory(key) {
     document.getElementById('categories-view').classList.add('hidden');
     document.getElementById('subthemes-view').classList.remove('hidden');
     hideCategoryPagination();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    allerA(document.getElementById('themes-title'), 'smooth');
 }
 
 function closeCategory() {
@@ -979,7 +999,7 @@ function closeCategory() {
     document.getElementById('subthemes-view').classList.add('hidden');
     document.getElementById('categories-view').classList.remove('hidden');
     showCategoryPagination();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    allerA(document.getElementById('themes-title'), 'smooth');
 }
 
 window.openCategory = openCategory;

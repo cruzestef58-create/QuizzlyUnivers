@@ -472,6 +472,7 @@
     </script>
 </head>
 <body>
+    <a class="lien-evitement" href="#contenu">Aller au contenu</a>
     <nav class="navbar">
         <div class="navbar-container">
             <a class="logo" href="index.html" aria-label="QuizzlyUnivers — accueil">
@@ -487,7 +488,7 @@
         </div>
     </nav>
 
-    <div class="container" style="max-width: 800px;">
+    <main class="container" id="contenu" style="max-width: 800px;">
 
         <!-- Hero -->
         <div class="speed-hero">
@@ -581,7 +582,7 @@
             </div>
 
         </div><!-- /speed-card -->
-    </div><!-- /container -->
+    </main><!-- /container -->
 
     <!-- Points popup (hors card pour être centré sur écran) -->
     <div class="points-popup" id="points-popup"></div>
@@ -593,6 +594,7 @@
     <script src="questions-speed.js" defer></script>
     <script src="icons.js" defer></script>
     <script src="script.js" defer></script>
+    <script src="interactions.js" defer></script>
     <script>
     const SpeedQuiz = (() => {
         const TOTAL_Q = 10;

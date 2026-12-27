@@ -58,6 +58,7 @@
     </script>
 </head>
 <body>
+    <a class="lien-evitement" href="#contenu">Aller au contenu</a>
     <nav class="navbar">
         <div class="navbar-container">
             <a class="logo" href="index.html" aria-label="QuizzlyUnivers — accueil">
@@ -73,10 +74,10 @@
         </div>
     </nav>
 
-    <div class="container">
+    <main class="container" id="contenu">
         <section class="hero">
-            <h1>Bienvenue sur QuizzlyUnivers</h1>
-            <p>Animaux, géographie, histoire, cinéma, Pokémon, Marvel et bien d'autres univers</p>
+            <h1>Bienvenue sur <span class="mot-accent">QuizzlyUnivers</span></h1>
+            <p class="accroche">Teste-toi sur <span class="mot-tournant" id="mot-tournant">tous les univers</span></p>
             <p class="subtitle">Des questions vérifiées et sourcées · 3 niveaux de difficulté · 100 % gratuit</p>
             <div class="modes">
                 <a href="quiz-aleatoire.html" class="mode mode-aleatoire">
@@ -96,10 +97,21 @@
                     <span class="mode-fleche" aria-hidden="true">→</span>
                 </a>
             </div>
+            <dl class="compteurs">
+                <div><dt>quiz</dt><dd data-compte="quiz">27</dd></div>
+                <div><dt>questions</dt><dd data-compte="questions">2635</dd></div>
+                <div><dt>niveaux</dt><dd data-compte="niveaux">3</dd></div>
+            </dl>
             <button type="button" id="bouton-visite" class="btn-visite">
                 Comment ça marche ?
             </button>
         </section>
+
+        <!-- Bandeau défilant des quiz : rempli par vivant.js -->
+        <section class="bandeau" id="bandeau" aria-label="Tous les quiz" hidden></section>
+
+        <!-- Défi du jour : rempli par vivant.js à partir de defi.js -->
+        <section class="defi" id="defi" aria-labelledby="defi-titre" hidden></section>
 
         <section class="themes">
             <h2 id="themes-title">Thèmes de Quiz</h2>
@@ -249,7 +261,7 @@
             </div>
             <p style="margin-top: 1.5rem; font-size: 0.85rem; opacity: 0.6; text-align: center;">Site créé par <strong>Esteban Cruz</strong></p>
         </section>
-    </div>
+    </main>
 
     <footer>
         <p>&copy; 2026 QuizzlyUnivers — L'Univers du Quizz</p>
@@ -258,6 +270,9 @@
     <script src="animations.js" defer></script>
     <script src="icons.js" defer></script>
     <script src="script.js" defer></script>
+    <script src="interactions.js" defer></script>
+    <script src="defi.js" defer></script>
+    <script src="vivant.js" defer></script>
     <script src="visite.js" defer></script>
 </body>
 </html>

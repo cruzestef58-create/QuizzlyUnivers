@@ -3333,3 +3333,399 @@ footer p { color: var(--texte-faible); font-weight: 500; }
 }
 
 .ripple { display: none; }
+
+/* ==========================================================================
+   VERSION 3 — décembre 2026
+   On garde la sobriété (fond neutre, violet du logo, police système)
+   et on ajoute de la vie : lueur d'ambiance, halo au pointeur,
+   apparitions douces, retours animés sur les réponses.
+   Accessibilité : contrastes relevés, focus visible, lien d'évitement.
+   Tout le mouvement est coupé si « réduire les animations » est activé.
+   ========================================================================== */
+
+:root {
+    /* Contrastes relevés pour atteindre le niveau AA (4,5:1) sur fond sombre */
+    --texte-faible:  #8e8e98;
+    --accent:        #8b5cf6;
+    --accent-fort:   #7c3aed;
+    --accent-clair:  #a78bfa;   /* texte violet sur fond sombre : 7:1 */
+    --accent-voile:  rgba(139, 92, 246, 0.14);
+    --ease:          cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ---------- Lueur d'ambiance derrière l'en-tête ---------- */
+body { position: relative; overflow-x: hidden; }
+
+body::before {
+    content: '' !important;
+    display: block !important;
+    position: absolute;
+    left: 50%;
+    top: -260px;
+    width: min(1100px, 140vw);
+    height: 720px;
+    transform: translateX(-50%);
+    background:
+        radial-gradient(closest-side, rgba(124, 58, 237, 0.30), transparent 70%),
+        radial-gradient(closest-side at 70% 60%, rgba(34, 211, 238, 0.10), transparent 70%);
+    filter: blur(20px);
+    pointer-events: none;
+    z-index: -1;
+    animation: derive 18s ease-in-out infinite alternate;
+}
+
+@keyframes derive {
+    from { transform: translateX(-52%) scale(1); }
+    to   { transform: translateX(-48%) scale(1.08); }
+}
+
+/* ---------- Typo de l'accueil ---------- */
+.hero h1 .mot-accent,
+.hero h1 {
+    text-wrap: balance;
+}
+
+.hero h1 .mot-accent {
+    color: var(--accent-clair) !important;
+}
+
+.hero p, .hero .subtitle { text-wrap: pretty; }
+
+/* ---------- Liens et accents lisibles ---------- */
+.category-card .btn,
+.category-card:hover .btn,
+.question-number,
+.visite-etape,
+.fil-ariane { color: var(--accent-clair); }
+
+.btn-primary, .nav-menu a.nav-support, .visite-btn, .page-dot.active {
+    background: var(--accent-fort) !important;
+    color: #fff !important;
+}
+
+.btn-primary:hover, .nav-menu a.nav-support:hover, .visite-btn:hover {
+    background: #6d28d9 !important;
+}
+
+/* ---------- Boutons : retour tactile ---------- */
+.btn, .nav-menu a, .page-btn, .page-dot, .back-btn, .btn-visite, .mode, .vf-btn, .option {
+    transition: transform 0.18s var(--ease), background 0.18s ease,
+                border-color 0.18s ease, color 0.18s ease, box-shadow 0.25s ease;
+}
+
+.btn:active, .page-btn:active, .page-dot:active, .back-btn:active,
+.btn-visite:active, .vf-btn:active, .option:active { transform: scale(0.97); }
+
+.btn-primary:hover { box-shadow: 0 8px 24px rgba(124, 58, 237, 0.35); }
+
+/* ---------- Halo qui suit le pointeur sur les cartes ---------- */
+.theme-card, .mode, .difficulty-card { position: relative; isolation: isolate; }
+
+.theme-card::after, .mode::after, .difficulty-card::after {
+    content: '' !important;
+    display: block !important;
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 0%),
+                rgba(139, 92, 246, 0.16), transparent 60%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.theme-card:hover::after, .mode:hover::after, .difficulty-card:hover::after,
+.theme-card:focus-visible::after { opacity: 1; }
+
+.theme-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(139, 92, 246, 0.45);
+    box-shadow: 0 18px 40px -18px rgba(124, 58, 237, 0.45);
+}
+
+.theme-card .theme-icon img {
+    transition: transform 0.45s var(--ease);
+}
+
+.theme-card:hover .theme-icon img { transform: scale(1.08) rotate(-3deg); }
+
+.category-card .btn { transition: letter-spacing 0.25s var(--ease), color 0.2s ease; }
+.category-card:hover .btn { text-decoration: none; letter-spacing: 0.02em; }
+
+.mode:hover { transform: translateY(-3px); border-color: rgba(139, 92, 246, 0.45); }
+.mode:hover .mode-icone { transform: rotate(-8deg) scale(1.08); }
+.mode-icone { transition: transform 0.4s var(--ease); }
+
+.difficulty-card { cursor: pointer; transition: transform 0.25s var(--ease), border-color 0.2s ease; }
+.difficulty-card:hover { transform: translateY(-4px); }
+.difficulty-card.active { box-shadow: inset 0 0 0 1px var(--accent); }
+
+/* ---------- Apparition douce au défilement ---------- */
+.a-apparaitre {
+    opacity: 0 !important;
+    transform: translateY(18px);
+    transition: opacity 0.6s var(--ease) var(--delai, 0ms),
+                transform 0.6s var(--ease) var(--delai, 0ms) !important;
+}
+
+.a-apparaitre.apparu {
+    opacity: 1 !important;
+    transform: none;
+}
+
+/* Une fois apparue, la carte retrouve ses transitions de survol */
+.a-apparaitre.apparu.theme-card:hover { transform: translateY(-4px); }
+
+/* ---------- Quiz : retours animés ---------- */
+.question-card { animation: entreeQuestion 0.45s var(--ease) both !important; }
+
+@keyframes entreeQuestion {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: none; }
+}
+
+.option:hover:not(.disabled), .vf-btn:hover:not(.disabled) {
+    border-color: var(--accent);
+    background: var(--accent-voile);
+    transform: translateX(3px);
+}
+
+.option.correct, .vf-btn.correct { animation: bonneReponse 0.5s var(--ease); }
+.option.incorrect, .vf-btn.incorrect { animation: mauvaiseReponse 0.42s ease; }
+
+@keyframes bonneReponse {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.025); box-shadow: 0 0 0 6px rgba(34, 197, 94, 0.18); }
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+}
+
+@keyframes mauvaiseReponse {
+    0%, 100% { transform: translateX(0); }
+    20% { transform: translateX(-6px); }
+    40% { transform: translateX(6px); }
+    60% { transform: translateX(-4px); }
+    80% { transform: translateX(3px); }
+}
+
+.explanation.show, .source.show,
+.explanation[style*="block"], .source[style*="block"] {
+    animation: entreeQuestion 0.4s var(--ease) both;
+}
+
+.progress-bar { border-radius: 999px; overflow: hidden; }
+.progress-fill {
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--accent-fort), var(--accent-clair)) !important;
+    transition: width 0.6s var(--ease) !important;
+}
+
+.score-circle { animation: entreeScore 0.7s var(--ease) both !important; }
+
+@keyframes entreeScore {
+    from { opacity: 0; transform: scale(0.7); }
+    to   { opacity: 1; transform: none; }
+}
+
+.confettis {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+/* ---------- Recherche ---------- */
+.search-bar { transition: border-color 0.2s ease, box-shadow 0.25s ease; }
+.search-bar:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px var(--accent-voile);
+}
+.search-results:not(.hidden) { animation: entreeQuestion 0.25s var(--ease); }
+
+/* ---------- Accessibilité ---------- */
+
+/* Focus clavier toujours visible, jamais affiché au clic de souris */
+:focus { outline: none; }
+:focus-visible {
+    outline: 2px solid var(--accent-clair) !important;
+    outline-offset: 3px;
+    border-radius: 8px;
+}
+
+.theme-card:focus-visible, .difficulty-card:focus-visible, .mode:focus-visible {
+    outline-offset: 4px;
+    border-radius: var(--rayon);
+}
+
+/* Lien d'évitement : invisible jusqu'à ce qu'on tabule dessus */
+.lien-evitement {
+    position: absolute;
+    left: 1rem;
+    top: -60px;
+    z-index: 10000;
+    padding: 0.7rem 1.1rem;
+    border-radius: var(--rayon-petit);
+    background: var(--accent-fort);
+    color: #fff;
+    font-weight: 650;
+    text-decoration: none;
+    transition: top 0.2s ease;
+}
+.lien-evitement:focus { top: 1rem; }
+
+/* Zones tactiles d'au moins 44 px */
+.page-dot, .page-btn, .back-btn, .search-clear { min-height: 44px; min-width: 44px; }
+
+/* ---------- Réduire les animations ---------- */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+    }
+    .a-apparaitre { opacity: 1 !important; transform: none !important; }
+    body::before { animation: none; }
+}
+
+/* Corrections v3 */
+/* « Explorer » reste un lien texte : le bouton plein est réservé à « Commencer » */
+.category-card .btn-primary,
+.category-card:hover .btn-primary {
+    background: transparent !important;
+    color: var(--accent-clair) !important;
+    box-shadow: none !important;
+}
+/* Le fond du body masquait la lueur d'ambiance (calque négatif) : on le porte par html */
+html { background: var(--fond); }
+body { background: transparent !important; }
+
+/* La lueur d'ambiance est plus large que l'écran : on l'empêche de créer un défilement horizontal */
+html, body { overflow-x: clip; }
+@supports not (overflow: clip) { html, body { overflow-x: hidden; } }
+
+/* ==========================================================================
+   ACCUEIL VIVANT — illustrations flottantes, bandeau, défi du jour
+   ========================================================================== */
+.hero { position: relative; isolation: isolate; }
+.particules, .flottants { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: -1; }
+.particules { -webkit-mask-image: radial-gradient(closest-side, #000 55%, transparent); mask-image: radial-gradient(closest-side, #000 55%, transparent); }
+
+.flottant {
+    position: absolute;
+    width: var(--t, 84px);
+    transform: translate(calc(var(--px, 0) * var(--p, 30px)), calc(var(--py, 0) * var(--p, 30px)));
+    transition: transform 0.5s var(--ease);
+}
+.flottant img {
+    display: block; width: 100%; height: auto;
+    filter: drop-shadow(0 12px 22px rgba(124, 58, 237, 0.45));
+    animation: flotter var(--d, 7s) ease-in-out infinite alternate;
+}
+@keyframes flotter {
+    from { transform: translateY(-9px) rotate(-6deg); }
+    to   { transform: translateY(11px) rotate(7deg); }
+}
+.f1 { left: 3%;  top: 8%;  --t: 104px; --p: 46px;  --d: 6s; }
+.f2 { right: 4%; top: 6%;  --t: 96px;  --p: -40px; --d: 7.5s; }
+.f3 { left: 9%; top: 36%; --t: 64px;  --p: -26px; --d: 5s; }
+.f4 { right: 9%; top: 34%; --t: 66px; --p: 28px;  --d: 5.6s; }
+.f5 { left: 2%;  top: 62%; --t: 92px;  --p: 34px;  --d: 8s; }
+.f6 { right: 3%; top: 60%; --t: 98px;  --p: -34px; --d: 6.6s; }
+.f7 { left: 15%; top: 82%; --t: 58px;  --p: -20px; --d: 5.4s; }
+.f8 { right: 15%; top: 82%; --t: 62px; --p: 22px;  --d: 6.2s; }
+
+.hero .accroche { font-size: clamp(1.1rem, 2.6vw, 1.45rem); min-height: 1.6em; }
+.mot-tournant { color: var(--texte); font-weight: 700; border-right: 2px solid var(--accent); padding-right: 3px; }
+.lecteur-seul { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.compteurs { display: flex; justify-content: center; gap: clamp(1.5rem, 6vw, 3.5rem); margin: 1.75rem 0; }
+.compteurs > div { display: flex; flex-direction: column-reverse; }
+.compteurs dd { margin: 0; font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; color: var(--texte); font-variant-numeric: tabular-nums; }
+.compteurs dt { font-size: 0.85rem; color: var(--texte-doux); }
+
+/* ---------- Bandeau ---------- */
+.bandeau { overflow: hidden; margin: 1rem 0 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.bandeau-piste { display: flex; width: max-content; animation: defiler 70s linear infinite; }
+.bandeau:hover .bandeau-piste, .bandeau:focus-within .bandeau-piste { animation-play-state: paused; }
+.bandeau ul { display: flex; gap: 0.7rem; list-style: none; margin: 0; padding: 0.6rem 0.7rem 0.6rem 0; }
+.bandeau a {
+    display: flex; align-items: center; gap: 0.55rem; min-height: 44px; padding: 0.35rem 1rem 0.35rem 0.6rem;
+    border: 1px solid var(--bord); border-radius: 999px; background: var(--surface);
+    color: var(--texte); font-size: 0.92rem; font-weight: 600; text-decoration: none; white-space: nowrap;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+.bandeau a:hover { border-color: var(--accent); background: var(--surface-2); }
+.bandeau a:focus-visible { outline-offset: -3px; border-radius: 999px; }
+.bandeau .img-icone { width: 30px !important; height: 30px !important; object-fit: contain; margin: 0; }
+@keyframes defiler { to { transform: translateX(-50%); } }
+
+.bouton-pause {
+    display: block; margin: 0.4rem auto 0; padding: 0.6rem 0.9rem; min-height: 44px;
+    background: none; border: 0; color: var(--texte-faible); font: inherit; font-size: 0.82rem; cursor: pointer;
+}
+.bouton-pause:hover { color: var(--texte); text-decoration: underline; }
+
+/* ---------- Défi du jour ---------- */
+.defi {
+    max-width: 760px; margin: 1.5rem auto 3.5rem; padding: clamp(1.2rem, 4vw, 2rem);
+    border: 1px solid rgba(139, 92, 246, 0.4); border-radius: 20px;
+    background: radial-gradient(480px circle at 0 0, rgba(124, 58, 237, 0.24), transparent 70%), var(--surface);
+}
+.defi-tete { display: flex; align-items: center; gap: 1rem; }
+.defi-tete h2 { margin: 0; font-size: 1.35rem; text-align: left; }
+.defi-tete p { margin: 0.15rem 0 0; color: var(--texte-doux); }
+.defi-tete strong { color: var(--accent-clair); }
+.defi-image .img-icone { display: block; width: 64px !important; height: 64px !important; object-fit: contain; animation: flotter 5s ease-in-out infinite alternate; }
+.defi-question { margin: 1.2rem 0 1rem; font-size: 1.15rem; font-weight: 650; color: var(--texte); outline: none; }
+.defi-choix { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+.defi-choix button {
+    min-height: 52px; padding: 0.7rem 1rem; text-align: left; font: inherit; font-weight: 550;
+    color: var(--texte); background: var(--surface-2); border: 1px solid var(--bord-fort); border-radius: 12px; cursor: pointer;
+    transition: transform 0.2s var(--ease), border-color 0.2s ease, background 0.2s ease;
+}
+.defi-choix button:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-voile); transform: translateY(-2px); }
+.defi-choix button:disabled { cursor: default; }
+.defi-choix .correct { border-color: var(--vert); background: rgba(34, 197, 94, 0.16); animation: bonneReponse 0.5s var(--ease); }
+.defi-choix .incorrect { border-color: var(--rouge); background: rgba(239, 68, 68, 0.16); animation: mauvaiseReponse 0.42s ease; }
+.defi-suite > p { margin: 1.1rem 0; color: var(--texte-doux); line-height: 1.6; }
+.defi-suite strong { color: var(--texte); }
+.defi-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; align-items: center; }
+.defi-actions > * { margin: 0 !important; }
+
+/* ---------- Cartes : inclinaison 3D et icônes qui respirent ---------- */
+@media (hover: hover) {
+    .theme-card:hover, .mode:hover, .difficulty-card:hover {
+        transform: perspective(800px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-5px);
+    }
+}
+.theme-card .theme-icon { animation: respirer 4.5s ease-in-out infinite alternate; }
+.theme-card:nth-child(3n+2) .theme-icon { animation-delay: -1.5s; }
+.theme-card:nth-child(3n) .theme-icon { animation-delay: -3s; }
+@keyframes respirer { from { transform: translateY(3px); } to { transform: translateY(-5px); } }
+.etiquette-nouveau { animation: pulser 2.4s ease-in-out infinite; }
+@keyframes pulser { 50% { box-shadow: 0 0 0 6px rgba(139, 92, 246, 0.2); } }
+
+/* ---------- Quiz : +1 et série ---------- */
+.option, .vf-btn { position: relative; }
+.plus-un { position: absolute; right: 1rem; top: 0.4rem; font-size: 1.3rem; font-weight: 800; color: var(--vert); pointer-events: none; animation: plusUn 1s var(--ease) forwards; }
+@keyframes plusUn { 0% { opacity: 0; transform: translateY(8px) scale(0.6); } 30% { opacity: 1; transform: translateY(-6px) scale(1.2); } 100% { opacity: 0; transform: translateY(-38px); } }
+.question-card { position: relative; outline: none; }
+.serie {
+    position: absolute; right: 1rem; top: -14px; padding: 0.3rem 0.8rem; border-radius: 999px;
+    background: var(--accent-fort); color: #fff; font-size: 0.8rem; font-weight: 700;
+    animation: entreeScore 0.5s var(--ease) both;
+}
+.serie-forte { box-shadow: 0 0 22px rgba(139, 92, 246, 0.8); }
+#question-container:focus-visible, .defi-question:focus-visible { outline: none !important; }
+
+/* ---------- Pause demandée par le visiteur ---------- */
+.en-pause .flottant img, .en-pause .bandeau-piste, .en-pause .theme-icon, .en-pause .defi-image .img-icone,
+.en-pause .etiquette-nouveau, .en-pause body::before { animation-play-state: paused !important; }
+.en-pause .bandeau { overflow-x: auto; }
+
+@media (max-width: 1100px) {
+    .f3, .f4, .f5, .f6, .f7, .f8 { display: none; }
+    .f1, .f2 { --t: 58px; top: 0; }
+}
+@media (max-width: 560px) { .defi-choix { grid-template-columns: 1fr; } }
